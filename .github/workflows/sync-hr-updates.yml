@@ -1,0 +1,43 @@
+name: Sync Global HR & Regulatory Updates
+
+on:
+  schedule:
+    # Runs automatically every 6 hours (00:00, 06:00, 12:00, 18:00 UTC)
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-hr-feeds:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Fetch official feeds & summarize via Gemini Free Tier
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: node scripts/sync-hr-updates.mjs
+
+      - name: Commit & push updated HR intelligence JSON
+        run: |
+          git config user.name "peopleofficer-bot"
+          git config user.email "bot@peopleofficer.com"
+          git add public/data/hr-updates.json
+          if git diff --staged --quiet; then
+            echo "No new regulatory or HR updates to commit."
+          else
+            git commit -m "chore(data): periodic sync of global & country HR updates"
+            git push
+          fi

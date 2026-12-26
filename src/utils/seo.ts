@@ -1,0 +1,96 @@
+import { CountryCode, HRToolDef } from '../types/hr';
+import { COUNTRY_PACKS } from '../data/countries';
+
+export function updatePageSEO(opts: {
+  title: string;
+  description: string;
+  tool?: HRToolDef;
+  country?: CountryCode;
+}) {
+  if (typeof document === 'undefined') return;
+
+  document.title = opts.title;
+
+  const setMeta = (selector: string, content: string) => {
+    const el = document.querySelector(selector);
+    if (el) el.setAttribute('content', content);
+  };
+
+  setMeta('meta[name="description"]', opts.description);
+  setMeta('meta[property="og:title"]', opts.title);
+  setMeta('meta[property="og:description"]', opts.description);
+  setMeta('meta[name="twitter:title"]', opts.title);
+  setMeta('meta[name="twitter:description"]', opts.description);
+
+  // Maintain canonical link matching current URL
+  let canonical = document.querySelector('link[rel="canonical"]') as HTMLLinkElement | null;
+  if (!canonical) {
+    canonical = document.createElement('link');
+    canonical.rel = 'canonical';
+    document.head.appendChild(canonical);
+  }
+  canonical.href = window.location.href;
+
+  // Update Schema.org JSON-LD dynamically
+  const jsonLdScript = document.getElementById('po-jsonld');
+  if (jsonLdScript) {
+    if (opts.tool) {
+      const schema = {
+        '@context': 'https://schema.org',
+        '@graph': [
+          {
+            '@type': 'WebApplication',
+            name: `${opts.tool.title} – PeopleOfficer`,
+            applicationCategory: 'BusinessApplication',
+            operatingSystem: 'All',
+            description: opts.description,
+            dateModified: opts.tool.lastVerified,
+            offers: {
+              '@type': 'Offer',
+              price: '0',
+              priceCurrency: 'USD',
+            },
+          },
+          {
+            '@type': 'FAQPage',
+            mainEntity: opts.tool.faqs.map((faq) => ({
+              '@type': 'Question',
+              name: faq.question,
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: faq.answer,
+              },
+            })),
+          },
+          {
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'PeopleOfficer', item: window.location.origin },
+              { '@type': 'ListItem', position: 2, name: opts.tool.category, item: `${window.location.origin}/?tab=tools` },
+              { '@type': 'ListItem', position: 3, name: opts.tool.shortTitle, item: window.location.href },
+            ],
+          },
+        ],
+      };
+      jsonLdScript.textContent = JSON.stringify(schema);
+    } else if (opts.country && COUNTRY_PACKS[opts.country]) {
+      const pack = COUNTRY_PACKS[opts.country];
+      const schema = {
+        '@context': 'https://schema.org',
+        '@type': 'Article',
+        headline: opts.title,
+        description: opts.description,
+        dateModified: pack.lastVerified,
+        author: {
+          '@type': 'Organization',
+          name: 'PeopleOfficer Editorial Team',
+        },
+        publisher: {
+          '@type': 'Organization',
+          name: 'PeopleOfficer',
+        },
+      };
+      jsonLdScript.textContent = JSON.stringify(schema);
+    }
+  }
+}

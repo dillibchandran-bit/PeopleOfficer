@@ -1,0 +1,176 @@
+{
+  "lastSyncedAt": "2026-12-01T06:00:00.000Z",
+  "syncCadence": "Every 6 hours from official US federal & state labor bulletins",
+  "items": [
+    {
+      "id": "us-flsa-overtime-audit-2026",
+      "country": "US_FED",
+      "category": "Compliance",
+      "title": "US DOL Wage & Hour Division Focuses on Salaried Exempt Misclassification Audits",
+      "authority": "U.S. Department of Labor (WHD)",
+      "sourceUrl": "https://www.dol.gov/agencies/whd/flsa",
+      "effectiveDate": "2026-11-01",
+      "publishedDate": "2026-11-28",
+      "whatChanged": "Federal enforcement guidance reiterates that job titles alone never confer FLSA overtime exemption; employers must satisfy both the salary basis/threshold test and primary duties test.",
+      "whoAffected": "US HRBPs, Compensation teams, and multi-state employers managing exempt vs. non-exempt classifications.",
+      "actionChecklist": [
+        "Audit borderline salaried roles (team leads, coordinators, junior managers) against FLSA duties tests.",
+        "Verify regular rate of pay calculations include non-discretionary bonuses for overtime.",
+        "Configure separate state daily overtime rules (CA >8 hrs/day, CO >12 hrs/day) in timekeeping systems."
+      ]
+    },
+    {
+      "id": "us-irs-w2-1099-2027",
+      "country": "US_FED",
+      "category": "Payroll & Tax",
+      "title": "IRS Confirms W-2, W-3, 1099-NEC & Form 940 Annual Filing Readiness",
+      "authority": "Internal Revenue Service (IRS)",
+      "sourceUrl": "https://www.irs.gov/businesses/small-businesses-self-employed/employment-taxes",
+      "effectiveDate": "2027-02-01",
+      "publishedDate": "2026-11-26",
+      "whatChanged": "Employers must furnish employee Form W-2 copies, submit Form W-3/1099-NEC filings, and reconcile Form 940 FUTA credit-reduction states by the annual filing deadline.",
+      "whoAffected": "All US employers processing W-2 payroll or paying $600+ to 1099 independent contractors.",
+      "actionChecklist": [
+        "Audit employee addresses, SSNs, and taxable fringe benefit entries before year-end payroll close.",
+        "Collect updated W-9 forms from active 1099 contractors ahead of 1099-NEC generation.",
+        "Verify FUTA credit reduction applicability if operating in California or New York."
+      ]
+    },
+    {
+      "id": "ca-sb1162-paydata-2026",
+      "country": "CA",
+      "category": "Compliance",
+      "title": "California CRD Reinforces Annual Pay Data & SB 1162 Posting Enforcement",
+      "authority": "CA Civil Rights Department (CRD) & Labor Commissioner",
+      "sourceUrl": "https://calcivilrights.ca.gov/paydatareporting/",
+      "effectiveDate": "Rolling",
+      "publishedDate": "2026-11-24",
+      "whatChanged": "California continues auditing employers with 15+ FTE for salary range disclosures in job postings and employers with 100+ payroll or labor-contractor workers for annual pay data filings.",
+      "whoAffected": "California employers and remote US companies hiring candidates who may work from California.",
+      "actionChecklist": [
+        "Include good-faith hourly or annual salary bands on all open requisitions visible to CA applicants.",
+        "Prepare labor-contractor demographic and pay-band files well before the May CRD deadline.",
+        "Audit CA exempt salary thresholds against the current statewide minimum wage multiplier."
+      ]
+    },
+    {
+      "id": "ny-paid-prenatal-transparency-2026",
+      "country": "NY",
+      "category": "Workplace Policy",
+      "title": "New York State Paid Prenatal Leave & Statewide Pay Transparency Guidance",
+      "authority": "New York State Department of Labor",
+      "sourceUrl": "https://dol.ny.gov/",
+      "effectiveDate": "Rolling",
+      "publishedDate": "2026-11-22",
+      "whatChanged": "NY employers must maintain separate tracking for 20 hours of paid prenatal personal leave in addition to statutory paid sick leave, alongside pay range disclosures for 4+ FTE postings.",
+      "whoAffected": "New York State private-sector employers and multi-state HR teams with NY metro or remote staff.",
+      "actionChecklist": [
+        "Update HRIS leave codes so prenatal leave is tracked independently from regular sick time.",
+        "Audit job advertisements for accurate good-faith pay ranges and job descriptions.",
+        "Re-check NY WARN 90-day advance notice triggers for any planned restructuring (50+ FTE)."
+      ]
+    },
+    {
+      "id": "nj-mini-warn-transparency-2026",
+      "country": "NJ",
+      "category": "Compliance",
+      "title": "New Jersey Pay Transparency Law & Mini-WARN Severance Mandate Reminder",
+      "authority": "NJ Department of Labor & Workforce Development",
+      "sourceUrl": "https://www.nj.gov/labor/",
+      "effectiveDate": "Rolling",
+      "publishedDate": "2026-11-20",
+      "whatChanged": "New Jersey requires employers with 10+ FTE to disclose wage ranges and benefits in postings, while NJ Mini-WARN maintains mandatory 90-day notice and 1 week/year severance for covered layoffs.",
+      "whoAffected": "New Jersey employers and tri-state companies recruiting or restructuring NJ personnel.",
+      "actionChecklist": [
+        "Add salary ranges, bonuses, and general benefits descriptions to NJ job ads and internal promotion notices.",
+        "Model NJ Mini-WARN mandatory severance reserves (1 wk/yr + 4 wks penalty if short notice) during RIF planning.",
+        "Verify NJ FLI/TDI quarterly payroll tax base ceilings."
+      ]
+    },
+    {
+      "id": "wa-pfml-sb5761-2026",
+      "country": "WA",
+      "category": "Payroll & Tax",
+      "title": "Washington L&I Highlights PFML Premiums, WA Cares & Job Posting Benefits",
+      "authority": "WA Dept. of Labor & Industries (L&I) / ESD",
+      "sourceUrl": "https://lni.wa.gov/",
+      "effectiveDate": "Rolling",
+      "publishedDate": "2026-11-18",
+      "whatChanged": "Washington enforces strict wage-and-benefits transparency for employers with 15+ FTE and updates statewide minimum wage and exempt salary threshold formulas annually.",
+      "whoAffected": "Washington State employers and national tech firms hiring WA remote engineers.",
+      "actionChecklist": [
+        "Confirm every job posting includes both pay range AND a general description of all benefits.",
+        "Review quarterly WA PFML and WA Cares payroll remittances through the ESD portal.",
+        "Audit WA salaried exempt roles against Washington's elevated minimum salary threshold."
+      ]
+    },
+    {
+      "id": "co-epewa-famli-2026",
+      "country": "CO",
+      "category": "Compliance",
+      "title": "Colorado CDLE Equal Pay Transparency & FAMLI Quarterly Filing Notice",
+      "authority": "Colorado Dept. of Labor & Employment (CDLE)",
+      "sourceUrl": "https://cdle.colorado.gov/",
+      "effectiveDate": "Rolling",
+      "publishedDate": "2026-11-16",
+      "whatChanged": "Colorado requires nearly all employers (1+ FTE) to post pay ranges, benefits, and application deadlines, announce internal promotion opportunities, and report quarterly FAMLI wages.",
+      "whoAffected": "Any US employer with at least one employee working in Colorado.",
+      "actionChecklist": [
+        "Include application window dates, pay ranges, and benefits summaries on CO-eligible job postings.",
+        "Issue internal opportunity notifications simultaneously to current Colorado staff.",
+        "Ensure unused earned vacation is paid out immediately on separation (use-it-or-lose-it banned)."
+      ]
+    },
+    {
+      "id": "il-plawa-transparency-2026",
+      "country": "IL",
+      "category": "Workplace Policy",
+      "title": "Illinois Paid Leave for All Workers (PLAWA) & HB 3129 Pay Transparency",
+      "authority": "Illinois Department of Labor (IDOL)",
+      "sourceUrl": "https://labor.illinois.gov/",
+      "effectiveDate": "Rolling",
+      "publishedDate": "2026-11-14",
+      "whatChanged": "Illinois employers with 15+ FTE must disclose pay scale and benefits in job postings under HB 3129 while providing up to 40 hours of any-reason paid leave under PLAWA.",
+      "whoAffected": "Illinois employers (note separate Cook County and Chicago local paid leave ordinances).",
+      "actionChecklist": [
+        "Harmonize statewide PLAWA leave tracking with City of Chicago paid sick/leave requirements if applicable.",
+        "Add pay ranges and general benefits notes to all external and internal IL job ads.",
+        "Maintain written employee consent prior to using any biometric timekeeping hardware (BIPA)."
+      ]
+    },
+    {
+      "id": "ma-pfml-pay-transparency-2026",
+      "country": "MA",
+      "category": "Compliance",
+      "title": "Massachusetts Pay Transparency Act & Same-Day Final Wage Compliance",
+      "authority": "Mass.gov Labor & Workforce Development",
+      "sourceUrl": "https://www.mass.gov/orgs/executive-office-of-labor-and-workforce-development",
+      "effectiveDate": "Rolling",
+      "publishedDate": "2026-11-12",
+      "whatChanged": "Massachusetts employers with 25+ FTE must include pay ranges in postings, and employers with 100+ FTE must submit annual EEO wage data reports to the Commonwealth.",
+      "whoAffected": "Massachusetts employers and remote-first US companies with MA payroll.",
+      "actionChecklist": [
+        "Prepare final paychecks (including accrued unused vacation) for same-day delivery on involuntary terminations.",
+        "Apply strict Massachusetts ABC test before classifying any worker as a 1099 contractor.",
+        "Confirm MA PFML employer share is properly budgeted for 25+ covered lives."
+      ]
+    },
+    {
+      "id": "tx-twc-fl-everify-2026",
+      "country": "TX",
+      "category": "Payroll & Tax",
+      "title": "Texas Payday Law 6-Day Final Wage Window & Florida E-Verify Reminders",
+      "authority": "Texas Workforce Commission (TWC) & US DOL",
+      "sourceUrl": "https://www.twc.texas.gov/",
+      "effectiveDate": "Rolling",
+      "publishedDate": "2026-11-10",
+      "whatChanged": "Non-income-tax states still carry strict administrative payroll deadlines: Texas enforces a 6-calendar-day final paycheck rule for involuntary terminations, and quarterly SUTA filings apply statewide.",
+      "whoAffected": "Employers operating in Texas, Florida, and other FLSA-baseline US states.",
+      "actionChecklist": [
+        "Run off-cycle payroll promptly in Texas so discharged employees receive final pay within 6 calendar days.",
+        "Ensure written PTO policies clearly state whether unused vacation is paid out upon exit.",
+        "Confirm timely TWC quarterly wage reports and Form I-9 / E-Verify onboarding compliance."
+      ]
+    }
+  ]
+}

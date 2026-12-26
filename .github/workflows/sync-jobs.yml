@@ -1,0 +1,55 @@
+name: Sync US HR Jobs Pipeline
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Run without writing snapshots or submitting indexing deltas'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  sync-jobs:
+    runs-on: ubuntu-latest
+    env:
+      DRY_RUN: ${{ github.event.inputs.dry_run == 'true' && 'true' || 'false' }}
+      APP_URL: ${{ vars.APP_URL || 'https://peopleofficer.com' }}
+      GOOGLE_INDEXING_SERVICE_ACCOUNT: ${{ secrets.GOOGLE_INDEXING_SERVICE_ACCOUNT }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: 1. Sync ATS boards (Greenhouse, Ashby, Lever, SmartRecruiters)
+        run: node scripts/sync-ats-jobs.mjs
+
+      - name: 2. Verify active job link health
+        run: node scripts/verify-job-links.mjs
+
+      - name: 3. Export public/data/jobs.json and public/sitemap.xml
+        run: node scripts/pull-firestore-jobs.mjs
+
+      - name: 4. Submit Google Indexing API deltas
+        run: node scripts/notify-google-indexing.mjs
+
+      - name: 5. Generate WEEKLY_DROP.md summary
+        run: node scripts/generate-community-exports.mjs
+
+      - name: Commit updated snapshots
+        if: env.DRY_RUN != 'true'
+        run: |
+          git config user.name "peopleofficer-bot"
+          git config user.email "bot@peopleofficer.com"
+          git add public/data/jobs.json public/sitemap.xml WEEKLY_DROP.md
+          git diff --cached --quiet || git commit -m "chore(jobs): automated 6-hour US HR job sync"
+          git push

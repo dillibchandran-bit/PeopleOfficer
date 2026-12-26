@@ -1,0 +1,6 @@
+{
+  "name": "PeopleOfficer - US HR Tools, Formulas & State Compliance",
+  "description": "United States Human Resources calculators, FLSA/IRS/WARN statutory formulas, federal and state compliance calendars, and regulatory briefs for US HR professionals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

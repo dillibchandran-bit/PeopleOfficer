@@ -1,0 +1,15 @@
+# STAGING MODE (*.pages.dev): Keep Disallow: / active while testing on Cloudflare's free subdomain
+# so Google does not index staging URLs before your custom .com domain is connected.
+#
+# PRODUCTION MODE (peopleofficer.com): Replace the staging block with:
+# User-agent: *
+# Allow: /
+# User-agent: Mediapartners-Google
+# Allow: /
+# Sitemap: https://peopleofficer.com/sitemap.xml
+
+User-agent: *
+Disallow: /
+
+User-agent: Mediapartners-Google
+Allow: /

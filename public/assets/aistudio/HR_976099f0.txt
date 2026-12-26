@@ -1,0 +1,68 @@
+You are a senior full-stack engineer and product designer. Build a production-quality web app called "PeopleHub": an all-in-one workspace for Human Resources professionals. It replaces the many websites, spreadsheets and tools HR people use daily with one place for news, laws, metrics, benchmarks, templates, case management and an AI assistant.
+
+I have attached 5 screen mockups as visual references. Match their layout, hierarchy and tone.
+
+## Tech
+- React + TypeScript + Vite, Tailwind CSS, React Router, Recharts (or inline SVG) for charts.
+- Gemini API via @google/genai for all AI features. Read the key from an environment variable; never hard-code it.
+- Put all data behind a service layer (src/services/*) that returns MOCK data now, so I can swap in real APIs later (HRIS, news feeds, benchmark providers). Do not invent real statistics or real news: use clearly labelled placeholders like "[Sample headline]" and "[x]%".
+- Responsive (desktop first, usable at phone width), keyboard accessible, WCAG AA contrast, real <button>/<a>/<label> elements, aria-labels on icon-only buttons.
+
+## Design system
+- Background ivory #FAF9F5, text #141413, muted text #5F5E5A, borders #E6E3DA, cards white with 12px radius.
+- Primary accent #B5502F (white text on it), tag/chip fill #F1EEE6.
+- Font: Inter. Calm, uncluttered, no gradients, no emoji, no stock illustrations.
+- Left sidebar (230px) + main content. Buttons min height 44px. Chips are pill shaped; selected chip is dark (#141413) with white text.
+
+## Screens and routes
+
+1. /today (HR Hub home)
+- Global search bar ("Search news, laws, benchmarks, templates, or ask the assistant") with an "Ask Assistant" button.
+- Filter chips: Region (India, Germany, UK, add more) and Industry (add more). Filters apply to the whole page and persist.
+- "What HR needs to know today": a news and updates feed with category tabs (All, Law, Hiring, Pay). Each item shows category tag, source and date, headline, and an AI summary line ("what changes, who is affected, what to update"). Actions: Save, Share with team, Turn into policy update.
+- Right column: metrics at a glance (your value vs industry value), a compliance calendar of upcoming due dates, and an "Assistant suggests" card that links a law update to the policy it affects with a "Draft policy update" button.
+
+2. /metrics (Metrics and benchmarks)
+- Four KPI cards with sparkline trends: Attrition, Time to hire, Cost per hire, Offer acceptance.
+- "You versus industry" comparison bars (your company in accent color, industry in grey) with a source and date line.
+- Filters: period, industry, company size.
+- "Explain this metric" button: sends the metric, its trend and a data summary to Gemini and shows a plain-language explanation of likely drivers. It must say clearly when data is too thin to conclude.
+- Definition card for each metric, and Export (board slide as PPTX or PDF, spreadsheet as CSV or XLSX).
+
+3. /cases (Employee relations workspace)
+- Case list and case detail (e.g. ER-0142, Grievance, Confidential tag).
+- Three columns: timeline of events with an "Add evidence" action; an AI-drafted neutral investigation summary (editable, with "Regenerate neutral tone"); a right panel with a compliance check (with cited sources and a "last verified" date), a pattern signal visible only to the case owner, and a "Human decides" card.
+- Role-based access: only assigned HR and Legal can open a case. Log every view in an audit trail.
+- The AI must never recommend discipline or an outcome. It separates facts from allegations, shows both accounts without concluding, and flags missing information.
+
+4. /help (Employee self-service chat, also embeddable as a widget)
+- Chat grounded ONLY in uploaded company policy documents (RAG: chunk, embed, retrieve). Every answer cites the policy name, section and last-updated date, and offers an action button such as "Start leave request".
+- If a message is sensitive (harassment, a complaint about a manager, health, legal threats), do not answer substantively. Offer "Talk to HR" and state what is and is not shared with the manager.
+- If no policy covers the question, say so and route to HR instead of guessing.
+
+5. Remaining nav pages (build simple versions): News, Laws and compliance, Benchmarks, Templates (offer letter, JD, warning letter, with variable fields), Tools and calculators (notice period, gratuity, leave balance, with the formula and assumptions shown), Learning, Saved.
+
+## Core features
+- Unified search across news, laws, templates, saved items and policies, with grouped results.
+- Country switcher that changes laws, holidays, currency, date formats and templates. Seed with India, Germany, UK.
+- Every legal or compliance statement must show its source and a "last verified" date, plus an "Ask counsel" escalation button. Never present legal output as final.
+- Save, share and comment on any item. Notifications for due dates and law changes that match saved filters.
+- Settings: roles (HR admin, HR partner, Legal, Employee), data region, language.
+
+## AI behavior rules (put these in the Gemini system prompt)
+- Human decides, assistant prepares. Never automate hiring, firing, pay or disciplinary decisions.
+- Cite sources for every factual or legal claim. If unsure or the law is ambiguous, say so and suggest a lawyer.
+- Use neutral, bias-aware language. Flag vague or biased wording in drafts.
+- Do not reveal confidential case data outside the case's permitted users.
+- Keep answers short, plain, and in the user's language.
+
+## Data model (TypeScript types)
+User, Role, Organization, Region, NewsItem, LawUpdate, Policy, PolicyChunk, Metric, MetricSeries, Benchmark, Case, CaseEvent, Evidence, AuditLog, Template, CalendarItem, SavedItem.
+
+## Build order
+Phase 1: layout, design system, routing, mock services, screens 1 and 2.
+Phase 2: Gemini integration for summaries and "Explain this metric".
+Phase 3: cases workspace with roles and audit log.
+Phase 4: policy RAG chat and escalation flow.
+Phase 5: templates, calculators, export.
+After each phase, run the app, fix errors, and tell me what to review. Start with Phase 1 now, and ask me only if something blocks you.
