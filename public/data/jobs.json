@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-26T17:41:00.819Z",
+  "lastSyncedAt": "2026-12-26T21:50:18.900Z",
   "totalActive": 83,
   "disclosedPayCount": 49,
   "uniqueCompanies": 15,
@@ -48,7 +48,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:39.984Z"
+      "lastHealthCheckedAt": "2026-12-26T21:49:54.444Z"
     },
     {
       "id": "gusto-benefits-support-advocate-future-oppor-5a5f5b",
@@ -89,7 +89,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:40.135Z"
+      "lastHealthCheckedAt": "2026-12-26T21:49:54.597Z"
     },
     {
       "id": "gusto-licensed-benefits-advisor-future-oppor-c12d6e",
@@ -129,7 +129,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:40.299Z"
+      "lastHealthCheckedAt": "2026-12-26T21:49:54.760Z"
     },
     {
       "id": "gusto-embedded-payroll-partner-support-speci-3dd75e",
@@ -169,7 +169,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:40.414Z"
+      "lastHealthCheckedAt": "2026-12-26T21:49:54.948Z"
     },
     {
       "id": "notion-americas-workplace-lead-e20531",
@@ -214,7 +214,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:40.694Z"
+      "lastHealthCheckedAt": "2026-12-26T21:49:55.295Z"
     },
     {
       "id": "lyft-executive-business-partner-7105bd",
@@ -259,7 +259,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:41.010Z"
+      "lastHealthCheckedAt": "2026-12-26T21:49:55.555Z"
     },
     {
       "id": "notion-people-partner-foundation-b6ddb4",
@@ -304,7 +304,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:41.236Z"
+      "lastHealthCheckedAt": "2026-12-26T21:49:55.862Z"
     },
     {
       "id": "coinbase-people-operations-associate-general-98110c",
@@ -350,7 +350,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:41.313Z"
+      "lastHealthCheckedAt": "2026-12-26T21:49:55.939Z"
     },
     {
       "id": "plaid-gtm-recruiter-860b8b",
@@ -387,7 +387,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:41.653Z"
+      "lastHealthCheckedAt": "2026-12-26T21:49:56.314Z"
     },
     {
       "id": "figma-hris-program-manager-integrations-d7d10a",
@@ -435,7 +435,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:41.854Z"
+      "lastHealthCheckedAt": "2026-12-26T21:49:56.640Z"
     },
     {
       "id": "stripe-people-operations-specialist-offboard-316369",
@@ -474,7 +474,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:42.363Z"
+      "lastHealthCheckedAt": "2026-12-26T21:49:57.349Z"
     },
     {
       "id": "robinhood-internal-audit-senior-associate-af8474",
@@ -519,7 +519,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:42.518Z"
+      "lastHealthCheckedAt": "2026-12-26T21:49:57.664Z"
     },
     {
       "id": "robinhood-senior-engineering-manager-6f3b85",
@@ -564,7 +564,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:42.703Z"
+      "lastHealthCheckedAt": "2026-12-26T21:49:57.915Z"
     },
     {
       "id": "stripe-people-systems-recruiting-administrat-2edd2e",
@@ -602,7 +602,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:43.166Z"
+      "lastHealthCheckedAt": "2026-12-26T21:49:58.702Z"
     },
     {
       "id": "robinhood-manager-global-mobility-immigratio-377f3f",
@@ -648,7 +648,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:43.323Z"
+      "lastHealthCheckedAt": "2026-12-26T21:49:58.921Z"
     },
     {
       "id": "figma-l-d-onboarding-partner-b8e26c",
@@ -694,7 +694,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:43.498Z"
+      "lastHealthCheckedAt": "2026-12-26T21:49:59.141Z"
     },
     {
       "id": "gusto-product-marketing-lead-employee-benefi-0437cc",
@@ -740,7 +740,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:43.600Z"
+      "lastHealthCheckedAt": "2026-12-26T21:49:59.302Z"
     },
     {
       "id": "cloudflare-principal-sales-compensation-stra-3f9983",
@@ -783,7 +783,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:43.781Z"
+      "lastHealthCheckedAt": "2026-12-26T21:49:59.546Z"
     },
     {
       "id": "robinhood-data-solutions-analytics-senior-an-b93fde",
@@ -829,7 +829,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:44.022Z"
+      "lastHealthCheckedAt": "2026-12-26T21:49:59.893Z"
     },
     {
       "id": "robinhood-senior-credit-business-analyst-9a942a",
@@ -875,7 +875,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:44.195Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:00.163Z"
     },
     {
       "id": "ramp-office-manager-sf-87b54f",
@@ -914,7 +914,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:44.429Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:00.476Z"
     },
     {
       "id": "openai-senior-labour-relations-partner-18cfcc",
@@ -952,7 +952,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:44.655Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:00.742Z"
     },
     {
       "id": "openai-senior-employment-investigations-part-6d5007",
@@ -991,7 +991,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:44.897Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:00.995Z"
     },
     {
       "id": "openai-senior-employee-relations-partner-af75ab",
@@ -1030,7 +1030,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:45.133Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:01.302Z"
     },
     {
       "id": "stripe-recruiting-biz-ops-business-analyst-004609",
@@ -1067,7 +1067,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:45.632Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:01.995Z"
     },
     {
       "id": "lyft-program-manager-workforce-planning-vend-9b3a02",
@@ -1114,7 +1114,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:45.713Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:02.057Z"
     },
     {
       "id": "stripe-people-process-optimization-specialis-f4f9a5",
@@ -1150,7 +1150,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:46.281Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:02.864Z"
     },
     {
       "id": "gusto-cx-business-recruiter-2f0d09",
@@ -1191,7 +1191,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:46.411Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:03.003Z"
     },
     {
       "id": "dropbox-senior-program-manager-talent-acquis-728f16",
@@ -1232,7 +1232,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:47.329Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:03.603Z"
     },
     {
       "id": "plaid-technical-recruiter-specialized-eng-d50f9d",
@@ -1269,7 +1269,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:47.632Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:04.002Z"
     },
     {
       "id": "gitlab-senior-recruiter-security-bde119",
@@ -1313,7 +1313,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:47.749Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:04.136Z"
     },
     {
       "id": "gitlab-senior-recruiter-product-31b3c7",
@@ -1357,7 +1357,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:47.860Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:04.303Z"
     },
     {
       "id": "ramp-people-strategy-m-a-lead-0de08e",
@@ -1397,7 +1397,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:47.894Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:04.573Z"
     },
     {
       "id": "gitlab-principal-executive-recruiter-r-d-ffc2d5",
@@ -1441,7 +1441,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:48.005Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:04.728Z"
     },
     {
       "id": "gitlab-junior-talent-operations-specialist-007dfe",
@@ -1485,7 +1485,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:48.154Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:04.885Z"
     },
     {
       "id": "stripe-gtm-recruiter-openrouter-fixed-term-56b5dc",
@@ -1522,7 +1522,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:48.653Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:05.598Z"
     },
     {
       "id": "stripe-technical-recruiter-openrouter-fixed--1ac093",
@@ -1559,7 +1559,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:49.057Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:06.289Z"
     },
     {
       "id": "lyft-people-business-partner-727275",
@@ -1604,7 +1604,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:49.139Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:06.349Z"
     },
     {
       "id": "gitlab-senior-recruiter-public-sector-gtm-c0fb23",
@@ -1648,7 +1648,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:49.270Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:06.490Z"
     },
     {
       "id": "lyft-senior-people-project-manager-18748c",
@@ -1691,7 +1691,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:49.322Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:06.550Z"
     },
     {
       "id": "gusto-product-counsel-hr-products-43d2ea",
@@ -1732,7 +1732,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:49.508Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:06.689Z"
     },
     {
       "id": "robinhood-benefits-partner-a21fd8",
@@ -1778,7 +1778,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:49.663Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:07.056Z"
     },
     {
       "id": "figma-manager-recruiting-engineering-4798c1",
@@ -1824,7 +1824,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:49.817Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:07.335Z"
     },
     {
       "id": "notion-global-mobility-manager-6fbcda",
@@ -1869,7 +1869,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:50.073Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:07.625Z"
     },
     {
       "id": "openai-program-manager-m-a-recruiting-people-578a12",
@@ -1908,7 +1908,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:50.344Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:07.933Z"
     },
     {
       "id": "ramp-senior-brand-design-recruiter-8c9f95",
@@ -1945,7 +1945,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:50.375Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:08.325Z"
     },
     {
       "id": "ramp-recruiting-coordinator-temporary-full-t-f8c5d7",
@@ -1984,7 +1984,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:50.611Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:09.211Z"
     },
     {
       "id": "stripe-recruiting-scheduler-9c705b",
@@ -2019,7 +2019,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:51.182Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:09.923Z"
     },
     {
       "id": "gitlab-principal-executive-recruiter-gtm-110f8e",
@@ -2063,7 +2063,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:51.339Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:10.072Z"
     },
     {
       "id": "figma-people-partner-fdb77e",
@@ -2109,7 +2109,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:51.522Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:10.288Z"
     },
     {
       "id": "robinhood-people-partner-14fb21",
@@ -2154,7 +2154,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:51.675Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:10.572Z"
     },
     {
       "id": "datadog-director-people-business-partner-ce9a0c",
@@ -2200,7 +2200,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:51.849Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:10.692Z"
     },
     {
       "id": "plaid-contract-recruiter-b6341e",
@@ -2237,7 +2237,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:52.174Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:11.076Z"
     },
     {
       "id": "plaid-people-operations-manager-74ce8d",
@@ -2277,7 +2277,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:52.481Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:11.446Z"
     },
     {
       "id": "notion-executive-operations-partner-epd-exec-c2a84a",
@@ -2321,7 +2321,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:52.791Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:11.696Z"
     },
     {
       "id": "gitlab-manager-sales-recruiting-amer-f9641b",
@@ -2364,7 +2364,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:52.948Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:11.837Z"
     },
     {
       "id": "datadog-immigration-and-mobility-program-lea-9a8e0d",
@@ -2412,7 +2412,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:53.062Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:12.003Z"
     },
     {
       "id": "robinhood-senior-payroll-tax-specialist-d7b99b",
@@ -2464,7 +2464,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:53.421Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:12.212Z"
     },
     {
       "id": "ramp-people-business-partner-g-a-890fd7",
@@ -2504,7 +2504,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:53.671Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:12.495Z"
     },
     {
       "id": "notion-business-recruiter-foundation-g-a-31aa3d",
@@ -2548,7 +2548,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:53.970Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:12.789Z"
     },
     {
       "id": "lyft-senior-payroll-accountant-3a7337",
@@ -2594,7 +2594,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:54.023Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:12.861Z"
     },
     {
       "id": "datadog-manager-business-recruiting-gtm-2fc86c",
@@ -2639,7 +2639,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:54.145Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:12.960Z"
     },
     {
       "id": "datadog-learning-technology-specialist-58cc2a",
@@ -2684,7 +2684,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:54.261Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:13.132Z"
     },
     {
       "id": "airbnb-senior-data-scientist-people-analytic-04c8b4",
@@ -2730,7 +2730,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:55.057Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:13.755Z"
     },
     {
       "id": "openai-global-candidate-experience-manager-b45f1a",
@@ -2770,7 +2770,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:55.363Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:13.832Z"
     },
     {
       "id": "openai-compensation-programs-operations-lead-2ee86b",
@@ -2808,7 +2808,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:56.189Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:14.187Z"
     },
     {
       "id": "ramp-lead-recruiter-executive-1d1899",
@@ -2847,7 +2847,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:56.430Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:14.557Z"
     },
     {
       "id": "ramp-technical-sourcer-engineering-contract-908f23",
@@ -2886,7 +2886,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:56.466Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:14.857Z"
     },
     {
       "id": "datadog-director-recruiting-operations-a6ca29",
@@ -2933,7 +2933,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:56.568Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:14.959Z"
     },
     {
       "id": "openai-systems-enablement-lead-recruiting-op-8ee339",
@@ -2971,7 +2971,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:57.381Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:15.254Z"
     },
     {
       "id": "coinbase-principal-recruiter-48e163",
@@ -3016,7 +3016,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:57.449Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:15.316Z"
     },
     {
       "id": "openai-hrbp-strategy-finance-and-people-7fd553",
@@ -3053,7 +3053,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:57.762Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:15.624Z"
     },
     {
       "id": "coinbase-forward-deployed-engineer-intern-hr-74987b",
@@ -3094,7 +3094,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:57.824Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:15.684Z"
     },
     {
       "id": "gitlab-recruiter-sales-amer-8ac0c7",
@@ -3138,7 +3138,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:57.929Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:15.836Z"
     },
     {
       "id": "notion-recruiting-coordinator-amer-2a3da3",
@@ -3184,7 +3184,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:58.231Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:16.090Z"
     },
     {
       "id": "datadog-compensation-specialist-94b3cb",
@@ -3230,7 +3230,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:58.413Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:16.231Z"
     },
     {
       "id": "datadog-compensation-program-manager-ecda4c",
@@ -3277,7 +3277,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:58.665Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:16.386Z"
     },
     {
       "id": "stripe-people-partner-go-to-market-90002c",
@@ -3312,7 +3312,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:59.133Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:17.065Z"
     },
     {
       "id": "ramp-senior-analyst-employee-lifecycle-data--009e44",
@@ -3353,7 +3353,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:40:59.950Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:17.966Z"
     },
     {
       "id": "notion-payroll-analyst-americas-d2f110",
@@ -3399,7 +3399,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:41:00.241Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:18.255Z"
     },
     {
       "id": "notion-head-of-sales-recruiting-amer-a5a263",
@@ -3444,7 +3444,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:41:00.510Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:18.562Z"
     },
     {
       "id": "gusto-compensation-partner-83cf95",
@@ -3493,7 +3493,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:41:00.656Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:18.738Z"
     },
     {
       "id": "datadog-manager-business-recruiting-enterpri-cd0482",
@@ -3538,7 +3538,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-26T17:41:00.750Z"
+      "lastHealthCheckedAt": "2026-12-26T21:50:18.843Z"
     }
   ]
 }
