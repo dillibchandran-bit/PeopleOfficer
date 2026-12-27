@@ -1,6 +1,6 @@
 # PeopleOfficer Weekly US HR Job Drop (2026-12-27)
 
-Active US HR Openings: **83** | Unique Employers: **15** | Disclosed Pay: **49**
+Active US HR Openings: **84** | Unique Employers: **15** | Disclosed Pay: **50**
 
 Browse all roles: https://peopleofficer.com/jobs
 
