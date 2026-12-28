@@ -1,7 +1,7 @@
 {
-  "lastSyncedAt": "2026-12-28T06:32:55.864Z",
-  "totalActive": 84,
-  "disclosedPayCount": 50,
+  "lastSyncedAt": "2026-12-28T22:28:42.870Z",
+  "totalActive": 85,
+  "disclosedPayCount": 51,
   "uniqueCompanies": 15,
   "jobs": [
     {
@@ -48,7 +48,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:33.501Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:26.298Z"
     },
     {
       "id": "gusto-benefits-support-advocate-future-oppor-5a5f5b",
@@ -89,7 +89,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:33.667Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:26.408Z"
     },
     {
       "id": "gusto-licensed-benefits-advisor-future-oppor-c12d6e",
@@ -129,7 +129,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:33.829Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:26.507Z"
     },
     {
       "id": "gusto-embedded-payroll-partner-support-speci-3dd75e",
@@ -169,7 +169,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:34.003Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:26.598Z"
     },
     {
       "id": "notion-americas-workplace-lead-e20531",
@@ -214,7 +214,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:34.373Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:26.867Z"
     },
     {
       "id": "lyft-executive-business-partner-7105bd",
@@ -259,7 +259,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:34.589Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:26.940Z"
     },
     {
       "id": "notion-people-partner-foundation-b6ddb4",
@@ -304,7 +304,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:34.909Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:27.137Z"
     },
     {
       "id": "coinbase-people-operations-associate-general-98110c",
@@ -350,7 +350,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:34.980Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:27.178Z"
     },
     {
       "id": "plaid-gtm-recruiter-860b8b",
@@ -387,7 +387,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:35.365Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:27.544Z"
     },
     {
       "id": "figma-hris-program-manager-integrations-d7d10a",
@@ -435,7 +435,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:35.637Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:27.671Z"
     },
     {
       "id": "stripe-people-operations-specialist-offboard-316369",
@@ -474,7 +474,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:35.988Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:28.008Z"
     },
     {
       "id": "robinhood-internal-audit-senior-associate-af8474",
@@ -519,7 +519,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:36.258Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:28.252Z"
     },
     {
       "id": "robinhood-senior-engineering-manager-6f3b85",
@@ -564,7 +564,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:36.531Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:28.440Z"
     },
     {
       "id": "stripe-people-systems-recruiting-administrat-2edd2e",
@@ -602,7 +602,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:36.881Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:28.839Z"
     },
     {
       "id": "robinhood-manager-global-mobility-immigratio-377f3f",
@@ -648,7 +648,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:37.108Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:29.039Z"
     },
     {
       "id": "figma-l-d-onboarding-partner-b8e26c",
@@ -694,7 +694,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:37.339Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:29.184Z"
     },
     {
       "id": "gusto-product-marketing-lead-employee-benefi-0437cc",
@@ -740,7 +740,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:37.482Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:29.298Z"
     },
     {
       "id": "cloudflare-principal-sales-compensation-stra-3f9983",
@@ -783,7 +783,53 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:37.673Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:29.475Z"
+    },
+    {
+      "id": "robinhood-strategy-and-operations-manager-14b408",
+      "title": "Strategy and Operations Manager",
+      "company": "Robinhood",
+      "companyWebsite": "https://robinhood.com",
+      "fingerprint": "robinhood--strategy-and-operations-manager--new-york-ny",
+      "location": "New York, NY",
+      "city": "New York",
+      "state": "NY",
+      "country": "US",
+      "isRemote": false,
+      "workMode": "On-site",
+      "applicantLocationRequirements": "US",
+      "category": "Talent Acquisition / Recruiting",
+      "experienceLevel": "Manager",
+      "employmentType": "FULL_TIME",
+      "salary": {
+        "min": 242299,
+        "max": 278643,
+        "currency": "USD",
+        "unit": "YEAR"
+      },
+      "salaryDisclosed": true,
+      "description": "Join us in building the future of finance.\n\n Our mission is to democratize finance for all. An estimated $124 trillion of assets will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you’re ready to be at the epicenter of this historic cultural and financial shift, keep reading.\n\n About the team + role\n\n We are building an elite team, applying frontier technologies to the world’s biggest financial problems. We’re looking for bold thinkers. Sharp problem-solvers. Builders who are wired to make an impact. Robinhood isn’t a place for complacency, it’s where ambitious people do the best work of their careers. We’re a high-performing, fast-moving team with ethics at the center of everything we do. Expectations are high, and so are the rewards. We're looking for an exceptional Strategy and Operations Manager to help shape the future of our core platforms, products, and customer experiences. FinTech is one of the most complex and rapidly evolving spaces in technology, and the challenges we're tackling require deep innovation, critical thinking, and scale that don't always have strong precedents. You'll take on a highly influential role shaping vision and execution across key strategic initiatives. You'll partner with cross-functional leaders, contribute to high-impact decisions, guide complex projects from concept to completion, and mentor others on the team. This is a role for someone who leverages modern tools and cutting-edge methodologies as a core part of how they solve problems, and raises the bar for everyone around them.\n\n This role is based in our New York, NY, with in-person attendance expected at least three days per week.\n\n At Robinhood, we believe in the power of in-person work to accelerate progress, spark innovation, and strengthen community. Our office experience is intentional, energizing, and designed to fully support high-performing teams.\n\n What you'll do\n\n Partner with cross-functional stakeholders (Engineering, Finance, Legal, Product) to execute a prioritized pipeline of 0→1 initiatives aligned to team Objectives and Key Results (OKRs) and broader business objectives. Drive development and launch of new products and business lines, translating ambiguous problem spaces into structured plans, operational workflows, and scalable solutions. Support onboarding and integration of strategic partners, coordinating across internal teams to ensure seamless execution and alignment with product and operational requirements. Identify and implement high-impact initiatives with external partners to improve operational efficiency, optimize unit economics, and drive product-level enhancements. Analyze complex business problems using quantitative and qualitative data (e.g., Superset, Excel, etc.) to generate insights, inform strategy, and influence decision-making. Lead end-to-end project execution, including scoping, data collection, analysis, synthesis of findings, and presenting data-driven recommendations to senior stakeholders. Manage vendor operations, including monthly cost tracking, performance monitoring, stakeholder communications, and KPI reporting. Build and maintain strong working relationships with internal and external partners to align on priorities, define project scope, and drive initiatives that improve customer experience and growth. Stay current on industry trends, competitive landscape, and best practices, and apply insights to inform strategic direction and ongoing initiatives. Telecommuting permitted.\n\n What you bring\n\n• Bachelor's Degree or foreign equivalent in Accounting, Statistics, Computer Science, Economics, Financial Engineering or related field plus seven years of progressively responsible years of experience in job offered or related occupation.\n\n• Education and/or experience must include:\n\n• Excel;\n\n• Data-driven decision-making;\n\n• Business performance analysis, KPI development, and operational reporting;\n\n• Vendor management and partner operations;\n\n• Market research and competitive benchmarking; and\n\n• Project management.\n\n What we offer\n\n• Challenging, high-impact work to grow your career.\n\n• Performance driven compensation with multipliers for outsized impact, bonus programs, equity ownership, and 401(k) matching.\n\n• Best in class benefits to fuel your work, including 100% paid health insurance for employees with 90% coverage for dependents.\n\n• Lifestyle wallet - a highly flexible benefits spending account for wellness, learning, and more.\n\n• Employer-paid life & disability insurance, fertility benefits, and mental health benefits.\n\n• Time off to recharge including company holidays, paid time off, sick time, parental leave, and more!\n\n• Exceptional office experience with catered meals, events, and comfortable workspaces.\n\n In addition to the base pay range listed below, this role is also eligible for bonus opportunities + equity + benefits. Base pay for the successful applicant will depend on a variety of job-related factors, which may include education, training, experience, location, business needs, or market demands. The expected base pay range for this role is based on the location where the work will be performed and is aligned to the corresponding compensation zone.\n\n Base Pay Range: $242,299 - $278,643 per year\n\n To Apply: Apply by clicking APPLY NOW. Indicate job code 12260146 in your application.\n\n Click here to learn more about our Total Rewards, which vary by region and entity.\n\n If our mission energizes you and you’re ready to build the future of finance, we look forward to seeing your application.\n\n AI Usage Disclosure: Robinhood uses artificial intelligence (AI) tools to support parts of our recruiting process. These tools enhance the efficiency and consistency of our hiring process; however, all hiring decisions are made by our hiring teams.\n\n Application Limit: Candidates may submit no more than 3 applications in any 90 days. Within that time, they may apply to each role only once.\n\n Robinhood provides equal opportunity for all applicants, offers reasonable accommodations upon request, and complies with applicable equal employment and privacy laws. Inclusion is built into how we hire and work—welcoming different backgrounds, perspectives, and experiences so everyone can do their best. Please review the Privacy Policy for your country of application.",
+      "descriptionHtml": "<p><h2>Join us in building the future of finance.</h2>\n<p>Our mission is to democratize finance for all. <a href=\"https://www.cerulli.com/press-releases/cerulli-anticipates-124-trillion-in-wealth-will-transfer-through-2048\" target=\"_blank\" rel=\"noopener noreferrer\">An estimated $124 trillion of assets</a> will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you’re ready to be at the epicenter of this historic cultural and financial shift, keep reading.</p></p>\n\n\n\n<p><strong>About the team + role</strong></p>\n<p>We are building an elite team, applying frontier technologies to the world’s biggest financial problems. We’re looking for bold thinkers. Sharp problem-solvers. Builders who are wired to make an impact. Robinhood isn’t a place for complacency, it’s where ambitious people do the best work of their careers. We’re a high-performing, fast-moving team with ethics at the center of everything we do. Expectations are high, and so are the rewards. We're looking for an exceptional Strategy and Operations Manager to help shape the future of our core platforms, products, and customer experiences. FinTech is one of the most complex and rapidly evolving spaces in technology, and the challenges we're tackling require deep innovation, critical thinking, and scale that don't always have strong precedents. You'll take on a highly influential role shaping vision and execution across key strategic initiatives. You'll partner with cross-functional leaders, contribute to high-impact decisions, guide complex projects from concept to completion, and mentor others on the team. This is a role for someone who leverages modern tools and cutting-edge methodologies as a core part of how they solve problems, and raises the bar for everyone around them.</p>\n<p>This role is based in our New York, NY, with in-person attendance expected at least three days per week.</p>\n<p>At Robinhood, we believe in the power of in-person work to accelerate progress, spark innovation, and strengthen community. Our office experience is intentional, energizing, and designed to fully support high-performing teams.</p>\n<p><strong>What you'll do</strong></p>\n<p>Partner with cross-functional stakeholders (Engineering, Finance, Legal, Product) to execute a prioritized pipeline of 0→1 initiatives aligned to team Objectives and Key Results (OKRs) and broader business objectives. Drive development and launch of new products and business lines, translating ambiguous problem spaces into structured plans, operational workflows, and scalable solutions. Support onboarding and integration of strategic partners, coordinating across internal teams to ensure seamless execution and alignment with product and operational requirements. Identify and implement high-impact initiatives with external partners to improve operational efficiency, optimize unit economics, and drive product-level enhancements. Analyze complex business problems using quantitative and qualitative data (e.g., Superset, Excel, etc.) to generate insights, inform strategy, and influence decision-making. Lead end-to-end project execution, including scoping, data collection, analysis, synthesis of findings, and presenting data-driven recommendations to senior stakeholders. Manage vendor operations, including monthly cost tracking, performance monitoring, stakeholder communications, and KPI reporting. Build and maintain strong working relationships with internal and external partners to align on priorities, define project scope, and drive initiatives that improve customer experience and growth. Stay current on industry trends, competitive landscape, and best practices, and apply insights to inform strategic direction and ongoing initiatives. Telecommuting permitted.</p>\n<p><strong>What you bring</strong></p>\n<ul>\n<li>Bachelor's Degree or foreign equivalent in Accounting, Statistics, Computer Science, Economics, Financial Engineering or related field plus seven years of progressively responsible years of experience in job offered or related occupation.&nbsp;</li>\n<li>Education and/or experience must include:</li>\n</ul>\n<ol>\n<li>Excel;</li>\n<li>Data-driven decision-making;</li>\n<li>Business performance analysis, KPI development, and operational reporting;</li>\n<li>Vendor management and partner operations;</li>\n<li>Market research and competitive benchmarking; and</li>\n<li>Project management.</li>\n</ol>\n<p><strong>What we offer</strong></p>\n<ul>\n<li>Challenging, high-impact work to grow your career.</li>\n<li>Performance driven compensation with multipliers for outsized impact, bonus programs, equity ownership, and 401(k) matching.</li>\n<li>Best in class benefits to fuel your work, including 100% paid health insurance for employees with 90% coverage for dependents.</li>\n<li>Lifestyle wallet - a highly flexible benefits spending account for wellness, learning, and more.</li>\n<li>Employer-paid life &amp; disability insurance, fertility benefits, and mental health benefits.</li>\n<li>Time off to recharge including company holidays, paid time off, sick time, parental leave, and more!</li>\n<li>Exceptional office experience with catered meals, events, and comfortable workspaces.</li>\n</ul>\n<p>In addition to the base pay range listed below, this role is also eligible for bonus opportunities + equity + benefits. Base pay for the successful applicant will depend on a variety of job-related factors, which may include education, training, experience, location, business needs, or market demands. The expected base pay range for this role is based on the location where the work will be performed and is aligned to the corresponding compensation zone.</p>\n<p>Base Pay Range: $242,299 - $278,643 per year</p>\n<p><strong>To Apply: </strong>Apply by clicking APPLY NOW. Indicate job code 12260146 in your application.</p>\n\n\n\n<p><p>Click <a href=\"https://careers.robinhood.com/benefits\" target=\"_blank\" rel=\"noopener noreferrer\">here</a> to learn more about our Total Rewards, which vary by region and entity.</p>\n<p>If our mission energizes you and you’re ready to build the future of finance, we look forward to seeing your application.</p>\n<p><strong>AI Usage Disclosure:</strong> Robinhood uses artificial intelligence (AI) tools to support parts of our recruiting process. These tools enhance the efficiency and consistency of our hiring process; however, all hiring decisions are made by our hiring teams.</p>\n<p><strong>Application Limit:</strong> Candidates may submit no more than 3 applications in any 90 days. Within that time, they may apply to each role only once.</p>\n<p>Robinhood provides equal opportunity for all applicants, offers reasonable accommodations upon request, and complies with applicable equal employment and privacy laws. Inclusion is built into how we hire and work—welcoming different backgrounds, perspectives, and experiences so everyone can do their best. Please review the&nbsp;<a href=\"https://careers.robinhood.com/applicantprivacypolicy\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a> for your country of application.</p></p>",
+      "responsibilities": [],
+      "qualifications": [],
+      "skills": [
+        "FMLA/ADA",
+        "Onboarding"
+      ],
+      "applyUrl": "https://boards.greenhouse.io/robinhood/jobs/8469689?t=gh_src=&gh_jid=8469689",
+      "datePosted": "2026-12-09",
+      "postedAt": "2026-12-09T18:59:21.000Z",
+      "validThrough": "2027-02-07",
+      "status": "ACTIVE",
+      "source": "AUTOMATED_SYNC",
+      "atsProvider": "Greenhouse",
+      "atsVerified": true,
+      "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/robinhood/jobs/8469689",
+      "featured": false,
+      "viewsCount": 0,
+      "closedReportCount": 0,
+      "healthStatus": "HEALTHY",
+      "lastHealthCheckedAt": "2026-12-28T22:28:29.683Z"
     },
     {
       "id": "robinhood-data-solutions-analytics-senior-an-b93fde",
@@ -829,7 +875,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:37.867Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:29.871Z"
     },
     {
       "id": "robinhood-senior-credit-business-analyst-9a942a",
@@ -875,7 +921,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:38.102Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:30.061Z"
     },
     {
       "id": "ramp-office-manager-sf-87b54f",
@@ -914,7 +960,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:38.447Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:30.336Z"
     },
     {
       "id": "openai-senior-labour-relations-partner-18cfcc",
@@ -952,7 +998,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:38.777Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:30.548Z"
     },
     {
       "id": "openai-senior-employment-investigations-part-6d5007",
@@ -991,7 +1037,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:39.113Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:30.748Z"
     },
     {
       "id": "openai-senior-employee-relations-partner-af75ab",
@@ -1030,7 +1076,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:39.417Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:31.023Z"
     },
     {
       "id": "stripe-recruiting-biz-ops-business-analyst-004609",
@@ -1067,7 +1113,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:39.822Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:31.420Z"
     },
     {
       "id": "lyft-program-manager-workforce-planning-vend-9b3a02",
@@ -1114,7 +1160,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:40.020Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:31.483Z"
     },
     {
       "id": "stripe-people-process-optimization-specialis-f4f9a5",
@@ -1150,7 +1196,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:40.438Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:31.876Z"
     },
     {
       "id": "gusto-cx-business-recruiter-2f0d09",
@@ -1191,7 +1237,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:40.589Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:31.972Z"
     },
     {
       "id": "dropbox-senior-program-manager-talent-acquis-728f16",
@@ -1232,7 +1278,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:40.971Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:32.513Z"
     },
     {
       "id": "plaid-technical-recruiter-specialized-eng-d50f9d",
@@ -1269,7 +1315,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:41.364Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:32.846Z"
     },
     {
       "id": "gitlab-senior-recruiter-security-bde119",
@@ -1313,7 +1359,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:41.479Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:32.987Z"
     },
     {
       "id": "gitlab-senior-recruiter-product-31b3c7",
@@ -1357,7 +1403,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:41.627Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:33.093Z"
     },
     {
       "id": "ramp-people-strategy-m-a-lead-0de08e",
@@ -1397,7 +1443,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:42.074Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:33.496Z"
     },
     {
       "id": "gitlab-principal-executive-recruiter-r-d-ffc2d5",
@@ -1441,7 +1487,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:42.222Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:33.597Z"
     },
     {
       "id": "gitlab-junior-talent-operations-specialist-007dfe",
@@ -1485,7 +1531,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:42.378Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:33.707Z"
     },
     {
       "id": "stripe-gtm-recruiter-openrouter-fixed-term-56b5dc",
@@ -1522,7 +1568,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:42.775Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:34.103Z"
     },
     {
       "id": "stripe-technical-recruiter-openrouter-fixed--1ac093",
@@ -1559,7 +1605,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:43.238Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:34.488Z"
     },
     {
       "id": "lyft-people-business-partner-727275",
@@ -1604,7 +1650,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:43.427Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:34.525Z"
     },
     {
       "id": "gitlab-senior-recruiter-public-sector-gtm-c0fb23",
@@ -1648,7 +1694,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:43.547Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:34.618Z"
     },
     {
       "id": "lyft-senior-people-project-manager-18748c",
@@ -1691,7 +1737,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:43.639Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:34.689Z"
     },
     {
       "id": "gusto-product-counsel-hr-products-43d2ea",
@@ -1732,7 +1778,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:43.769Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:34.787Z"
     },
     {
       "id": "robinhood-benefits-partner-a21fd8",
@@ -1778,7 +1824,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:44.061Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:34.973Z"
     },
     {
       "id": "figma-manager-recruiting-engineering-4798c1",
@@ -1824,7 +1870,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:44.230Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:35.081Z"
     },
     {
       "id": "notion-global-mobility-manager-6fbcda",
@@ -1869,7 +1915,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:44.583Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:35.276Z"
     },
     {
       "id": "openai-program-manager-m-a-recruiting-people-578a12",
@@ -1908,7 +1954,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:44.917Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:35.550Z"
     },
     {
       "id": "ramp-senior-brand-design-recruiter-8c9f95",
@@ -1945,7 +1991,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:45.240Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:35.826Z"
     },
     {
       "id": "ramp-recruiting-coordinator-temporary-full-t-f8c5d7",
@@ -1984,7 +2030,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:45.538Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:36.053Z"
     },
     {
       "id": "stripe-recruiting-scheduler-9c705b",
@@ -2019,7 +2065,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:45.894Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:36.433Z"
     },
     {
       "id": "gitlab-principal-executive-recruiter-gtm-110f8e",
@@ -2063,7 +2109,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:46.020Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:36.531Z"
     },
     {
       "id": "figma-people-partner-fdb77e",
@@ -2109,7 +2155,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:46.201Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:36.643Z"
     },
     {
       "id": "robinhood-people-partner-14fb21",
@@ -2154,7 +2200,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:46.459Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:36.830Z"
     },
     {
       "id": "datadog-director-people-business-partner-ce9a0c",
@@ -2200,7 +2246,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:46.738Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:36.846Z"
     },
     {
       "id": "plaid-contract-recruiter-b6341e",
@@ -2237,7 +2283,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:47.102Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:37.180Z"
     },
     {
       "id": "plaid-people-operations-manager-74ce8d",
@@ -2277,7 +2323,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:47.545Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:37.509Z"
     },
     {
       "id": "notion-executive-operations-partner-epd-exec-c2a84a",
@@ -2321,7 +2367,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:47.916Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:37.758Z"
     },
     {
       "id": "gitlab-manager-sales-recruiting-amer-f9641b",
@@ -2364,7 +2410,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:48.096Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:37.887Z"
     },
     {
       "id": "datadog-immigration-and-mobility-program-lea-9a8e0d",
@@ -2412,7 +2458,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:48.337Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:37.898Z"
     },
     {
       "id": "robinhood-senior-payroll-tax-specialist-d7b99b",
@@ -2464,7 +2510,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:48.629Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:38.118Z"
     },
     {
       "id": "ramp-people-business-partner-g-a-890fd7",
@@ -2504,7 +2550,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:48.971Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:38.351Z"
     },
     {
       "id": "notion-business-recruiter-foundation-g-a-31aa3d",
@@ -2548,7 +2594,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:49.277Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:38.680Z"
     },
     {
       "id": "lyft-senior-payroll-accountant-3a7337",
@@ -2594,7 +2640,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:49.461Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:38.720Z"
     },
     {
       "id": "datadog-manager-business-recruiting-gtm-2fc86c",
@@ -2639,7 +2685,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:49.723Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:38.729Z"
     },
     {
       "id": "datadog-learning-technology-specialist-58cc2a",
@@ -2684,7 +2730,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:49.974Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:38.737Z"
     },
     {
       "id": "airbnb-senior-data-scientist-people-analytic-04c8b4",
@@ -2730,7 +2776,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:50.569Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:39.263Z"
     },
     {
       "id": "openai-global-candidate-experience-manager-b45f1a",
@@ -2770,7 +2816,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:50.964Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:39.543Z"
     },
     {
       "id": "openai-compensation-programs-operations-lead-2ee86b",
@@ -2808,7 +2854,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:51.307Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:39.850Z"
     },
     {
       "id": "ramp-lead-recruiter-executive-1d1899",
@@ -2847,7 +2893,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:51.618Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:40.105Z"
     },
     {
       "id": "ramp-technical-sourcer-engineering-contract-908f23",
@@ -2886,7 +2932,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:51.918Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:40.393Z"
     },
     {
       "id": "datadog-director-recruiting-operations-a6ca29",
@@ -2933,7 +2979,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:52.182Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:40.402Z"
     },
     {
       "id": "openai-systems-enablement-lead-recruiting-op-8ee339",
@@ -2971,7 +3017,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:52.508Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:40.679Z"
     },
     {
       "id": "coinbase-principal-recruiter-48e163",
@@ -3016,7 +3062,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:52.566Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:40.710Z"
     },
     {
       "id": "openai-hrbp-strategy-finance-and-people-7fd553",
@@ -3053,7 +3099,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:52.907Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:40.960Z"
     },
     {
       "id": "coinbase-forward-deployed-engineer-intern-hr-74987b",
@@ -3094,7 +3140,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:52.959Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:41.006Z"
     },
     {
       "id": "gitlab-recruiter-sales-amer-8ac0c7",
@@ -3138,7 +3184,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:53.087Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:41.191Z"
     },
     {
       "id": "notion-recruiting-coordinator-amer-2a3da3",
@@ -3184,7 +3230,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:53.396Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:41.403Z"
     },
     {
       "id": "datadog-compensation-specialist-94b3cb",
@@ -3230,7 +3276,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:53.578Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:41.420Z"
     },
     {
       "id": "datadog-compensation-program-manager-ecda4c",
@@ -3277,7 +3323,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:53.790Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:41.432Z"
     },
     {
       "id": "stripe-people-partner-go-to-market-90002c",
@@ -3312,7 +3358,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:54.181Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:41.846Z"
     },
     {
       "id": "ramp-senior-analyst-employee-lifecycle-data--009e44",
@@ -3353,7 +3399,53 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:54.482Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:42.175Z"
+    },
+    {
+      "id": "datadog-recruiting-coordinator-d66e68",
+      "title": "Recruiting Coordinator",
+      "company": "Datadog",
+      "companyWebsite": "https://www.datadoghq.com",
+      "fingerprint": "datadog--recruiting-coordinator--boston-massachusetts-usa-new-york-new-york-usa",
+      "location": "Boston, Massachusetts, USA; New York, New York, USA",
+      "state": "MA",
+      "country": "US",
+      "isRemote": false,
+      "workMode": "On-site",
+      "applicantLocationRequirements": "US",
+      "category": "Other HR",
+      "experienceLevel": "Entry Level / Coordinator",
+      "employmentType": "FULL_TIME",
+      "salary": {
+        "min": 49000,
+        "max": 65000,
+        "currency": "USD",
+        "unit": "YEAR"
+      },
+      "salaryDisclosed": true,
+      "description": "Recruiting Coordinators ensure seamless interview experiences at Datadog. This is a hands-on, delivery-first role where you'll actively manage your own scheduling requests while mastering our core tools and building strong recruiter/stakeholder partnerships. You’ll focus on high-volume scheduling and hiring workflows.\n\n This is the foundational individual contributor (IC) role focused on operational execution and scheduling delivery. It serves as the starting point for the people and recruiting career path, emphasizing mastering core tools and navigating the high-volume environment before expanding into broader team-wide initiatives.\n\n At Datadog, we place value in our office culture - the relationships and collaboration it builds and the creativity it brings to the table. We operate as a hybrid workplace to ensure our Datadogs can create a work-life harmony that best fits them.\n\n What You'll Do:\n\n• High-volume interview scheduling, within established SLAs.\n\n• Managing interview logistics (remote and onsite), and the candidate and interviewer communication around them.\n\n• Interview day support: rescheduling, logistics, travel, expenses and real-time recovery when something moves.\n\n• Managing job openings and job postings in our ATS, keeping all externally published information accurate and compliant.\n\n• ATS hygiene for your pipeline: stage accuracy, feedback chasing, scorecard completion.\n\n• Scheduling dashboard hygiene, operational excellence dashboard hygiene.\n\n• Offer letters management with high attention to details for regional nuances.\n\n• Team queue coverage: picking work up promptly and escalating blockers early.\n\n• Reporting on your own workload, KPIs and SLAs. You own performance successes and hold yourself accountable to work and improve on gaps as soon as flagged.\n\n• Partnering with recruiters, regional and global recruiting coordinators and stakeholders (people business partners, people coordinators and hiring managers).\n\n• Provide clear guidance and training to stakeholders, delivering prompt and constructive feedback with confidence.\n\n• Future growth goal: supporting onboarding for new team members, delivering training sessions and taking on stretch projects based on bandwidth and contribution.\n\n• Identifies and removes roadblocks with guidance from leaders and tenured peers.\n\n• Embrace a constantly changing environment, navigating uncertainty and pivoting focus to support evolving business needs.\n\n Who You Are:\n\n• Bachelor's or Master's degree\n\n• 2–3 years of admin work experience, or 1-year experience in a Recruiting Coordinator role\n\n• Prioritisation and organisational skills: scheduling, fixing, calendar management, handling urgent requests\n\n• Sense of urgency\n\n• Accuracy and the highest attention to detail in daily tasks\n\n• Tooling fluency (Goodtime and Greenhouse previous knowledge is preferred)\n\n• Clear and concise written communication with candidates, interviewers and stakeholders\n\n• Team spirit: being able to work autonomously but also within a group with a team player attitude\n\n• Reliability\n\n• AI expectations: Appetite and daily use of approved tools to automate routine tasks, focusing on efficiency and consistency in your daily workflow\n\n• \"Can-do\" attitude: ready to take on any challenge and give each candidate a top-notch experience\n\n• Business acumen: handling confidential and highly sensitive information with discretion and professionalism\n\n Datadog values people from all walks of life. We understand not everyone will meet all the above qualifications on day one. That's okay. If you’re passionate about technology and want to grow your skills, we encourage you to apply.\n\n Benefits and Growth:\n\n• Best-in-breed onboarding\n\n• Generous global benefits\n\n• Intra-departmental mentor and buddy program for in-house networking\n\n• New hire stock equity (RSUs) and employee stock purchase plan (ESPP)\n\n• Continuous professional development, product training, and career pathing\n\n• An inclusive company culture, able to join our Community Guilds and Inclusion Talks\n\n Benefits and Growth listed above may vary based on the country of your employment and the nature of your employment with Datadog.\n Datadog offers a competitive salary and equity package, and may include variable compensation. Actual compensation is based on factors such as the candidate's skills, qualifications, and experience. In addition, Datadog offers a wide range of best in class, comprehensive and inclusive employee benefits for this role including healthcare, dental, parental planning, and mental health benefits, a 401(k) plan and match, paid time off, fitness reimbursements, and a discounted employee stock purchase plan.\n\n The reasonably estimated yearly salary for this role at Datadog is:\n $49,000—$65,000 USD\n\n About Datadog:\n\n Datadog is the leading observability and security platform for the AI era, providing businesses with unified visibility across the technology stack to manage complexity at scale. It brings applications, infrastructure, data, models, and security into one place, using AI to detect and resolve issues before they impact customers. Trusted globally by Fortune 500 companies and high-growth AI leaders, Datadog enables businesses to move faster with clarity and confidence. Learn more about #DatadogLife on Instagram , LinkedIn, and Datadog Learning Center.\n\n Equal Opportunity at Datadog:\n\n Datadog is proud to offer equal employment opportunity to everyone regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity, veteran status, and other characteristics protected by law. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. Here are our Candidate Legal Notices for your reference.\n\n Datadog endeavors to make our Careers Page accessible to all users. If you would like to contact us regarding the accessibility of our website or need assistance completing the application process, please complete this form . This form is for accommodation requests only and cannot be used to inquire about the status of applications.\n\n Privacy and AI Guidelines:\n\n Any information you submit to Datadog as part of your application will be processed in accordance with Datadog’s Applicant and Candidate Privacy Notice . For information on our AI policy, please visit Interviewing at Datadog AI Guidelines .",
+      "descriptionHtml": "<p>Recruiting Coordinators ensure seamless interview experiences at Datadog. This is a hands-on, delivery-first role where you'll actively manage your own scheduling requests while mastering our core tools and building strong recruiter/stakeholder partnerships. You’ll focus on high-volume scheduling and hiring workflows.</p>\n<p>This is the foundational individual contributor (IC) role focused on operational execution and scheduling delivery. It serves as the starting point for the people and recruiting career path, emphasizing mastering core tools and navigating the high-volume environment before expanding into broader team-wide initiatives.</p>\n<p><em>At Datadog, we place value in our office culture - the relationships and collaboration it builds and the creativity it brings to the table. We operate as a hybrid workplace to ensure our Datadogs can create a work-life harmony that best fits them.</em></p>\n<p>&nbsp;</p>\n<p><strong>What You'll Do: </strong></p>\n<ul>\n<li>High-volume interview scheduling, within established SLAs.</li>\n<li>Managing interview logistics (remote and onsite), and the candidate and interviewer communication around them.</li>\n<li>Interview day support: rescheduling, logistics, travel, expenses and real-time recovery when something moves.</li>\n<li>Managing job openings and job postings in our ATS, keeping all externally published information accurate and compliant.</li>\n<li>ATS hygiene for your pipeline: stage accuracy, feedback chasing, scorecard completion.</li>\n<li>Scheduling dashboard hygiene, operational excellence dashboard hygiene.</li>\n<li>Offer letters management with high attention to details for regional nuances.</li>\n<li>Team queue coverage: picking work up promptly and escalating blockers early.</li>\n<li>Reporting on your own workload, KPIs and SLAs. You own performance successes and hold yourself accountable to work and improve on gaps as soon as flagged.</li>\n<li>Partnering with recruiters, regional and global recruiting coordinators and stakeholders (people business partners, people coordinators and hiring managers).</li>\n<li>Provide clear guidance and training to stakeholders, delivering prompt and constructive feedback with confidence.</li>\n<li>Future growth goal: supporting onboarding for new team members, delivering training sessions and taking on stretch projects based on bandwidth and contribution.</li>\n<li>Identifies and removes roadblocks with guidance from leaders and tenured peers.</li>\n<li>Embrace a constantly changing environment, navigating uncertainty and pivoting focus to support evolving business needs.</li>\n</ul>\n<p><strong>Who You Are: </strong></p>\n<ul>\n<li>Bachelor's or Master's degree</li>\n<li>2–3 years of admin work experience, or 1-year experience in a Recruiting Coordinator role</li>\n<li>Prioritisation and organisational skills: scheduling, fixing, calendar management, handling urgent requests</li>\n<li>Sense of urgency</li>\n<li>Accuracy and the highest attention to detail in daily tasks</li>\n<li>Tooling fluency (Goodtime and Greenhouse previous knowledge is preferred)</li>\n<li>Clear and concise written communication with candidates, interviewers and stakeholders</li>\n<li>Team spirit: being able to work autonomously but also within a group with a team player attitude</li>\n<li>Reliability</li>\n<li>AI expectations: Appetite and daily use of approved tools to automate routine tasks, focusing on efficiency and consistency in your daily workflow</li>\n<li>\"Can-do\" attitude: ready to take on any challenge and give each candidate a top-notch experience</li>\n<li>Business acumen: handling confidential and highly sensitive information with discretion and professionalism</li>\n</ul>\n<p>&nbsp;</p>\n<p><em>Datadog values people from all walks of life. We understand not everyone will meet all the above qualifications on day one. That's okay. If you’re passionate about technology and want to grow your skills, we encourage you to apply.</em></p>\n<p>&nbsp;</p>\n<p><strong>Benefits and Growth:&nbsp;</strong></p>\n<ul>\n<li>Best-in-breed onboarding</li>\n<li>Generous global benefits</li>\n<li>Intra-departmental mentor and buddy program for in-house networking</li>\n<li>New hire stock equity (RSUs) and employee stock purchase plan (ESPP)</li>\n<li>Continuous professional development, product training, and career pathing</li>\n<li>An inclusive company culture, able to join our Community Guilds and Inclusion Talks</li>\n</ul>\n<p><em>Benefits and Growth listed above may vary based on the country of your employment and the nature of your employment with Datadog.</em></p><p><p><p><p>Datadog offers a competitive salary and equity package, and may include variable compensation. Actual compensation is based on factors such as the candidate's skills, qualifications, and experience. In addition, Datadog offers a wide range of best in class, comprehensive and inclusive employee benefits for this role including healthcare, dental, parental planning, and mental health benefits, a 401(k) plan and match, paid time off, fitness reimbursements, and a discounted employee stock purchase plan.</p></p><p>The reasonably estimated yearly salary for this role at Datadog is:</p><p>$49,000—$65,000 USD</p></p></p><p><hr>\n<p><strong>About Datadog:&nbsp;</strong></p>\n<p>Datadog is the leading observability and security platform for the AI era, providing businesses with unified visibility across the technology stack to manage complexity at scale. It brings applications, infrastructure, data, models, and security into one place, using AI to detect and resolve issues before they impact customers. Trusted globally by Fortune 500 companies and high-growth AI leaders, Datadog enables businesses to move faster with clarity and confidence. Learn more about #DatadogLife on <a href=\"https://www.instagram.com/datadoghq/?hl=en\" target=\"_blank\" rel=\"noopener noreferrer\">Instagram</a>, <a href=\"https://www.linkedin.com/company/datadog\" target=\"_blank\" rel=\"noopener noreferrer\">LinkedIn,</a> and <a href=\"https://learn.datadoghq.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Datadog Learning Center. </a></p>\n<hr>\n<p><strong>Equal Opportunity at Datadog:</strong></p>\n<p>Datadog is proud to offer <a href=\"https://www.eeoc.gov/sites/default/files/2023-06/22-088_EEOC_KnowYourRights6.12ScreenRdr.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">equal employment opportunity</a> to everyone regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity, veteran status, and other characteristics protected by law. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. Here are our <a href=\"https://www.datadoghq.com/legal/candidate-legal-notices/\" target=\"_blank\" rel=\"noopener noreferrer\">Candidate Legal Notices</a> for your reference.&nbsp;</p>\n<p>Datadog endeavors to make our Careers Page accessible to all users. If you would like to contact us regarding the accessibility of our website or need assistance completing the application process, please complete <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSeoJeduEZ2NdZF_65uZmWUrCM-zee7yADXX1s6Xr9zAGq8iKA/viewform\" target=\"_blank\" rel=\"noopener noreferrer\">this form</a>. This form is for accommodation requests only and cannot be used to inquire about the status of applications.&nbsp;</p>\n<p><strong>Privacy and AI Guidelines:</strong></p>\n<p>Any information you submit to Datadog as part of your application will be processed in accordance with Datadog’s&nbsp;<a href=\"https://www.datadoghq.com/legal/applicant-candidate-privacy/\" target=\"_blank\" rel=\"noopener noreferrer\">Applicant and Candidate Privacy Notice</a>. For information on our AI policy, please visit <a href=\"https://www.datadoghq.com/legal/interviewing-at-datadog-ai-guidelines/\" target=\"_blank\" rel=\"noopener noreferrer\">Interviewing at Datadog AI Guidelines</a>.</p></p>",
+      "responsibilities": [],
+      "qualifications": [],
+      "skills": [
+        "Greenhouse",
+        "FMLA/ADA",
+        "Onboarding"
+      ],
+      "applyUrl": "https://careers.datadoghq.com/detail/8247346/?gh_jid=8247346",
+      "datePosted": "2026-10-02",
+      "postedAt": "2026-10-02T23:51:51.000Z",
+      "validThrough": "2026-12-01",
+      "status": "ACTIVE",
+      "source": "AUTOMATED_SYNC",
+      "atsProvider": "Greenhouse",
+      "atsVerified": true,
+      "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/datadog/jobs/8247346",
+      "featured": false,
+      "viewsCount": 0,
+      "closedReportCount": 0,
+      "healthStatus": "HEALTHY",
+      "lastHealthCheckedAt": "2026-12-28T22:28:42.186Z"
     },
     {
       "id": "notion-payroll-analyst-americas-d2f110",
@@ -3399,7 +3491,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:54.831Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:42.400Z"
     },
     {
       "id": "notion-head-of-sales-recruiting-amer-a5a263",
@@ -3444,7 +3536,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:55.197Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:42.704Z"
     },
     {
       "id": "gusto-compensation-partner-83cf95",
@@ -3493,53 +3585,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:55.326Z"
-    },
-    {
-      "id": "datadog-recruiter-ii-technical-solutions-43ed86",
-      "title": "Recruiter II, Technical Solutions",
-      "company": "Datadog",
-      "companyWebsite": "https://www.datadoghq.com",
-      "fingerprint": "datadog--recruiter-ii-technical-solutions--boston-massachusetts-usa-denver-colorado-usa-new-york-new-york-u",
-      "location": "Boston, Massachusetts, USA; Denver, Colorado, USA; New York, New York, USA",
-      "state": "CO",
-      "country": "US",
-      "isRemote": false,
-      "workMode": "On-site",
-      "applicantLocationRequirements": "US",
-      "category": "Other HR",
-      "experienceLevel": "Mid-Level",
-      "employmentType": "FULL_TIME",
-      "salary": {
-        "min": 98000,
-        "max": 130000,
-        "currency": "USD",
-        "unit": "YEAR"
-      },
-      "salaryDisclosed": true,
-      "description": "You will have the opportunity to shape, mold, and impact how fast we grow, the way we’re viewed, and the candidate experience. We are looking to hire a Recruiter who will be responsible for finding the best talent across our Technical Solutions function; you will be the face of recruiting at Datadog! You will be the first point of contact for new candidates in the hiring process, playing a critical role in identifying great candidates, telling the Datadog story and ultimately turning great candidates into great employees.\n\n At Datadog, we place value in our office culture - the relationships and collaboration it builds and the creativity it brings to the table. We operate as a hybrid workplace to ensure our Datadogs can create a work-life harmony that best fits them.\n\n What You’ll Do:\n\n• Find qualified talent for our open roles via sourcing, job posts, referrals, and agencies\n\n• Screen candidates to ensure their qualifications match the open roles\n\n• Collaborate with leadership to design or streamline interview processes\n\n• Ensure follow up and closure for all interviewed candidates\n\n• Negotiate compensation with qualified candidates\n\n• Enhance our recruitment process through training interview teams\n\n• Leverage Greenhouse to track candidate progress through funnel, resurface existing talent, and keep consistently clean data for reporting\n\n• Ensure candidates have an excellent interview experience - regardless of outcome\n\n Who You Are:\n\n• Experienced in full-lifecycle recruiting, with 2-5 years either in-house or in a staffing agency environment\n\n• A sourcing master in your ability to identify where top talent lives\n\n• Autonomous with a demonstrated ability to work independently and simultaneously on multiple positions\n\n• Exceptional at selling value proposition, negotiating and closing great candidates\n\n• Skilled at operating with a sense of urgency in all stages of the recruiting cycle\n\n• Able to successfully navigate an ever-changing process\n\n Datadog values people from all walks of life. We understand not everyone will meet all the above qualifications on day one. That's okay. If you’re passionate about technology and want to grow your skills, we encourage you to apply.\n\n Benefits and Growth:\n\n• Generous and competitive benefits package\n\n• New hire stock equity (RSUs) and employee stock purchase plan\n\n• Continuous career development and pathing opportunities\n\n• Product training to develop an in-depth understanding of our product and space\n\n• Best in breed onboarding\n\n• Internal mentor and buddy program cross-departmentally\n\n• Friendly and inclusive workplace culture\n\n Benefits and Growth listed above may vary based on the country of your employment and the nature of your employment with Datadog.\n\n #LI-Hybrid\n Datadog offers a competitive salary and equity package, and may include variable compensation. Actual compensation is based on factors such as the candidate's skills, qualifications, and experience. In addition, Datadog offers a wide range of best in class, comprehensive and inclusive employee benefits for this role including healthcare, dental, parental planning, and mental health benefits, a 401(k) plan and match, paid time off, fitness reimbursements, and a discounted employee stock purchase plan.\n\n The reasonably estimated yearly salary for this role at Datadog is:\n $98,000—$130,000 USD\n\n About Datadog:\n\n Datadog is the leading observability and security platform for the AI era, providing businesses with unified visibility across the technology stack to manage complexity at scale. It brings applications, infrastructure, data, models, and security into one place, using AI to detect and resolve issues before they impact customers. Trusted globally by Fortune 500 companies and high-growth AI leaders, Datadog enables businesses to move faster with clarity and confidence. Learn more about #DatadogLife on Instagram , LinkedIn, and Datadog Learning Center.\n\n Equal Opportunity at Datadog:\n\n Datadog is proud to offer equal employment opportunity to everyone regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity, veteran status, and other characteristics protected by law. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. Here are our Candidate Legal Notices for your reference.\n\n Datadog endeavors to make our Careers Page accessible to all users. If you would like to contact us regarding the accessibility of our website or need assistance completing the application process, please complete this form . This form is for accommodation requests only and cannot be used to inquire about the status of applications.\n\n Privacy and AI Guidelines:\n\n Any information you submit to Datadog as part of your application will be processed in accordance with Datadog’s Applicant and Candidate Privacy Notice . For information on our AI policy, please visit Interviewing at Datadog AI Guidelines .",
-      "descriptionHtml": "<p>You will have the opportunity to shape, mold, and impact how fast we grow, the way we’re viewed, and the candidate experience. We are looking to hire a Recruiter who will be responsible for finding the best talent across our Technical Solutions function; you will be the face of recruiting at Datadog! You will be the first point of contact for new candidates in the hiring process, playing a critical role in identifying great candidates, telling the Datadog story and ultimately turning great candidates into great employees.&nbsp;&nbsp;</p>\n<p><em>At Datadog, we place value in our office culture - the relationships and collaboration it builds and the creativity it brings to the table. We operate as a hybrid workplace to ensure our Datadogs can create a work-life harmony that best fits them.</em></p>\n<p><strong>What You’ll Do:&nbsp;&nbsp;</strong></p>\n<ul>\n<li>Find qualified talent for our open roles via sourcing, job posts, referrals, and agencies</li>\n<li>Screen candidates to ensure their qualifications match the open roles</li>\n<li>Collaborate with leadership to design or streamline interview processes&nbsp;</li>\n<li>Ensure follow up and closure for all interviewed candidates</li>\n<li>Negotiate compensation with qualified candidates</li>\n<li>Enhance our recruitment process through training interview teams</li>\n<li>Leverage Greenhouse to track candidate progress through funnel, resurface existing talent, and keep consistently clean data for reporting&nbsp;</li>\n<li>Ensure candidates have an excellent interview experience - regardless of outcome</li>\n</ul>\n<p>&nbsp;<strong>Who You Are:&nbsp;&nbsp;</strong></p>\n<ul>\n<li>Experienced in full-lifecycle recruiting, with 2-5 years either in-house or in a staffing agency environment</li>\n<li>A sourcing master in your ability to identify where top talent lives</li>\n<li>Autonomous with a demonstrated ability to work independently and simultaneously on multiple positions</li>\n<li>Exceptional at selling value proposition, negotiating and closing great candidates&nbsp;</li>\n<li>Skilled at operating with a sense of urgency in all stages of the recruiting cycle</li>\n<li>Able to successfully navigate an ever-changing process</li>\n</ul>\n<p><em>Datadog values people from all walks of life. We understand not everyone will meet all the above qualifications on day one. That's okay. If you’re passionate about technology and want to grow your skills, we encourage you to apply.</em></p>\n<p>&nbsp;</p>\n<p><strong>Benefits and Growth:</strong>&nbsp;</p>\n<ul>\n<li>Generous and competitive benefits package</li>\n<li>New hire stock equity (RSUs) and employee stock purchase plan</li>\n<li>Continuous career development and pathing opportunities&nbsp;</li>\n<li>Product training to develop an in-depth understanding of our product and space</li>\n<li>Best in breed onboarding</li>\n<li>Internal mentor and buddy program cross-departmentally</li>\n<li>Friendly and inclusive workplace culture</li>\n</ul>\n<p>&nbsp;</p>\n<p><em>Benefits and Growth listed above may vary based on the country of your employment and the nature of your employment with Datadog.</em></p>\n<p>#LI-Hybrid</p><p><p><p><p>Datadog offers a competitive salary and equity package, and may include variable compensation. Actual compensation is based on factors such as the candidate's skills, qualifications, and experience. In addition, Datadog offers a wide range of best in class, comprehensive and inclusive employee benefits for this role including healthcare, dental, parental planning, and mental health benefits, a 401(k) plan and match, paid time off, fitness reimbursements, and a discounted employee stock purchase plan.</p></p><p>The reasonably estimated yearly salary for this role at Datadog is:</p><p>$98,000—$130,000 USD</p></p></p><p><hr>\n<p><strong>About Datadog:&nbsp;</strong></p>\n<p>Datadog is the leading observability and security platform for the AI era, providing businesses with unified visibility across the technology stack to manage complexity at scale. It brings applications, infrastructure, data, models, and security into one place, using AI to detect and resolve issues before they impact customers. Trusted globally by Fortune 500 companies and high-growth AI leaders, Datadog enables businesses to move faster with clarity and confidence. Learn more about #DatadogLife on <a href=\"https://www.instagram.com/datadoghq/?hl=en\" target=\"_blank\" rel=\"noopener noreferrer\">Instagram</a>, <a href=\"https://www.linkedin.com/company/datadog\" target=\"_blank\" rel=\"noopener noreferrer\">LinkedIn,</a> and <a href=\"https://learn.datadoghq.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Datadog Learning Center. </a></p>\n<hr>\n<p><strong>Equal Opportunity at Datadog:</strong></p>\n<p>Datadog is proud to offer <a href=\"https://www.eeoc.gov/sites/default/files/2023-06/22-088_EEOC_KnowYourRights6.12ScreenRdr.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">equal employment opportunity</a> to everyone regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity, veteran status, and other characteristics protected by law. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. Here are our <a href=\"https://www.datadoghq.com/legal/candidate-legal-notices/\" target=\"_blank\" rel=\"noopener noreferrer\">Candidate Legal Notices</a> for your reference.&nbsp;</p>\n<p>Datadog endeavors to make our Careers Page accessible to all users. If you would like to contact us regarding the accessibility of our website or need assistance completing the application process, please complete <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSeoJeduEZ2NdZF_65uZmWUrCM-zee7yADXX1s6Xr9zAGq8iKA/viewform\" target=\"_blank\" rel=\"noopener noreferrer\">this form</a>. This form is for accommodation requests only and cannot be used to inquire about the status of applications.&nbsp;</p>\n<p><strong>Privacy and AI Guidelines:</strong></p>\n<p>Any information you submit to Datadog as part of your application will be processed in accordance with Datadog’s&nbsp;<a href=\"https://www.datadoghq.com/legal/applicant-candidate-privacy/\" target=\"_blank\" rel=\"noopener noreferrer\">Applicant and Candidate Privacy Notice</a>. For information on our AI policy, please visit <a href=\"https://www.datadoghq.com/legal/interviewing-at-datadog-ai-guidelines/\" target=\"_blank\" rel=\"noopener noreferrer\">Interviewing at Datadog AI Guidelines</a>.</p></p>",
-      "responsibilities": [],
-      "qualifications": [],
-      "skills": [
-        "Greenhouse",
-        "FMLA/ADA",
-        "Onboarding"
-      ],
-      "applyUrl": "https://careers.datadoghq.com/detail/8237641/?gh_jid=8237641",
-      "datePosted": "2026-09-29",
-      "postedAt": "2026-09-29T18:26:47.000Z",
-      "validThrough": "2026-11-28",
-      "status": "ACTIVE",
-      "source": "AUTOMATED_SYNC",
-      "atsProvider": "Greenhouse",
-      "atsVerified": true,
-      "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/datadog/jobs/8237641",
-      "featured": false,
-      "viewsCount": 0,
-      "closedReportCount": 0,
-      "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:55.572Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:42.806Z"
     },
     {
       "id": "datadog-manager-business-recruiting-enterpri-cd0482",
@@ -3584,7 +3630,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-28T06:32:55.807Z"
+      "lastHealthCheckedAt": "2026-12-28T22:28:42.817Z"
     }
   ]
 }
