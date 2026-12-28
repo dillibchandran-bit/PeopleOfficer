@@ -1,10 +1,12 @@
 import { CountryCode, HRToolDef } from '../types/hr';
+import { HRTemplateDef } from '../data/templates';
 import { COUNTRY_PACKS } from '../data/countries';
 
 export function updatePageSEO(opts: {
   title: string;
   description: string;
   tool?: HRToolDef;
+  template?: HRTemplateDef;
   country?: CountryCode;
 }) {
   if (typeof document === 'undefined') return;
@@ -83,6 +85,60 @@ export function updatePageSEO(opts: {
               { '@type': 'ListItem', position: 1, name: 'PeopleOfficer', item: window.location.origin },
               { '@type': 'ListItem', position: 2, name: opts.tool.category, item: `${window.location.origin}/?tab=tools` },
               { '@type': 'ListItem', position: 3, name: opts.tool.shortTitle, item: window.location.href },
+            ],
+          },
+        ],
+      };
+      jsonLdScript.textContent = JSON.stringify(schema);
+    } else if (opts.template) {
+      const schema = {
+        '@context': 'https://schema.org',
+        '@graph': [
+          {
+            '@type': 'WebApplication',
+            name: `${opts.template.title} – PeopleOfficer`,
+            applicationCategory: 'BusinessApplication',
+            operatingSystem: 'All',
+            description: opts.description,
+            dateModified: opts.template.lastVerified,
+            offers: {
+              '@type': 'Offer',
+              price: '0',
+              priceCurrency: 'USD',
+            },
+          },
+          {
+            '@type': 'FAQPage',
+            mainEntity: opts.template.faqs.map((faq) => ({
+              '@type': 'Question',
+              name: faq.question,
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: faq.answer,
+              },
+            })),
+          },
+          {
+            '@type': 'TechArticle',
+            headline: opts.template.title,
+            description: opts.description,
+            dateModified: opts.template.lastVerified,
+            author: {
+              '@type': 'Organization',
+              name: 'PeopleOfficer Editorial Team',
+            },
+            publisher: {
+              '@type': 'Organization',
+              name: 'PeopleOfficer',
+            },
+            mainEntityOfPage: window.location.href,
+          },
+          {
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'PeopleOfficer', item: window.location.origin },
+              { '@type': 'ListItem', position: 2, name: 'HR Templates', item: `${window.location.origin}/?tab=templates` },
+              { '@type': 'ListItem', position: 3, name: opts.template.shortTitle, item: window.location.href },
             ],
           },
         ],

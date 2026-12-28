@@ -8,6 +8,7 @@ import { CountryCompareView } from './components/CountryCompareView';
 import { UpdatesRadarView } from './components/UpdatesRadarView';
 import { ComplianceCalendarView } from './components/ComplianceCalendarView';
 import { MisDashboardView } from './components/MisDashboardView';
+import { HR_TEMPLATES } from './data/templates';
 import { TemplatesView } from './components/TemplatesView';
 import { BenchmarksView } from './components/BenchmarksView';
 import { GlossaryView } from './components/GlossaryView';
@@ -93,37 +94,41 @@ const FALLBACK_FEED: HRUpdatesFeed = {
 function readInitialRoute(): {
   section: NavSection;
   toolId: string | null;
+  templateId: string;
   jobId: string | null;
   country: CountryCode;
 } {
   if (typeof window === 'undefined') {
-    return { section: 'tools', toolId: null, jobId: null, country: 'US_FED' };
+    return { section: 'tools', toolId: null, templateId: HR_TEMPLATES[0].id, jobId: null, country: 'US_FED' };
   }
   const pathname = window.location.pathname;
   if (pathname === '/jobs') {
-    return { section: 'jobs', toolId: null, jobId: null, country: 'US_FED' };
+    return { section: 'jobs', toolId: null, templateId: HR_TEMPLATES[0].id, jobId: null, country: 'US_FED' };
   }
   const jobMatch = pathname.match(/^\/jobs?\/([^/]+)$/);
   if (jobMatch) {
     return {
       section: 'job-detail',
       toolId: null,
+      templateId: HR_TEMPLATES[0].id,
       jobId: decodeURIComponent(jobMatch[1]),
       country: 'US_FED',
     };
   }
   if (pathname === '/admin/jobs') {
-    return { section: 'jobs-admin', toolId: null, jobId: null, country: 'US_FED' };
+    return { section: 'jobs-admin', toolId: null, templateId: HR_TEMPLATES[0].id, jobId: null, country: 'US_FED' };
   }
 
   const params = new URLSearchParams(window.location.search);
   const tab = params.get('tab') as NavSection | null;
   const tool = params.get('tool');
+  const template = params.get('template');
   const country = params.get('country')?.toUpperCase() as CountryCode | undefined;
 
   return {
     section: tab && VALID_SECTIONS.includes(tab) ? tab : 'tools',
     toolId: tool && HR_TOOLS.some((t) => t.id === tool) ? tool : null,
+    templateId: template && HR_TEMPLATES.some((t) => t.id === template) ? template : HR_TEMPLATES[0].id,
     jobId: null,
     country: country && VALID_COUNTRIES.includes(country) ? country : 'US_FED',
   };
@@ -134,6 +139,7 @@ export default function App() {
 
   const [activeSection, setActiveSection] = useState<NavSection>(initial.section);
   const [selectedToolId, setSelectedToolId] = useState<string | null>(initial.toolId);
+  const [selectedTemplateId, setSelectedTemplateId] = useState<string>(initial.templateId);
   const [selectedJobId, setSelectedJobId] = useState<string | null>(initial.jobId);
   const [activeCountry, setActiveCountry] = useState<CountryCode>(initial.country);
   const [categoryFilter, setCategoryFilter] = useState<ToolCategory>('All');
@@ -223,6 +229,7 @@ export default function App() {
       const next = readInitialRoute();
       setActiveSection(next.section);
       setSelectedToolId(next.toolId);
+      setSelectedTemplateId(next.templateId);
       setSelectedJobId(next.jobId);
       setActiveCountry(next.country);
     };
@@ -291,6 +298,9 @@ export default function App() {
     if (activeSection === 'tools' && selectedToolId) {
       params.set('tool', selectedToolId);
     }
+    if (activeSection === 'templates' && selectedTemplateId) {
+      params.set('template', selectedTemplateId);
+    }
     if (activeCountry !== 'US_FED') {
       params.set('country', activeCountry);
     }
@@ -298,6 +308,7 @@ export default function App() {
     window.history.replaceState(null, '', nextUrl);
 
     const activeTool = HR_TOOLS.find((t) => t.id === selectedToolId);
+    const activeTemplate = HR_TEMPLATES.find((t) => t.id === selectedTemplateId) ?? HR_TEMPLATES[0];
     const countryPack = COUNTRY_PACKS[activeCountry];
 
     if (activeSection === 'tools' && activeTool) {
@@ -334,8 +345,9 @@ export default function App() {
       });
     } else if (activeSection === 'templates') {
       updatePageSEO({
-        title: `US State-Aligned Offer Letters, JDs & ER Templates (${countryPack.shortLabel}) – PeopleOfficer`,
-        description: `Generate ready-to-issue ${countryPack.name} at-will offer letters, pay-transparent job descriptions, PIP notices, and neutral ER investigation summaries.`,
+        title: `${activeTemplate.title} (${countryPack.shortLabel}) – PeopleOfficer`,
+        description: activeTemplate.summary,
+        template: activeTemplate,
         country: activeCountry,
       });
     } else if (activeSection === 'benchmarks') {
@@ -370,7 +382,7 @@ export default function App() {
         country: activeCountry,
       });
     }
-  }, [activeSection, selectedToolId, selectedJobId, activeCountry, jobsSnapshot]);
+  }, [activeSection, selectedToolId, selectedTemplateId, selectedJobId, activeCountry, jobsSnapshot]);
 
   const handleNavigate = (section: NavSection) => {
     setActiveSection(section);
@@ -407,6 +419,9 @@ export default function App() {
     } else if (item.kind === 'country') {
       handleNavigate('countries');
     } else if (item.kind === 'template') {
+      if (HR_TEMPLATES.some((t) => t.id === item.targetId)) {
+        setSelectedTemplateId(item.targetId);
+      }
       handleNavigate('templates');
     } else {
       handleNavigate('updates');
@@ -508,6 +523,8 @@ export default function App() {
           <TemplatesView
             activeCountry={activeCountry}
             onSelectCountry={setActiveCountry}
+            selectedTemplateId={selectedTemplateId}
+            onSelectTemplate={setSelectedTemplateId}
             isSaved={isSaved}
             onToggleSave={toggleSave}
           />

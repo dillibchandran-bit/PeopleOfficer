@@ -4,6 +4,7 @@ import {
   Check,
   Copy,
   Download,
+  ExternalLink,
   FileText,
   Printer,
   Scale,
@@ -13,10 +14,18 @@ import { HR_TEMPLATES, TemplateVariables } from '../data/templates';
 import { CountryCode, SavedItem } from '../types/hr';
 import { downloadTextFile, formatMoney } from '../utils/export';
 import { ErGovernanceFlowSVG, SegmentedCostBar } from './HrCharts';
+import { getTemplateSeoGuide } from './seo-guides';
+import {
+  ToolExecutiveTakeaways,
+  ToolSeoGuideRenderer,
+  buildToolTocItems,
+} from './seo-guides/ToolSeoGuideRenderer';
 
 interface TemplatesViewProps {
   activeCountry: CountryCode;
   onSelectCountry: (code: CountryCode) => void;
+  selectedTemplateId?: string;
+  onSelectTemplate?: (templateId: string) => void;
   isSaved: (id: string) => boolean;
   onToggleSave: (item: Omit<SavedItem, 'savedAt'>) => void;
 }
@@ -37,11 +46,18 @@ const WORK_LOCATION_DEFAULTS: Record<CountryCode, string> = {
 export const TemplatesView: React.FC<TemplatesViewProps> = ({
   activeCountry,
   onSelectCountry,
+  selectedTemplateId: controlledTemplateId,
+  onSelectTemplate,
   isSaved,
   onToggleSave,
 }) => {
   const pack = COUNTRY_PACKS[activeCountry];
-  const [selectedTemplateId, setSelectedTemplateId] = useState<string>(HR_TEMPLATES[0].id);
+  const [internalTemplateId, setInternalTemplateId] = useState<string>(HR_TEMPLATES[0].id);
+  const selectedTemplateId = controlledTemplateId ?? internalTemplateId;
+  const setSelectedTemplateId = (id: string) => {
+    setInternalTemplateId(id);
+    onSelectTemplate?.(id);
+  };
   const [copiedDoc, setCopiedDoc] = useState(false);
 
   const nextMonthStart = useMemo(() => {
@@ -83,6 +99,8 @@ export const TemplatesView: React.FC<TemplatesViewProps> = ({
 
   const saveId = `template:${activeTemplate.id}:${activeCountry}`;
   const bookmarked = isSaved(saveId);
+  const seoGuide = getTemplateSeoGuide(activeTemplate.id);
+  const tocItems = seoGuide ? buildToolTocItems(seoGuide, activeTemplate.faqs.length) : [];
 
   const handleCopyDoc = () => {
     navigator.clipboard.writeText(generatedDoc);
@@ -118,16 +136,16 @@ export const TemplatesView: React.FC<TemplatesViewProps> = ({
   return (
     <div className="max-w-[1280px] mx-auto px-6 lg:px-8 py-10 space-y-8">
       {/* Header */}
-      <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 border-b border-slate-200 pb-8">
-        <div className="max-w-2xl">
+      <div className="no-print flex flex-col md:flex-row md:items-end justify-between gap-6 border-b border-slate-200 pb-8">
+        <div className="max-w-3xl">
           <div className="text-xs text-slate-500 mb-2">
-            HR Document Studio · {pack.name} ({pack.currencyCode}) · Browser-Local Generation
+            HR Document Studio · {pack.name} ({pack.currencyCode}) · Last Verified: {activeTemplate.lastVerified} · {activeTemplate.readTime}
           </div>
           <h1 className="font-display text-3xl sm:text-4xl font-semibold tracking-tight text-slate-950 text-balance">
-            US State-Aligned HR Templates &amp; Document Builder
+            {activeTemplate.title}
           </h1>
-          <p className="mt-3 text-base text-slate-600 leading-relaxed">
-            Generate at-will Offer Letters, Pay-Transparent Job Descriptions, PIP Notices, Neutral ER Investigation Summaries, and Employment Verification Letters pre-filled with {pack.name} rules.
+          <p className="mt-3 text-base text-slate-700 leading-relaxed">
+            {seoGuide?.overviewSummary ?? activeTemplate.summary}
           </p>
         </div>
 
@@ -192,6 +210,13 @@ export const TemplatesView: React.FC<TemplatesViewProps> = ({
           );
         })}
       </div>
+
+      {/* Executive Takeaways Box (hidden when printing so exported document stays clean) */}
+      {seoGuide && (
+        <div className="no-print">
+          <ToolExecutiveTakeaways takeaways={seoGuide.executiveTakeaways} />
+        </div>
+      )}
 
       {/* Context-Matched Governance Diagram or Compensation Breakdown */}
       {(activeTemplate.id === 'er-investigation-summary' || activeTemplate.id === 'pip-warning') && (
@@ -429,6 +454,72 @@ export const TemplatesView: React.FC<TemplatesViewProps> = ({
           </div>
         </div>
       </div>
+
+      {/* Deep E-E-A-T SEO & GEO Reference Guide (hidden when printing clean HR document) */}
+      {seoGuide && (
+        <div className="no-print pt-8 border-t border-slate-200 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+          <div className="lg:col-span-8">
+            <ToolSeoGuideRenderer guide={seoGuide} faqs={activeTemplate.faqs} />
+          </div>
+
+          <aside className="lg:col-span-4 space-y-6 lg:sticky lg:top-24">
+            {tocItems.length > 0 && (
+              <nav
+                aria-label="Template Guide Table of Contents"
+                className="p-5 bg-white border border-slate-200 rounded-xl space-y-2.5"
+              >
+                <div className="text-xs font-semibold uppercase tracking-wider text-slate-900 pb-2 border-b border-slate-100">
+                  On This Page
+                </div>
+                <ul className="space-y-1.5 text-xs">
+                  {tocItems.map((item) => (
+                    <li key={item.id}>
+                      <a
+                        href={`#${item.id}`}
+                        className="block text-slate-600 hover:text-blue-900 hover:underline underline-offset-2 py-0.5"
+                      >
+                        {item.label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </nav>
+            )}
+
+            <div className="p-6 bg-white border border-slate-200 rounded-xl space-y-4">
+              <h3 className="text-sm font-semibold text-slate-950">Verification &amp; Primary Sources</h3>
+              <p className="text-xs text-slate-600 leading-relaxed">
+                Template clauses and statutory references are reviewed under PeopleOfficer Editorial Standards against official US federal and state guidance.
+              </p>
+              <div className="text-xs text-slate-500">
+                Reviewed: <span className="font-mono font-medium text-slate-900">{activeTemplate.lastVerified}</span>
+              </div>
+              <ul className="space-y-2 pt-2 border-t border-slate-200">
+                {activeTemplate.officialSources.map((src) => (
+                  <li key={src.label}>
+                    <a
+                      href={src.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 text-xs font-medium text-blue-900 hover:underline"
+                    >
+                      <span>{src.label}</span>
+                      <ExternalLink className="w-3 h-3 shrink-0" aria-hidden="true" />
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div className="p-6 bg-slate-50 border border-slate-200 rounded-xl space-y-2">
+              <h3 className="text-xs font-semibold text-slate-900">Legal Review Disclaimer</h3>
+              <p className="text-xs text-slate-600 leading-relaxed">
+                Document drafts are provided for operational planning and educational reference—not legal advice. Confirm state-specific wording, covenants, and statutory notices with US employment counsel before issuance.
+              </p>
+            </div>
+          </aside>
+        </div>
+      )}
     </div>
   );
 };
