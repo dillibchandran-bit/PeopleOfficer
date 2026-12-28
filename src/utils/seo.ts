@@ -63,6 +63,21 @@ export function updatePageSEO(opts: {
             })),
           },
           {
+            '@type': 'TechArticle',
+            headline: opts.tool.title,
+            description: opts.description,
+            dateModified: opts.tool.lastVerified,
+            author: {
+              '@type': 'Organization',
+              name: 'PeopleOfficer Editorial Team',
+            },
+            publisher: {
+              '@type': 'Organization',
+              name: 'PeopleOfficer',
+            },
+            mainEntityOfPage: window.location.href,
+          },
+          {
             '@type': 'BreadcrumbList',
             itemListElement: [
               { '@type': 'ListItem', position: 1, name: 'PeopleOfficer', item: window.location.origin },

@@ -2,6 +2,18 @@ import React, { useState } from 'react';
 import { COUNTRY_PACKS } from '../data/countries';
 import { CountryCode, HRToolDef, SavedItem } from '../types/hr';
 import { HRCalculatorRunner } from './Calculators';
+import {
+  ATTRITION_OVERVIEW_SUMMARY,
+  ATTRITION_TOC_ITEMS,
+  AttritionExecutiveTakeaways,
+  AttritionTurnoverSeoGuide,
+} from './seo-guides/AttritionTurnoverSeoGuide';
+import { getToolSeoGuide } from './seo-guides';
+import {
+  ToolExecutiveTakeaways,
+  ToolSeoGuideRenderer,
+  buildToolTocItems,
+} from './seo-guides/ToolSeoGuideRenderer';
 import { ArrowLeft, Bookmark, Check, Copy, ExternalLink, ChevronDown, Printer } from 'lucide-react';
 
 interface ToolArticleViewProps {
@@ -22,6 +34,14 @@ export const ToolArticleView: React.FC<ToolArticleViewProps> = ({
   const [copiedFormula, setCopiedFormula] = useState(false);
   const [openFaqIdx, setOpenFaqIdx] = useState<number | null>(0);
   const pack = COUNTRY_PACKS[activeCountry];
+  const isAttritionTool = tool.id === 'attrition-turnover';
+  const seoGuide = isAttritionTool ? undefined : getToolSeoGuide(tool.id);
+  const hasFullSeoGuide = isAttritionTool || Boolean(seoGuide);
+  const tocItems = isAttritionTool
+    ? ATTRITION_TOC_ITEMS
+    : seoGuide
+      ? buildToolTocItems(seoGuide, tool.faqs.length)
+      : [];
 
   const handleCopyExcel = () => {
     navigator.clipboard.writeText(tool.excelFormula);
@@ -86,14 +106,23 @@ export const ToolArticleView: React.FC<ToolArticleViewProps> = ({
       </div>
 
       {/* Title & Summary */}
-      <header className="max-w-3xl mb-8">
+      <header className="max-w-4xl mb-6">
         <h1 className="font-display text-3xl sm:text-4xl font-semibold tracking-tight text-slate-950 text-balance">
           {tool.title}
         </h1>
-        <p className="mt-3 text-base text-slate-600 leading-relaxed">
-          {tool.summary}
+        <p className="mt-3 text-base text-slate-700 leading-relaxed">
+          {isAttritionTool
+            ? ATTRITION_OVERVIEW_SUMMARY
+            : seoGuide?.overviewSummary ?? tool.summary}
         </p>
       </header>
+
+      {/* Executive Takeaways Box (Inverted Pyramid above the calculator for SEO/GEO) */}
+      {isAttritionTool ? (
+        <AttritionExecutiveTakeaways />
+      ) : (
+        seoGuide && <ToolExecutiveTakeaways takeaways={seoGuide.executiveTakeaways} />
+      )}
 
       {/* Interactive Calculator Surface (32px breathing room below for AdSense safe-zone hygiene) */}
       <section
@@ -109,7 +138,9 @@ export const ToolArticleView: React.FC<ToolArticleViewProps> = ({
           {/* 1. Formula & Excel Syntax */}
           <section className="space-y-4">
             <h2 className="font-display text-2xl font-semibold text-slate-950">
-              01. Mathematical Formula &amp; Spreadsheet Syntax
+              {hasFullSeoGuide
+                ? 'Core Mathematical Formula & Spreadsheet Syntax'
+                : '01. Mathematical Formula & Spreadsheet Syntax'}
             </h2>
             <div className="p-5 bg-white border border-slate-200 rounded-xl space-y-4">
               <div>
@@ -147,11 +178,17 @@ export const ToolArticleView: React.FC<ToolArticleViewProps> = ({
             </div>
           </section>
 
-          {/* 2. Strategic Context & Worked Example */}
-          <section className="space-y-4 max-w-prose">
-            <h2 className="font-display text-2xl font-semibold text-slate-950">
-              02. Why People Leaders Track This Metric
-            </h2>
+          {isAttritionTool ? (
+            <AttritionTurnoverSeoGuide />
+          ) : seoGuide ? (
+            <ToolSeoGuideRenderer guide={seoGuide} faqs={tool.faqs} />
+          ) : (
+            <>
+              {/* 2. Strategic Context & Worked Example */}
+              <section className="space-y-4 max-w-prose">
+                <h2 className="font-display text-2xl font-semibold text-slate-950">
+                  02. Why People Leaders Track This Metric
+                </h2>
             <p className="text-[15px] text-slate-700 leading-relaxed">
               {tool.whyItMatters}
             </p>
@@ -242,10 +279,35 @@ export const ToolArticleView: React.FC<ToolArticleViewProps> = ({
               })}
             </div>
           </section>
+            </>
+          )}
         </div>
 
-        {/* Right Margin Sidebar: Verification, Primary Citations & Disclaimer */}
-        <aside className="lg:col-span-4 space-y-6">
+        {/* Right Margin Sidebar: Jump Links (on Attrition SEO Guide), Verification, Primary Citations & Disclaimer */}
+        <aside className="lg:col-span-4 space-y-6 lg:sticky lg:top-24">
+          {tocItems.length > 0 && (
+            <nav
+              aria-label="Guide Table of Contents"
+              className="no-print p-5 bg-white border border-slate-200 rounded-xl space-y-2.5"
+            >
+              <div className="text-xs font-semibold uppercase tracking-wider text-slate-900 pb-2 border-b border-slate-100">
+                On This Page
+              </div>
+              <ul className="space-y-1.5 text-xs">
+                {tocItems.map((item) => (
+                  <li key={item.id}>
+                    <a
+                      href={`#${item.id}`}
+                      className="block text-slate-600 hover:text-blue-900 hover:underline underline-offset-2 py-0.5"
+                    >
+                      {item.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          )}
+
           <div className="p-6 bg-white border border-slate-200 rounded-xl space-y-4">
             <h3 className="text-sm font-semibold text-slate-950">Verification &amp; Primary Sources</h3>
             <p className="text-xs text-slate-600 leading-relaxed">
