@@ -8,6 +8,7 @@ export function updatePageSEO(opts: {
   tool?: HRToolDef;
   template?: HRTemplateDef;
   country?: CountryCode;
+  includeCountrySchema?: boolean;
 }) {
   if (typeof document === 'undefined') return;
 
@@ -146,22 +147,68 @@ export function updatePageSEO(opts: {
       jsonLdScript.textContent = JSON.stringify(schema);
     } else if (opts.country && COUNTRY_PACKS[opts.country]) {
       const pack = COUNTRY_PACKS[opts.country];
-      const schema = {
-        '@context': 'https://schema.org',
-        '@type': 'Article',
-        headline: opts.title,
-        description: opts.description,
-        dateModified: pack.lastVerified,
-        author: {
-          '@type': 'Organization',
-          name: 'PeopleOfficer Editorial Team',
-        },
-        publisher: {
-          '@type': 'Organization',
-          name: 'PeopleOfficer',
-        },
-      };
-      jsonLdScript.textContent = JSON.stringify(schema);
+      if (opts.includeCountrySchema) {
+        const graph: Array<Record<string, unknown>> = [
+          {
+            '@type': 'TechArticle',
+            headline: opts.title,
+            description: opts.description,
+            dateModified: pack.lastVerified,
+            author: {
+              '@type': 'Organization',
+              name: 'PeopleOfficer Editorial Team',
+            },
+            publisher: {
+              '@type': 'Organization',
+              name: 'PeopleOfficer',
+            },
+            mainEntityOfPage: window.location.href,
+          },
+          {
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'PeopleOfficer', item: window.location.origin },
+              { '@type': 'ListItem', position: 2, name: 'US State Guides', item: `${window.location.origin}/?tab=countries` },
+              { '@type': 'ListItem', position: 3, name: pack.name, item: window.location.href },
+            ],
+          },
+        ];
+        if (pack.faqs && pack.faqs.length > 0) {
+          graph.push({
+            '@type': 'FAQPage',
+            mainEntity: pack.faqs.map((faq) => ({
+              '@type': 'Question',
+              name: faq.question,
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: faq.answer,
+              },
+            })),
+          });
+        }
+        const schema = {
+          '@context': 'https://schema.org',
+          '@graph': graph,
+        };
+        jsonLdScript.textContent = JSON.stringify(schema);
+      } else {
+        const schema = {
+          '@context': 'https://schema.org',
+          '@type': 'Article',
+          headline: opts.title,
+          description: opts.description,
+          dateModified: pack.lastVerified,
+          author: {
+            '@type': 'Organization',
+            name: 'PeopleOfficer Editorial Team',
+          },
+          publisher: {
+            '@type': 'Organization',
+            name: 'PeopleOfficer',
+          },
+        };
+        jsonLdScript.textContent = JSON.stringify(schema);
+      }
     }
   }
 }

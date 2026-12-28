@@ -323,6 +323,7 @@ export default function App() {
         title: `${countryPack.name} Employment Law, Payroll Burden & Compliance Guide – PeopleOfficer`,
         description: `Verified ${countryPack.name} HR workweek (${countryPack.standardWorkweekHours}h), employer burden (+${countryPack.employerBurdenPct}%), and ${countryPack.severanceLabel} rules.`,
         country: activeCountry,
+        includeCountrySchema: true,
       });
     } else if (activeSection === 'updates') {
       updatePageSEO({

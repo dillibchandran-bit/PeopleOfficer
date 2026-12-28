@@ -4,6 +4,12 @@ import { CountryCode, HRUpdateItem, SavedItem } from '../types/hr';
 import { downloadDeadlineICS, formatMoney } from '../utils/export';
 import { ExternalLink, Calendar, Calculator, Printer, Bookmark } from 'lucide-react';
 import { BurdenComponentsBarSVG, TenureCurveChartSVG } from './HrCharts';
+import { getStateSeoGuide } from './seo-guides';
+import {
+  ToolExecutiveTakeaways,
+  ToolSeoGuideRenderer,
+  buildToolTocItems,
+} from './seo-guides/ToolSeoGuideRenderer';
 
 interface CountryGuideViewProps {
   activeCountry: CountryCode;
@@ -30,19 +36,24 @@ export const CountryGuideView: React.FC<CountryGuideViewProps> = ({
     (u) => activeCountry === 'US_FED' || u.country === activeCountry || u.country === 'US_FED'
   );
 
+  const seoGuide = getStateSeoGuide(activeCountry);
+  const faqs = pack.faqs ?? [];
+  const tocItems = seoGuide ? buildToolTocItems(seoGuide, faqs.length) : [];
+
   return (
     <div className="max-w-[1280px] mx-auto px-6 lg:px-8 py-10 space-y-10">
       {/* US Federal / State Tabs */}
       <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 border-b border-slate-200 pb-8">
         <div className="max-w-2xl">
           <div className="text-xs text-slate-500 mb-2">
-            US HR Compliance Playbook · USD ($) · Verified {pack.lastVerified}
+            US HR Compliance Playbook · USD ($) · {pack.readTime ?? '13 min guide'} · Verified {pack.lastVerified}
           </div>
           <h1 className="font-display text-3xl sm:text-4xl font-semibold tracking-tight text-slate-950 text-balance">
             {pack.name} Employment Rules, Payroll Burden &amp; Statutory Guide
           </h1>
           <p className="mt-3 text-base text-slate-600 leading-relaxed">
-            Verified workweek rules, FICA/FUTA/SUTA/PFML employer burden estimates, WARN &amp; final paycheck deadlines, and filing calendars for {pack.name}.
+            {seoGuide?.overviewSummary ??
+              `Verified workweek rules, FICA/FUTA/SUTA/PFML employer burden estimates, WARN & final paycheck deadlines, and filing calendars for ${pack.name}.`}
           </p>
         </div>
 
@@ -118,6 +129,12 @@ export const CountryGuideView: React.FC<CountryGuideViewProps> = ({
           <div className="mt-1 text-xs text-slate-600">Probation: {pack.probationPeriod}</div>
         </div>
       </div>
+
+      {seoGuide && (
+        <div className="no-print">
+          <ToolExecutiveTakeaways takeaways={seoGuide.executiveTakeaways} />
+        </div>
+      )}
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
         <div className="lg:col-span-8 space-y-10">
@@ -300,6 +317,72 @@ export const CountryGuideView: React.FC<CountryGuideViewProps> = ({
           </div>
         </aside>
       </div>
+
+      {/* Full 15-Section SEO & GEO Editorial Guide + Sticky TOC */}
+      {seoGuide && (
+        <div className="no-print pt-8 border-t border-slate-200 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+          <div className="lg:col-span-8">
+            <ToolSeoGuideRenderer guide={seoGuide} faqs={faqs} />
+          </div>
+
+          <aside className="lg:col-span-4 space-y-6 lg:sticky lg:top-24">
+            {tocItems.length > 0 && (
+              <nav
+                aria-label={`${pack.name} Guide Table of Contents`}
+                className="p-5 bg-white border border-slate-200 rounded-xl space-y-2.5"
+              >
+                <div className="text-xs font-semibold uppercase tracking-wider text-slate-900 pb-2 border-b border-slate-100">
+                  On This Page
+                </div>
+                <ul className="space-y-1.5 text-xs">
+                  {tocItems.map((item) => (
+                    <li key={item.id}>
+                      <a
+                        href={`#${item.id}`}
+                        className="block text-slate-600 hover:text-blue-900 hover:underline underline-offset-2 py-0.5"
+                      >
+                        {item.label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </nav>
+            )}
+
+            <div className="p-6 bg-white border border-slate-200 rounded-xl space-y-4">
+              <h3 className="text-sm font-semibold text-slate-950">Verification &amp; Primary Sources</h3>
+              <p className="text-xs text-slate-600 leading-relaxed">
+                Statutory parameters, tax bases, and compliance deadlines for {pack.name} are reviewed under PeopleOfficer Editorial Standards against official agency guidance.
+              </p>
+              <div className="text-xs text-slate-500">
+                Reviewed: <span className="font-mono font-medium text-slate-900">{pack.lastVerified}</span>
+              </div>
+              <ul className="space-y-2 pt-2 border-t border-slate-200">
+                {pack.officialAuthorities.map((auth) => (
+                  <li key={auth.name}>
+                    <a
+                      href={auth.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 text-xs font-medium text-blue-900 hover:underline"
+                    >
+                      <span>{auth.name}</span>
+                      <ExternalLink className="w-3 h-3 shrink-0" aria-hidden="true" />
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div className="p-6 bg-slate-50 border border-slate-200 rounded-xl space-y-2">
+              <h3 className="text-xs font-semibold text-slate-900">Legal Review Disclaimer</h3>
+              <p className="text-xs text-slate-600 leading-relaxed">
+                Statutory rates, wage bases, and burden percentages are planning benchmarks for educational and HR budgeting reference—not legal or tax advice. Confirm current rates and municipal overlays with {pack.name} counsel or your payroll provider.
+              </p>
+            </div>
+          </aside>
+        </div>
+      )}
     </div>
   );
 };

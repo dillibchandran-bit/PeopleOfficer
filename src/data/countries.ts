@@ -1,4 +1,5 @@
 import { CountryCode, CountryPack, ComplianceDeadline } from '../types/hr';
+import { STATE_FAQS } from '../components/seo-guides/data/stateFaqs';
 
 export const COUNTRY_PACKS: Record<CountryCode, CountryPack> = {
   US_FED: {
@@ -41,7 +42,9 @@ export const COUNTRY_PACKS: Record<CountryCode, CountryPack> = {
       { name: 'EEOC', url: 'https://www.eeoc.gov/' },
       { name: 'NLRB', url: 'https://www.nlrb.gov/' },
     ],
-    lastVerified: '2026-04-01',
+    faqs: STATE_FAQS.US_FED,
+    readTime: '13 min guide',
+    lastVerified: '2026-12-28',
   },
   CA: {
     code: 'CA',
@@ -81,7 +84,9 @@ export const COUNTRY_PACKS: Record<CountryCode, CountryPack> = {
       { name: 'CA Employment Development Dept. (EDD)', url: 'https://edd.ca.gov/' },
       { name: 'CA Civil Rights Dept. (CRD)', url: 'https://calcivilrights.ca.gov/' },
     ],
-    lastVerified: '2026-04-01',
+    faqs: STATE_FAQS.CA,
+    readTime: '13 min guide',
+    lastVerified: '2026-12-28',
   },
   NY: {
     code: 'NY',
@@ -121,7 +126,9 @@ export const COUNTRY_PACKS: Record<CountryCode, CountryPack> = {
       { name: 'NY Paid Family Leave', url: 'https://paidfamilyleave.ny.gov/' },
       { name: 'NY State Dept. of Taxation', url: 'https://www.tax.ny.gov/' },
     ],
-    lastVerified: '2026-04-01',
+    faqs: STATE_FAQS.NY,
+    readTime: '13 min guide',
+    lastVerified: '2026-12-28',
   },
   TX: {
     code: 'TX',
@@ -160,7 +167,9 @@ export const COUNTRY_PACKS: Record<CountryCode, CountryPack> = {
       { name: 'Texas Workforce Commission (TWC)', url: 'https://www.twc.texas.gov/' },
       { name: 'U.S. Dept. of Labor (FLSA)', url: 'https://www.dol.gov/agencies/whd' },
     ],
-    lastVerified: '2026-04-01',
+    faqs: STATE_FAQS.TX,
+    readTime: '13 min guide',
+    lastVerified: '2026-12-28',
   },
   WA: {
     code: 'WA',
@@ -201,7 +210,9 @@ export const COUNTRY_PACKS: Record<CountryCode, CountryPack> = {
       { name: 'WA Employment Security Dept. (ESD)', url: 'https://esd.wa.gov/' },
       { name: 'WA Paid Family & Medical Leave', url: 'https://paidleave.wa.gov/' },
     ],
-    lastVerified: '2026-04-01',
+    faqs: STATE_FAQS.WA,
+    readTime: '13 min guide',
+    lastVerified: '2026-12-28',
   },
   MA: {
     code: 'MA',
@@ -241,7 +252,9 @@ export const COUNTRY_PACKS: Record<CountryCode, CountryPack> = {
       { name: 'Mass.gov Labor & Workforce Dev.', url: 'https://www.mass.gov/orgs/executive-office-of-labor-and-workforce-development' },
       { name: 'MA Dept. of Family & Medical Leave', url: 'https://www.mass.gov/orgs/department-of-family-and-medical-leave' },
     ],
-    lastVerified: '2026-04-01',
+    faqs: STATE_FAQS.MA,
+    readTime: '13 min guide',
+    lastVerified: '2026-12-28',
   },
   FL: {
     code: 'FL',
@@ -280,7 +293,9 @@ export const COUNTRY_PACKS: Record<CountryCode, CountryPack> = {
       { name: 'FloridaCommerce (Reemployment)', url: 'https://www.floridajobs.org/' },
       { name: 'FL Dept. of Revenue', url: 'https://floridarevenue.com/' },
     ],
-    lastVerified: '2026-04-01',
+    faqs: STATE_FAQS.FL,
+    readTime: '13 min guide',
+    lastVerified: '2026-12-28',
   },
   IL: {
     code: 'IL',
@@ -319,7 +334,9 @@ export const COUNTRY_PACKS: Record<CountryCode, CountryPack> = {
       { name: 'Illinois Dept. of Labor (IDOL)', url: 'https://labor.illinois.gov/' },
       { name: 'IL Dept. of Employment Security', url: 'https://ides.illinois.gov/' },
     ],
-    lastVerified: '2026-04-01',
+    faqs: STATE_FAQS.IL,
+    readTime: '13 min guide',
+    lastVerified: '2026-12-28',
   },
   CO: {
     code: 'CO',
@@ -359,7 +376,9 @@ export const COUNTRY_PACKS: Record<CountryCode, CountryPack> = {
       { name: 'CO Dept. of Labor & Employment (CDLE)', url: 'https://cdle.colorado.gov/' },
       { name: 'Colorado FAMLI Division', url: 'https://famli.colorado.gov/' },
     ],
-    lastVerified: '2026-04-01',
+    faqs: STATE_FAQS.CO,
+    readTime: '13 min guide',
+    lastVerified: '2026-12-28',
   },
   NJ: {
     code: 'NJ',
@@ -398,7 +417,9 @@ export const COUNTRY_PACKS: Record<CountryCode, CountryPack> = {
       { name: 'NJ Dept. of Labor & Workforce Dev.', url: 'https://www.nj.gov/labor/' },
       { name: 'NJ Paid Family & Medical Leave', url: 'https://myleavebenefits.nj.gov/' },
     ],
-    lastVerified: '2026-04-01',
+    faqs: STATE_FAQS.NJ,
+    readTime: '13 min guide',
+    lastVerified: '2026-12-28',
   },
 };
 

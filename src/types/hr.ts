@@ -94,6 +94,8 @@ export interface CountryPack {
   severanceFormulaSummary: string;
   statutoryHighlights: StatutoryRule[];
   officialAuthorities: { name: string; url: string }[];
+  faqs?: ToolFAQ[];
+  readTime?: string;
   lastVerified: string;
 }
 
