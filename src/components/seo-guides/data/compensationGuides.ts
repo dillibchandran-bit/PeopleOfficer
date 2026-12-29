@@ -101,7 +101,7 @@ export const COMPENSATION_GUIDES: Record<string, ToolSeoGuideData> = {
         ],
       },
     ],
-    stakeholdersHeading: 'Target Audience, User Personas & Stakeholder Alignment',
+    stakeholdersHeading: 'Compensation & Manager Roles in Merit Planning',
     stakeholdersTable: {
       headers: ['Stakeholder Role', 'Primary Decision Question', 'Critical Output Needed'],
       rows: [
@@ -175,7 +175,7 @@ ORDER BY avg_compa_ratio_pct ASC;`,
       { lead: 'Improves Manager Confidence:', body: 'Clear matrix logic turns uncomfortable pay conversations into transparent market-and-impact discussions.' },
       { lead: 'Streamlines CFO Approval:', body: 'Pre-reconciled total pool cost + FICA speeds executive sign-off every cycle.' },
     ],
-    risksHeading: 'Friction Points, Cost Traps & Audit Failures',
+    risksHeading: 'Merit-Matrix Pitfalls, Budget Creep & Equity Risks',
     risksPoints: [
       { lead: 'Outdated Survey Anchors:', body: 'Running 2026 compa-ratios against stale 2023 survey midpoints makes everyone appear falsely overpaid (110%+).' },
       { lead: 'Over-Trusting Manager Discretion:', body: 'Unchecked overrides routinely reward vocal employees instead of underpaid strong performers, worsening pay equity.' },
@@ -216,13 +216,13 @@ ORDER BY avg_compa_ratio_pct ASC;`,
     ],
     scenarioFinding:
       'Within the exact same $420,000 budget, matrix allocation lifts 18 under-indexed top performers toward 95%+ market parity—cutting projected regrettable attrition by 3–4 engineers (~$450,000 saved replacement cost) while eliminating permanent base overrun on red-circled roles.',
-    emergingHeading: 'Emerging Topics, Modern Stacks & Current Shifts',
+    emergingHeading: 'Pay-Transparency Bands & Merit-Planning Software',
     emergingPoints: [
       { lead: 'Live API Market Benchmarking:', body: 'Platforms like Pave and Carta pull live HRIS payroll data weekly, replacing static annual Excel survey lag.' },
       { lead: 'Pay-Equity-Integrated Merit Cycles:', body: 'Modern Total Rewards engines simulate gender and race compa-ratio gaps dynamically before approving a single manager edit.' },
       { lead: 'Total Rewards Storytelling:', body: 'Personalized web statements translate base pay, 401(k) match, health subsidies, and equity value into one unified compensation picture.' },
     ],
-    futureHeading: 'Future Trends & Long-Term Trajectory',
+    futureHeading: 'Outlook for Merit-Based Pay Governance',
     futureIntro:
       'US compensation management is shifting from secretive annual spreadsheets toward continuous, transparent, AI-audited band governance.',
     futurePoints: [
@@ -343,7 +343,7 @@ ORDER BY avg_compa_ratio_pct ASC;`,
         ],
       },
     ],
-    stakeholdersHeading: 'Target Audience, User Personas & Stakeholder Alignment',
+    stakeholdersHeading: 'HR, Legal & Finance Roles in Compression Audits',
     stakeholdersTable: {
       headers: ['Stakeholder Role', 'Primary Decision Question', 'Critical Output Needed'],
       rows: [
@@ -454,13 +454,13 @@ ORDER BY compression_ratio_pct DESC;`,
     ],
     scenarioFinding:
       'Approving the $98k offer blindly creates an instant 106.5% inversion against Peer B—risking a $110,000+ replacement cost if Peer B quits. Adjusting Peer B up $8,000 and Peer A up $3,000 ($11,000 total) resolves compression cleanly for 10% of the turnover cost.',
-    emergingHeading: 'Emerging Topics, Modern Stacks & Current Shifts',
+    emergingHeading: 'Automated Band-Diagnostics & Pay-Equity Audits',
     emergingPoints: [
       { lead: 'Mandatory Posting Audits by Job Boards:', body: 'LinkedIn, Indeed, and state regulators increasingly flag ads missing legally compliant ranges in CA, NY, CO, WA, and IL.' },
       { lead: 'Dynamic Market-Range Alerts:', body: 'HRIS offer-approval tools increasingly pop real-time peer compression warnings right inside the ATS offer card.' },
       { lead: 'EU & Global Spillover Standards:', body: 'Multinational US employers harmonize domestic bands ahead of 2026+ EU Pay Transparency Directive disclosure norms.' },
     ],
-    futureHeading: 'Future Trends & Long-Term Trajectory',
+    futureHeading: 'Outlook for Pay-Range Compression Management',
     futureIntro:
       'Static multi-year salary bands are giving way to tighter, live-benchmarked pay ranges designed for full external and internal visibility.',
     futurePoints: [

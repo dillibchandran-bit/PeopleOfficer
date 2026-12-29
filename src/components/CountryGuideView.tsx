@@ -38,7 +38,10 @@ export const CountryGuideView: React.FC<CountryGuideViewProps> = ({
 
   const seoGuide = getStateSeoGuide(activeCountry);
   const faqs = pack.faqs ?? [];
-  const tocItems = seoGuide ? buildToolTocItems(seoGuide, faqs.length) : [];
+  const stateSources = pack.officialAuthorities.map((a) => ({ label: a.name, url: a.url }));
+  const tocItems = seoGuide
+    ? buildToolTocItems(seoGuide, faqs.length, 'state', stateSources.length > 0)
+    : [];
 
   return (
     <div className="max-w-[1280px] mx-auto px-6 lg:px-8 py-10 space-y-10">
@@ -322,7 +325,13 @@ export const CountryGuideView: React.FC<CountryGuideViewProps> = ({
       {seoGuide && (
         <div className="no-print pt-8 border-t border-slate-200 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           <div className="lg:col-span-8">
-            <ToolSeoGuideRenderer guide={seoGuide} faqs={faqs} />
+            <ToolSeoGuideRenderer
+              guide={seoGuide}
+              faqs={faqs}
+              variant="state"
+              sources={stateSources}
+              lastVerified={pack.lastVerified}
+            />
           </div>
 
           <aside className="lg:col-span-4 space-y-6 lg:sticky lg:top-24">
@@ -352,7 +361,15 @@ export const CountryGuideView: React.FC<CountryGuideViewProps> = ({
             <div className="p-6 bg-white border border-slate-200 rounded-xl space-y-4">
               <h3 className="text-sm font-semibold text-slate-950">Verification &amp; Primary Sources</h3>
               <p className="text-xs text-slate-600 leading-relaxed">
-                Statutory parameters, tax bases, and compliance deadlines for {pack.name} are reviewed under PeopleOfficer Editorial Standards against official agency guidance.
+                Statutory parameters, tax bases, and compliance deadlines for {pack.name} are reviewed under our{' '}
+                <a href="/editorial-policy" className="text-blue-900 underline underline-offset-2">
+                  Editorial Policy
+                </a>{' '}
+                against official agency guidance. Not legal or tax advice (
+                <a href="/disclaimer" className="text-blue-900 underline underline-offset-2">
+                  Disclaimer
+                </a>
+                ).
               </p>
               <div className="text-xs text-slate-500">
                 Reviewed: <span className="font-mono font-medium text-slate-900">{pack.lastVerified}</span>

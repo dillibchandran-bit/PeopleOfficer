@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
-import { Check, Copy } from 'lucide-react';
+import { Check, Copy, ExternalLink } from 'lucide-react';
 import { HR_TOOLS } from '../../data/tools';
+import { GuideSourceLink } from './ToolSeoGuideRenderer';
 
 export const ATTRITION_OVERVIEW_SUMMARY =
   'An Attrition & Cost-of-Turnover Calculator measures how fast employees leave an organization and quantifies the total financial impact of replacing them. Standard HR turnover divides total separations by average headcount—multiplied by 100—while cost-of-turnover combines recruiting fees, hiring-manager time, onboarding expenses, lost productivity during ramp, and vacancy drag. Splitting voluntary, involuntary, and regrettable exits helps US HR and Finance leaders protect EBITDA, prioritize retention budgets, and benchmark performance against BLS JOLTS and SHRM norms.';
@@ -66,21 +67,21 @@ LEFT JOIN exits e ON h.department = e.department
 ORDER BY annualized_turnover_pct DESC;`;
 
 export const ATTRITION_TOC_ITEMS = [
-  { id: 'def-scope', label: '01. Definition & Scope' },
-  { id: 'market-drivers', label: '02. Strategic Value & Drivers' },
-  { id: 'hubs-platforms', label: '03. US Hubs & HR Tech Stack' },
-  { id: 'timelines-cycles', label: '04. Reporting Cycles & Stages' },
-  { id: 'stakeholders', label: '05. Target Audience & Personas' },
-  { id: 'implementation', label: '06. Step-by-Step Framework' },
-  { id: 'benefits-roi', label: '07. Benefits & Budget Impact' },
-  { id: 'risks-friction', label: '08. Cost Factors & Risks' },
-  { id: 'comparison', label: '09. Metric Comparison Table' },
-  { id: 'expert-views', label: '10. Expert Views & Debates' },
-  { id: 'scenario-example', label: '11. Real-World Scenario' },
-  { id: 'emerging-shifts', label: '12. Emerging Topics & Shifts' },
-  { id: 'future-outlook', label: '13. Future Trajectory' },
-  { id: 'faq-section', label: '14. Detailed FAQs (12)' },
-  { id: 'next-steps', label: '15. Wrap-Up & Next Steps' },
+  { id: 'def-scope', label: 'Definition & Scope' },
+  { id: 'market-drivers', label: 'Strategic Value' },
+  { id: 'hubs-platforms', label: 'US Hubs & Platforms' },
+  { id: 'timelines-cycles', label: 'Reporting Cycles' },
+  { id: 'stakeholders', label: 'Stakeholders' },
+  { id: 'implementation', label: 'Implementation Guide' },
+  { id: 'benefits-roi', label: 'Benefits & ROI' },
+  { id: 'risks-friction', label: 'Cost Factors & Risks' },
+  { id: 'comparison', label: 'Metric Comparison' },
+  { id: 'expert-views', label: 'Policy Debates' },
+  { id: 'scenario-example', label: 'Illustrative Example' },
+  { id: 'emerging-shifts', label: 'Modern Stacks & Shifts' },
+  { id: 'faq-section', label: 'FAQs (12)' },
+  { id: 'official-sources', label: 'Official Sources' },
+  { id: 'next-steps', label: 'Next Steps' },
 ];
 
 export const AttritionExecutiveTakeaways: React.FC = () => (
@@ -102,10 +103,15 @@ export const AttritionExecutiveTakeaways: React.FC = () => (
   </section>
 );
 
-export const AttritionTurnoverSeoGuide: React.FC = () => {
+export const AttritionTurnoverSeoGuide: React.FC<{
+  sources?: GuideSourceLink[];
+  lastVerified?: string;
+}> = ({ sources = [], lastVerified }) => {
   const [copiedSql, setCopiedSql] = useState(false);
   const attritionTool = HR_TOOLS.find((t) => t.id === 'attrition-turnover');
   const faqs = attritionTool?.faqs || [];
+  const activeSources = sources.length > 0 ? sources : (attritionTool?.officialSources ?? []);
+  const verifiedDate = lastVerified ?? attritionTool?.lastVerified;
 
   const handleCopySql = async () => {
     try {
@@ -122,7 +128,7 @@ export const AttritionTurnoverSeoGuide: React.FC = () => {
       {/* 3. Exact Nature, Scope & Technical Definition */}
       <section id="def-scope" className="scroll-mt-24 space-y-4">
         <h2 className="font-display text-2xl font-semibold text-slate-950">
-          01. Technical Definition, Scope &amp; Mathematical Boundaries
+          Technical Definition, Scope &amp; Mathematical Boundaries
         </h2>
         <p className="text-[15px]">
           In workforce analytics and ISO 30414 human capital reporting, <strong>employee turnover</strong> counts every W-2 full-time or part-time separation during a defined calendar window relative to average active headcount, regardless of whether the role is backfilled. <strong>Employee attrition</strong> narrows focus to exits caused by natural life events or unreplaced vacancies—resignations, retirements, eliminations, and position freezes—where the seat shrinks organically.
@@ -497,14 +503,17 @@ export const AttritionTurnoverSeoGuide: React.FC = () => {
         </div>
       </section>
 
-      {/* 13. Concrete Real-World Scenario */}
+      {/* 13. Illustrative Worked Scenario */}
       <section id="scenario-example" className="scroll-mt-24 space-y-4">
         <h2 className="font-display text-2xl font-semibold text-slate-950">
-          11. Real-World Scenario: 420-FTE Multi-State US SaaS Employer
+          Illustrative Example: 420-FTE Multi-State US SaaS Employer
         </h2>
         <div className="p-6 bg-white border border-slate-200 rounded-xl space-y-4">
+          <div className="text-xs font-medium text-slate-500">
+            Hypothetical worked example demonstrating the calculation; not a client case study.
+          </div>
           <p className="text-sm text-slate-700 leading-relaxed">
-            <strong>Baseline Context:</strong> A Series C software company headquartered in Austin, TX with hubs in Seattle, WA and New York, NY starts Q1 with <strong>400 W-2 FTEs</strong> and ends Q4 with <strong>440 W-2 FTEs</strong> (average headcount = <strong>420</strong>). Across the year, the company records <strong>63 total separations</strong>: 42 voluntary (28 coded regrettable, 14 non-regrettable), 15 involuntary performance exits, and 6 restructuring eliminations. Average base salary of departing voluntary roles is <strong>$128,000</strong>.
+            <strong>Illustrative Baseline:</strong> A Series C software company headquartered in Austin, TX with hubs in Seattle, WA and New York, NY starts Q1 with <strong>400 W-2 FTEs</strong> and ends Q4 with <strong>440 W-2 FTEs</strong> (average headcount = <strong>420</strong>). Across the year, the company records <strong>63 total separations</strong>: 42 voluntary (28 coded regrettable, 14 non-regrettable), 15 involuntary performance exits, and 6 restructuring eliminations. Average base salary of departing voluntary roles is <strong>$128,000</strong>.
           </p>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
@@ -539,35 +548,20 @@ export const AttritionTurnoverSeoGuide: React.FC = () => {
       {/* 14. Emerging Topics & Modern Stacks */}
       <section id="emerging-shifts" className="scroll-mt-24 space-y-4">
         <h2 className="font-display text-2xl font-semibold text-slate-950">
-          12. Emerging Topics, Modern Stacks &amp; Current Shifts
+          Modern Analytics Stacks &amp; Current Reporting Practices
         </h2>
         <ul className="space-y-2.5 list-disc pl-5 text-[15px]">
-          <li><strong>Browser-Local &amp; Privacy-First Analytics:</strong> Teams increasingly run de-identified CSV attrition audits inside local browser memory (like PeopleOfficer&rsquo;s MIS Studio) rather than emailing raw payroll sheets across unapproved spreadsheets.</li>
+          <li><strong>Browser-Local &amp; Privacy-First Analytics:</strong> Teams increasingly run de-identified CSV attrition audits inside local browser memory rather than emailing raw payroll sheets across unapproved spreadsheets.</li>
           <li><strong>Real-Time Pay Equity Coupling:</strong> Linking turnover dashboards directly to pay-band compression and gender/race equity audits under California CRD and EEOC EEO-1 reporting frameworks prevents attrition blind spots.</li>
           <li><strong>Modern Semantic Data Layers:</strong> High-maturity People Analytics stacks replace static VLOOKUP exports with version-controlled dbt models transforming daily HRIS snapshots into audited turnover marts.</li>
           <li><strong>Passive &amp; Active Signal Blending:</strong> Rather than waiting solely for post-exit surveys (which suffer low candor), organizations combine manager span ratios, PTO utilization drops, internal mobility rejections, and pulse-survey trends to spot burnout pockets early.</li>
         </ul>
       </section>
 
-      {/* 15. Future Trends & Long-Term Outlook */}
-      <section id="future-outlook" className="scroll-mt-24 space-y-4">
-        <h2 className="font-display text-2xl font-semibold text-slate-950">
-          13. Future Trends &amp; Long-Term Trajectory
-        </h2>
-        <p className="text-[15px]">
-          Over the next three to five years, workforce turnover reporting is shifting from a backward-looking HR scorecard into a standardized financial disclosure and forward-looking capacity engine. Expect tighter alignment around three trajectories:
-        </p>
-        <ul className="space-y-2.5 list-disc pl-5 text-[15px]">
-          <li><strong>Investor-Grade Human Capital Reporting:</strong> Institutional investors and audit committees increasingly request standardized ISO 30414-style voluntary turnover, tenure mix, and internal-fill metrics alongside traditional financial filings.</li>
-          <li><strong>Skills-Based Internal Mobility:</strong> Enterprises deploying internal talent marketplaces reduce costly external backfills by redeploying at-risk tenured staff into adjacent growth roles before they enter the external job market.</li>
-          <li><strong>Bias-Audited Predictive Retention Models:</strong> As AI flight-risk scoring proliferates, US employment compliance rules (and state AI transparency laws in states such as Colorado and New York City) will require rigorous fairness auditing so predictive tools support retention coaching—never punitive termination decisions.</li>
-        </ul>
-      </section>
-
-      {/* 16. Comprehensive FAQ (12 H3 Questions, Visible for AI Overviews & GEO) */}
+      {/* 16. Comprehensive FAQ */}
       <section id="faq-section" className="scroll-mt-24 space-y-5">
         <h2 className="font-display text-2xl font-semibold text-slate-950">
-          14. Frequently Asked Questions (FAQ)
+          Frequently Asked Questions
         </h2>
         <div className="divide-y divide-slate-200 border border-slate-200 rounded-xl bg-white">
           {faqs.map((faq) => (
@@ -583,13 +577,42 @@ export const AttritionTurnoverSeoGuide: React.FC = () => {
         </div>
       </section>
 
-      {/* 17. Wrap-Up & Actionable Next Steps */}
+      {activeSources.length > 0 && (
+        <section id="official-sources" className="scroll-mt-24 space-y-3 pt-4 border-t border-slate-200">
+          <h2 className="font-display text-xl font-semibold text-slate-950">
+            Official Primary Sources &amp; Standards
+          </h2>
+          <p className="text-xs text-slate-600 leading-relaxed">
+            Benchmarks and definitions are cross-checked against public agency releases and recognized HR reporting standards.
+            {verifiedDate ? ` Last reviewed ${verifiedDate}.` : ''}{' '}
+            See our <a href="/editorial-policy" className="text-blue-900 underline underline-offset-2">Editorial Policy</a> and{' '}
+            <a href="/disclaimer" className="text-blue-900 underline underline-offset-2">Disclaimer</a>.
+          </p>
+          <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            {activeSources.map((src) => (
+              <li key={src.url}>
+                <a
+                  href={src.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center justify-between gap-2 px-4 py-3 bg-white border border-slate-200 rounded-lg text-xs font-medium text-blue-900 hover:bg-slate-50 hover:border-slate-300 transition-colors"
+                >
+                  <span className="truncate">{src.label}</span>
+                  <ExternalLink className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      {/* Wrap-Up & Actionable Next Steps */}
       <section
         id="next-steps"
         className="scroll-mt-24 p-6 sm:p-7 bg-slate-50 border border-slate-200 rounded-xl space-y-4"
       >
         <h2 className="font-display text-2xl font-semibold text-slate-950">
-          15. Wrap-Up &amp; Actionable Next Steps
+          Wrap-Up &amp; Next Steps
         </h2>
         <p className="text-[15px] text-slate-700 leading-relaxed">
           Effective retention strategy starts with clean arithmetic and CFO-ready financial framing. Rather than debating whether your turnover rate feels high or low, establish a single source of truth that splits voluntary regrettable exits from planned changes and separates hard recruiting invoices from productivity ramp estimates.

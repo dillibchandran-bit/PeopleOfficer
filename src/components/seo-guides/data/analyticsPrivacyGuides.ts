@@ -100,7 +100,7 @@ export const ANALYTICS_PRIVACY_GUIDES: Record<string, ToolSeoGuideData> = {
         ],
       },
     ],
-    stakeholdersHeading: 'Target Audience, User Personas & Stakeholder Alignment',
+    stakeholdersHeading: 'Who Uses eNPS & Bradford Factor Data',
     stakeholdersTable: {
       headers: ['Stakeholder Role', 'Primary Decision Question', 'Critical Output Needed'],
       rows: [
@@ -217,13 +217,13 @@ ORDER BY e.enps_score ASC;`,
     ],
     scenarioFinding:
       'Both employees missed identical total days (10), yet Employee B’s 5 separate short spells triggered 25× more team schedule disruption. After confirming zero FMLA/ADA/state sick-leave overlap, a supportive conversation revealed childcare handoff friction—solved permanently by shifting start time 30 minutes later.',
-    emergingHeading: 'Emerging Topics, Modern Stacks & Current Shifts',
+    emergingHeading: 'Pulse-Survey & Absence Analytics Trends',
     emergingPoints: [
       { lead: 'Passive Sentiment & Workload Blending:', body: 'People analytics teams combine eNPS with meeting-load, PTO-underutilization, and overtime spikes to spot burnout faster.' },
       { lead: 'AI Open-Text Theme Synthesis:', body: 'De-identified NLP summaries cluster hundreds of free-text pulse comments into actionable themes while hiding writing-style fingerprints.' },
       { lead: 'Flexible-Shift Autonomy:', body: 'Replacing rigid attendance points with shift-swapping apps cuts unplanned short-term absences dramatically in frontline US sectors.' },
     ],
-    futureHeading: 'Future Trends & Long-Term Trajectory',
+    futureHeading: 'Outlook for Engagement & Attendance Modeling',
     futureIntro:
       'Listening strategies are shifting away from annual static surveys and punitive attendance trackers toward continuous, supportive feedback loops.',
     futurePoints: [
@@ -344,7 +344,7 @@ ORDER BY e.enps_score ASC;`,
         ],
       },
     ],
-    stakeholdersHeading: 'Target Audience, User Personas & Stakeholder Alignment',
+    stakeholdersHeading: 'Stakeholders in Local Payroll & HRIS CSV Audits',
     stakeholdersTable: {
       headers: ['Stakeholder Role', 'Primary Decision Question', 'Critical Output Needed'],
       rows: [
@@ -442,13 +442,13 @@ WHERE worker_type = 'W2_REGULAR'
     ],
     scenarioFinding:
       'Splitting by job level revealed the 7.4% unadjusted gap stemmed primarily from fewer women in L5 Principal roles—pointing to a promotion-velocity opportunity—while L3/L4 compa-ratio spread sat tightly at 2.8 points (within healthy variance).',
-    emergingHeading: 'Emerging Topics, Modern Stacks & Current Shifts',
+    emergingHeading: 'Browser-Local Privacy & Data Governance Tools',
     emergingPoints: [
       { lead: 'Client-Side WebAssembly Analytics:', body: 'Modern privacy-first analytics (including DuckDB-Wasm and pure JS sandboxes) let HR inspect huge multi-thousand-row CSVs securely on laptops.' },
       { lead: 'CPRA Employee-Data Enforcement:', body: 'California ended its B2B/employee exemption, making HR data minimization a legal obligation rather than just IT preference.' },
       { lead: 'Integrated Equity + Mobility Tracking:', body: 'Leading firms audit promotion rates alongside pay bands so representation gaps shrink over time.' },
     ],
-    futureHeading: 'Future Trends & Long-Term Trajectory',
+    futureHeading: 'Outlook for Zero-Upload HR Data Audits',
     futureIntro:
       'Privacy-preserving analytics and continuous equity diagnostics are converging as regulatory transparency demands expand globally.',
     futurePoints: [
@@ -569,7 +569,7 @@ WHERE worker_type = 'W2_REGULAR'
         ],
       },
     ],
-    stakeholdersHeading: 'Target Audience, User Personas & Stakeholder Alignment',
+    stakeholdersHeading: 'Who Reviews HR Cost & Staff-Ratio Metrics',
     stakeholdersTable: {
       headers: ['Stakeholder Role', 'Primary Decision Question', 'Critical Output Needed'],
       rows: [
@@ -676,13 +676,13 @@ ORDER BY training_roi_pct DESC;`,
     ],
     scenarioFinding:
       'Preventing just one single regrettable exit covered the entire leadership training budget nearly 3× over—making renewal an effortless CFO approval while keeping HR ratio cleanly within the 1.0–1.5/100 mid-market benchmark.',
-    emergingHeading: 'Emerging Topics, Modern Stacks & Current Shifts',
+    emergingHeading: 'Shared-Services Automation & HR Ratio Benchmarks',
     emergingPoints: [
       { lead: 'AI-Assisted HR Service Delivery:', body: 'Internal policy copilots deflect routine PTO, benefits, and payroll FAQs—lifting sustainable employee-to-HR ratios by 15%–25% without cutting empathy.' },
       { lead: 'Skills-Graph Learning Attribution:', body: 'Modern LMS tools link completed certifications directly to internal mobility fills and performance ratings.' },
       { lead: 'Revenue-per-FTE Investor Scrutiny:', body: 'Public and late-stage private tech boards now track Revenue/FTE as a headline AI-leverage KPI.' },
     ],
-    futureHeading: 'Future Trends & Long-Term Trajectory',
+    futureHeading: 'Outlook for People Operations Efficiency Tracking',
     futureIntro:
       'People departments are shifting from high-headcount administrative shops toward lean, data-literate strategic advisory teams powered by automated workflows.',
     futurePoints: [
@@ -803,7 +803,7 @@ ORDER BY training_roi_pct DESC;`,
         ],
       },
     ],
-    stakeholdersHeading: 'Target Audience, User Personas & Stakeholder Alignment',
+    stakeholdersHeading: 'Finance & HR Owners for HCROI and Absence Costing',
     stakeholdersTable: {
       headers: ['Stakeholder Role', 'Primary Decision Question', 'Critical Output Needed'],
       rows: [
@@ -913,13 +913,13 @@ FROM fin f CROSS JOIN abs_calc a CROSS JOIN mob_calc m;`,
     ],
     scenarioFinding:
       'At 1.80× HCROI and 28.1% internal mobility, the firm demonstrates strong capital efficiency and healthy career progression. Investigating one ops team driving 42% of those 145 absent days protects margin before overtime and turnover escalate.',
-    emergingHeading: 'Emerging Topics, Modern Stacks & Current Shifts',
+    emergingHeading: 'Human Capital Disclosure & Absence Tracking Tools',
     emergingPoints: [
       { lead: 'AI Internal Talent Marketplaces:', body: 'Skills-matching platforms (Gloat, Fuel50, Workday Skills Cloud) surface internal gig and transfer openings automatically—pushing mobility past 30%.' },
       { lead: 'CFO-CHRO Unified Planning:', body: 'Modern FP&A tools embed HCROI dynamically inside headcount scenario sliders alongside cash runway.' },
       { lead: 'Shift Flexibility as Absence Relief:', body: 'Mobile shift-bidding apps reduce unplanned frontline absenteeism 15%–30% more effectively than strict attendance points.' },
     ],
-    futureHeading: 'Future Trends & Long-Term Trajectory',
+    futureHeading: 'Outlook for Investor-Grade HCROI Reporting',
     futureIntro:
       'Human capital productivity reporting is rapidly converging into standardized investor disclosures across public and late-stage private US companies.',
     futurePoints: [

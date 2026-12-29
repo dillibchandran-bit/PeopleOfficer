@@ -37,6 +37,7 @@ import { buildCleanExcerpt, cleanJobTitle } from '../../utils/jobSanitizer';
 import { CompanyLogo } from './CompanyLogo';
 import { ShareControls } from './ShareControls';
 import { AdSlot } from './AdSlot';
+import { JobBoardOverview } from './JobBoardOverview';
 
 interface JobDirectoryViewProps {
   snapshot: JobsSnapshot | null;
@@ -798,6 +799,8 @@ export const JobDirectoryView: React.FC<JobDirectoryViewProps> = ({
       )}
 
       <AdSlot config={adsenseConfig} slot="footerAd" />
+
+      <JobBoardOverview snapshot={snapshot} />
     </div>
   );
 };

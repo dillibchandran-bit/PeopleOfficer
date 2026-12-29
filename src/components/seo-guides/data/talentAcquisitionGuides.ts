@@ -102,7 +102,7 @@ export const TALENT_ACQUISITION_GUIDES: Record<string, ToolSeoGuideData> = {
         ],
       },
     ],
-    stakeholdersHeading: 'Target Audience, User Personas & Stakeholder Alignment',
+    stakeholdersHeading: 'TA, Finance & Hiring-Manager Roles in Cost per Hire',
     stakeholdersTable: {
       headers: ['Stakeholder Role', 'Primary Decision Question', 'Critical Output Needed'],
       rows: [
@@ -213,13 +213,13 @@ ORDER BY cph_usd DESC;`,
     ],
     scenarioFinding:
       'Lifting Offer Acceptance Rate from 80% to 90% via upfront salary-range alignment closes the same 40 hires with 5–6 fewer final-round loops—cutting wasted interview time and eliminating 2–3 rushed contingency agency placements (~$18,000–$36,000 saved).',
-    emergingHeading: 'Emerging Topics, Modern Stacks & Current Shifts',
+    emergingHeading: 'ATS Cost Attribution & Recruiting Spend Analytics',
     emergingPoints: [
       { lead: 'AI-Driven Sourcing & Screening Volume:', body: 'Remote job ads routinely draw 300–1,000+ AI-generated applications, increasing screening time and driving demand for structured skills assessments.' },
       { lead: 'Pay Transparency Pre-Filtering:', body: 'Clear posted USD ranges dramatically cut late-stage compensation declines and protect Offer Acceptance Rate.' },
       { lead: 'Unified TA Capacity Models:', body: 'Ashby and Greenhouse analytics tie real-time recruiter req load directly to expected close dates and external spend triggers.' },
     ],
-    futureHeading: 'Future Trends & Long-Term Trajectory',
+    futureHeading: 'Outlook for Recruiting Efficiency Benchmarks',
     futureIntro:
       'Talent Acquisition economics are evolving beyond raw cost minimization toward durability, speed-to-productivity, and automated attribution.',
     futurePoints: [
@@ -341,7 +341,7 @@ ORDER BY cph_usd DESC;`,
         ],
       },
     ],
-    stakeholdersHeading: 'Target Audience, User Personas & Stakeholder Alignment',
+    stakeholdersHeading: 'Recruiting & Leadership Owners for Funnel and QoH Metrics',
     stakeholdersTable: {
       headers: ['Stakeholder Role', 'Primary Decision Question', 'Critical Output Needed'],
       rows: [
@@ -455,13 +455,13 @@ ORDER BY qoh_index_100 DESC;`,
     ],
     scenarioFinding:
       'With 45 total applicants reviewed per joiner, the healthy bottleneck check shows strong screening discipline and an above-median 85.0 QoH—only Offer Acceptance (80%) lags target. Closing that 1 declined offer via upfront comp alignment lifts cohort efficiency by +25%.',
-    emergingHeading: 'Emerging Topics, Modern Stacks & Current Shifts',
+    emergingHeading: 'Structured Interviews & Quality-of-Hire Signal Blending',
     emergingPoints: [
       { lead: 'Skills-Based Structured Assessments:', body: 'Practical work samples replace trivia screening to boost Final-to-Offer yield and Day-90 ramp accuracy simultaneously.' },
       { lead: 'AI Scheduling & Debrief Assistants:', body: 'Automated interview coordination shaves 4–7 calendar days off median Time-to-Hire without adding coordinator headcount.' },
       { lead: 'Candidate-Experience NPS Integration:', body: 'Post-rejection surveys reveal brand damage inside high-volume remote funnels early.' },
     ],
-    futureHeading: 'Future Trends & Long-Term Trajectory',
+    futureHeading: 'Outlook for Evidence-Based Hiring Analytics',
     futureIntro:
       'Hiring analytics is converging toward closed-loop systems linking ATS funnel events seamlessly to post-hire productivity.',
     futurePoints: [

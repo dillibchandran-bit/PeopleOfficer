@@ -100,7 +100,9 @@ export const TemplatesView: React.FC<TemplatesViewProps> = ({
   const saveId = `template:${activeTemplate.id}:${activeCountry}`;
   const bookmarked = isSaved(saveId);
   const seoGuide = getTemplateSeoGuide(activeTemplate.id);
-  const tocItems = seoGuide ? buildToolTocItems(seoGuide, activeTemplate.faqs.length) : [];
+  const tocItems = seoGuide
+    ? buildToolTocItems(seoGuide, activeTemplate.faqs.length, 'template', activeTemplate.officialSources.length > 0)
+    : [];
 
   const handleCopyDoc = () => {
     navigator.clipboard.writeText(generatedDoc);
@@ -459,7 +461,13 @@ export const TemplatesView: React.FC<TemplatesViewProps> = ({
       {seoGuide && (
         <div className="no-print pt-8 border-t border-slate-200 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           <div className="lg:col-span-8">
-            <ToolSeoGuideRenderer guide={seoGuide} faqs={activeTemplate.faqs} />
+            <ToolSeoGuideRenderer
+              guide={seoGuide}
+              faqs={activeTemplate.faqs}
+              variant="template"
+              sources={activeTemplate.officialSources}
+              lastVerified={activeTemplate.lastVerified}
+            />
           </div>
 
           <aside className="lg:col-span-4 space-y-6 lg:sticky lg:top-24">
@@ -489,7 +497,15 @@ export const TemplatesView: React.FC<TemplatesViewProps> = ({
             <div className="p-6 bg-white border border-slate-200 rounded-xl space-y-4">
               <h3 className="text-sm font-semibold text-slate-950">Verification &amp; Primary Sources</h3>
               <p className="text-xs text-slate-600 leading-relaxed">
-                Template clauses and statutory references are reviewed under PeopleOfficer Editorial Standards against official US federal and state guidance.
+                Template clauses and statutory references are reviewed under our{' '}
+                <a href="/editorial-policy" className="text-blue-900 underline underline-offset-2">
+                  Editorial Policy
+                </a>{' '}
+                against official US federal and state guidance. Templates are informational only (
+                <a href="/disclaimer" className="text-blue-900 underline underline-offset-2">
+                  Disclaimer
+                </a>
+                ).
               </p>
               <div className="text-xs text-slate-500">
                 Reviewed: <span className="font-mono font-medium text-slate-900">{activeTemplate.lastVerified}</span>

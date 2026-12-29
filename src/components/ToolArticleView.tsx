@@ -40,7 +40,7 @@ export const ToolArticleView: React.FC<ToolArticleViewProps> = ({
   const tocItems = isAttritionTool
     ? ATTRITION_TOC_ITEMS
     : seoGuide
-      ? buildToolTocItems(seoGuide, tool.faqs.length)
+      ? buildToolTocItems(seoGuide, tool.faqs.length, 'tool', tool.officialSources.length > 0)
       : [];
 
   const handleCopyExcel = () => {
@@ -179,9 +179,18 @@ export const ToolArticleView: React.FC<ToolArticleViewProps> = ({
           </section>
 
           {isAttritionTool ? (
-            <AttritionTurnoverSeoGuide />
+            <AttritionTurnoverSeoGuide
+              sources={tool.officialSources}
+              lastVerified={tool.lastVerified}
+            />
           ) : seoGuide ? (
-            <ToolSeoGuideRenderer guide={seoGuide} faqs={tool.faqs} />
+            <ToolSeoGuideRenderer
+              guide={seoGuide}
+              faqs={tool.faqs}
+              variant="tool"
+              sources={tool.officialSources}
+              lastVerified={tool.lastVerified}
+            />
           ) : (
             <>
               {/* 2. Strategic Context & Worked Example */}
@@ -311,7 +320,15 @@ export const ToolArticleView: React.FC<ToolArticleViewProps> = ({
           <div className="p-6 bg-white border border-slate-200 rounded-xl space-y-4">
             <h3 className="text-sm font-semibold text-slate-950">Verification &amp; Primary Sources</h3>
             <p className="text-xs text-slate-600 leading-relaxed">
-              Formulas and statutory assumptions are reviewed under PeopleOfficer Editorial Standards and cross-checked against official labor legislation.
+              Formulas and statutory assumptions are reviewed under our{' '}
+              <a href="/editorial-policy" className="text-blue-900 underline underline-offset-2">
+                Editorial Policy
+              </a>{' '}
+              and cross-checked against official labor publications. Not legal advice (
+              <a href="/disclaimer" className="text-blue-900 underline underline-offset-2">
+                Disclaimer
+              </a>
+              ).
             </p>
             <div className="text-xs text-slate-500">
               Reviewed: <span className="font-mono font-medium text-slate-900">{tool.lastVerified}</span>

@@ -99,7 +99,7 @@ export const STATUTORY_PAYROLL_GUIDES_B: Record<string, ToolSeoGuideData> = {
         ],
       },
     ],
-    stakeholdersHeading: 'Target Audience, User Personas & Stakeholder Alignment',
+    stakeholdersHeading: 'Accounting & HR Owners for PTO Liability Tracking',
     stakeholdersTable: {
       headers: ['Stakeholder Role', 'Primary Decision Question', 'Critical Output Needed'],
       rows: [
@@ -171,7 +171,7 @@ ORDER BY total_loaded_liability_usd DESC;`,
         ['Front-Loaded Annual Grant', 'Prorated / full grant', 'Prorated or full per policy', 'Easy sick admin; higher early-exit risk'],
       ],
     },
-    expertsHeading: 'Expert Perspectives & Common Policy Debates',
+    expertsHeading: 'Unlimited PTO vs. Accrued Leave Trade-Offs',
     expertsDebates: [
       {
         heading: 'Debate 1: Accrual Cap vs. Unlimited PTO',
@@ -193,13 +193,13 @@ ORDER BY total_loaded_liability_usd DESC;`,
     ],
     scenarioFinding:
       'After a 5% merit increase cycle in January, the exact same banked hours automatically jump by +$28,450 on the balance sheet before anyone works a single new day. Encouraging employees to draw balances down to ~60 hours frees over $172,000 in balance-sheet reserve.',
-    emergingHeading: 'Emerging Topics, Modern Stacks & Current Shifts',
+    emergingHeading: 'Automated Leave-Accrual & Paid-Sick-Time Compliance',
     emergingPoints: [
       { lead: 'Universal Paid-Leave Laws:', body: 'States such as Illinois, Maine, and Nevada now mandate general “paid leave for any reason” distinct from medical sick leave—adding a third accrual bucket.' },
       { lead: 'Mandatory Minimum PTO Floors:', body: 'To combat burnout under unlimited policies, some employers now mandate minimum annual rest windows alongside manager utilization dashboards.' },
       { lead: 'Real-Time Reserve Dashboards:', body: 'Finance tools connect live HRIS leave balances to FP&A forecasts so seasonal drawdown patterns update monthly.' },
     ],
-    futureHeading: 'Future Trends & Long-Term Trajectory',
+    futureHeading: 'Outlook for State PTO Payout & Sick-Leave Laws',
     futureIntro:
       'US leave administration is moving steadily toward harmonized state minimums, portable benefit accounts, and stricter audit visibility.',
     futurePoints: [
@@ -319,7 +319,7 @@ ORDER BY total_loaded_liability_usd DESC;`,
         ],
       },
     ],
-    stakeholdersHeading: 'Target Audience, User Personas & Stakeholder Alignment',
+    stakeholdersHeading: 'HR, Legal & Payroll Owners for Notice Buyouts',
     stakeholdersTable: {
       headers: ['Stakeholder Role', 'Primary Decision Question', 'Critical Output Needed'],
       rows: [
@@ -414,13 +414,13 @@ ORDER BY pilon_with_fica_usd DESC;`,
     ],
     scenarioFinding:
       'Every additional week of advance operational notice given before closing reduces unserved cash reserve by $2,260 per affected manager—allowing leadership to optimize timing directly against revenue wind-down.',
-    emergingHeading: 'Emerging Topics, Modern Stacks & Current Shifts',
+    emergingHeading: 'Offboarding Workflows & Non-Compete Alternatives',
     emergingPoints: [
       { lead: 'FTC / State Non-Compete Shifts:', body: 'With non-compete enforceability tightening across US states, paid garden leave and PILON windows have become primary lawful tools for cooling-off transitions.' },
       { lead: 'Remote Multi-State Exit Logistics:', body: 'Instant device wiping and prepaid courier kits allow immediate PILON transitions without physical office check-outs.' },
       { lead: 'Automated Notice Calculators in HRIS:', body: 'Exit intake flows increasingly auto-populate statutory WARN flags based on state and rolling 90-day layoff counts.' },
     ],
-    futureHeading: 'Future Trends & Long-Term Outlook',
+    futureHeading: 'Outlook for Garden-Leave & Notice Agreements',
     futureIntro:
       'As restrictive covenants face tighter regulation, transparent contractual notice and garden-leave clauses will play a larger role in senior US employment agreements.',
     futurePoints: [
@@ -542,7 +542,7 @@ ORDER BY pilon_with_fica_usd DESC;`,
         ],
       },
     ],
-    stakeholdersHeading: 'Target Audience, User Personas & Stakeholder Alignment',
+    stakeholdersHeading: 'Payroll & HR Roles in Final-Paycheck Settlements',
     stakeholdersTable: {
       headers: ['Stakeholder Role', 'Primary Decision Question', 'Critical Output Needed'],
       rows: [
@@ -620,7 +620,7 @@ ORDER BY statutory_due_date ASC;`,
         ['New York / NJ / WA / FL', 'Next regular payday', 'Next regular payday', 'Policy-governed (check notice rules)'],
       ],
     },
-    expertsHeading: 'Expert Perspectives & Common Offboarding Debates',
+    expertsHeading: 'Timing, Deductions & Final-Pay Policy Debates',
     expertsDebates: [
       {
         heading: 'Debate 1: Physical Check vs. Off-Cycle ACH on Same-Day Exits',
@@ -642,13 +642,13 @@ ORDER BY statutory_due_date ASC;`,
     ],
     scenarioFinding:
       'Releasing this $8,850 gross settlement even 15 business days late under California Labor Code §203 exposes the employer to roughly $4,500+ in waiting-time penalties—completely avoidable by pre-processing the off-cycle check prior to the exit meeting.',
-    emergingHeading: 'Emerging Topics, Modern Stacks & Current Shifts',
+    emergingHeading: 'Same-Day Payout Rails & Termination Checklists',
     emergingPoints: [
       { lead: 'Pay-Card & Instant Settlement Tools:', body: 'Same-day RTP/FedNow and instant debit payouts help distributed employers meet CA/CO/MA involuntary deadlines reliably for remote workers.' },
       { lead: 'Automated Multi-State Exit Checklists:', body: 'HRIS workflows auto-attach state-required separation notices (CA EDD, NJ BC-10, NY IA-12.3, etc.) dynamically by work state.' },
       { lead: 'Commission-Plan Clarity:', body: 'Post-termination commission clauses are increasingly scrutinized by state courts, pushing Sales Ops and Legal to clarify “earned” milestones upfront.' },
     ],
-    futureHeading: 'Future Trends & Long-Term Trajectory',
+    futureHeading: 'Outlook for State Final-Wage Compliance',
     futureIntro:
       'Real-time payroll rails and expanding state wage-protection laws are turning final-paycheck orchestration into an instant, same-day standard nationwide.',
     futurePoints: [

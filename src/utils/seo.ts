@@ -62,28 +62,21 @@ export function updatePageSEO(opts: {
             },
           },
           {
-            '@type': 'FAQPage',
-            mainEntity: opts.tool.faqs.map((faq) => ({
-              '@type': 'Question',
-              name: faq.question,
-              acceptedAnswer: {
-                '@type': 'Answer',
-                text: faq.answer,
-              },
-            })),
-          },
-          {
             '@type': 'TechArticle',
             headline: opts.tool.title,
             description: opts.description,
             dateModified: opts.tool.lastVerified,
+            citation: opts.tool.officialSources.map((s) => s.url),
             author: {
               '@type': 'Organization',
-              name: 'PeopleOfficer Editorial Team',
+              name: 'PeopleOfficer',
+              url: `${window.location.origin}/editorial-policy`,
             },
             publisher: {
               '@type': 'Organization',
               name: 'PeopleOfficer',
+              url: window.location.origin,
+              publishingPrinciples: `${window.location.origin}/editorial-policy`,
             },
             mainEntityOfPage: window.location.href,
           },
@@ -116,28 +109,21 @@ export function updatePageSEO(opts: {
             },
           },
           {
-            '@type': 'FAQPage',
-            mainEntity: opts.template.faqs.map((faq) => ({
-              '@type': 'Question',
-              name: faq.question,
-              acceptedAnswer: {
-                '@type': 'Answer',
-                text: faq.answer,
-              },
-            })),
-          },
-          {
             '@type': 'TechArticle',
             headline: opts.template.title,
             description: opts.description,
             dateModified: opts.template.lastVerified,
+            citation: opts.template.officialSources.map((s) => s.url),
             author: {
               '@type': 'Organization',
-              name: 'PeopleOfficer Editorial Team',
+              name: 'PeopleOfficer',
+              url: `${window.location.origin}/editorial-policy`,
             },
             publisher: {
               '@type': 'Organization',
               name: 'PeopleOfficer',
+              url: window.location.origin,
+              publishingPrinciples: `${window.location.origin}/editorial-policy`,
             },
             mainEntityOfPage: window.location.href,
           },
@@ -161,13 +147,17 @@ export function updatePageSEO(opts: {
             headline: opts.title,
             description: opts.description,
             dateModified: pack.lastVerified,
+            citation: pack.officialAuthorities.map((a) => a.url),
             author: {
               '@type': 'Organization',
-              name: 'PeopleOfficer Editorial Team',
+              name: 'PeopleOfficer',
+              url: `${window.location.origin}/editorial-policy`,
             },
             publisher: {
               '@type': 'Organization',
               name: 'PeopleOfficer',
+              url: window.location.origin,
+              publishingPrinciples: `${window.location.origin}/editorial-policy`,
             },
             mainEntityOfPage: window.location.href,
           },
@@ -180,19 +170,6 @@ export function updatePageSEO(opts: {
             ],
           },
         ];
-        if (pack.faqs && pack.faqs.length > 0) {
-          graph.push({
-            '@type': 'FAQPage',
-            mainEntity: pack.faqs.map((faq) => ({
-              '@type': 'Question',
-              name: faq.question,
-              acceptedAnswer: {
-                '@type': 'Answer',
-                text: faq.answer,
-              },
-            })),
-          });
-        }
         const schema = {
           '@context': 'https://schema.org',
           '@graph': graph,
@@ -205,13 +182,17 @@ export function updatePageSEO(opts: {
           headline: opts.title,
           description: opts.description,
           dateModified: pack.lastVerified,
+          citation: pack.officialAuthorities.map((a) => a.url),
           author: {
             '@type': 'Organization',
-            name: 'PeopleOfficer Editorial Team',
+            name: 'PeopleOfficer',
+            url: `${window.location.origin}/editorial-policy`,
           },
           publisher: {
             '@type': 'Organization',
             name: 'PeopleOfficer',
+            url: window.location.origin,
+            publishingPrinciples: `${window.location.origin}/editorial-policy`,
           },
         };
         jsonLdScript.textContent = JSON.stringify(schema);

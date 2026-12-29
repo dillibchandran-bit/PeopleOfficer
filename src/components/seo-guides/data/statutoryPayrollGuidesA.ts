@@ -102,7 +102,7 @@ export const STATUTORY_PAYROLL_GUIDES_A: Record<string, ToolSeoGuideData> = {
         ],
       },
     ],
-    stakeholdersHeading: 'Target Audience, User Personas & Stakeholder Alignment',
+    stakeholdersHeading: 'Roles Managing Severance, WARN & Separation Pay',
     stakeholdersTable: {
       headers: ['Stakeholder Role', 'Primary Decision Question', 'Critical Output Needed'],
       rows: [
@@ -186,7 +186,7 @@ ORDER BY total_cash_reserve_usd DESC;`,
         ['Garden Leave', 'Contractual (exec / non-compete)', 'Usually Tied to Agreement', '30–180 days on payroll'],
       ],
     },
-    expertsHeading: 'Expert Perspectives & Common Policy Debates',
+    expertsHeading: 'Key Debates in US Severance Policy Design',
     expertsDebates: [
       {
         heading: 'Debate 1: Fixed Minimum Floor vs. Pure Tenure Multiplier',
@@ -214,7 +214,7 @@ ORDER BY total_cash_reserve_usd DESC;`,
       { lead: 'Non-Disparagement & Confidentiality Limits:', body: 'Following NLRB McLaren Macomb rulings, overly broad confidentiality and non-disparagement clauses in non-supervisory severance agreements face federal enforcement risk.' },
       { lead: 'Automated Decisional-Unit Auditing:', body: 'Legal-tech tools now integrate directly with HRIS rosters to generate OWBPA demographic matrices and calculate state-specific final-paycheck deadlines in minutes.' },
     ],
-    futureHeading: 'Future Trends & Long-Term Outlook',
+    futureHeading: 'Outlook for US Severance & Notice Mandates',
     futureIntro:
       'Over the next 3–5 years, US separation budgeting will become more standardized and transparent as state legislatures expand worker notice protections.',
     futurePoints: [
@@ -337,7 +337,7 @@ ORDER BY total_cash_reserve_usd DESC;`,
         ],
       },
     ],
-    stakeholdersHeading: 'Target Audience, User Personas & Stakeholder Alignment',
+    stakeholdersHeading: 'Who Budgets Total Employer Payroll Burden',
     stakeholdersTable: {
       headers: ['Stakeholder Role', 'Primary Decision Question', 'Critical Output Needed'],
       rows: [
@@ -444,13 +444,13 @@ ORDER BY avg_burden_pct DESC;`,
     ],
     scenarioFinding:
       'At identical base salaries, statutory burden alone differs by only ~$2,090/year between TX and CA—far smaller than the real total-cost gap driven by market salary bands (often $20,000–$35,000 higher in San Francisco) and local benefit expectations.',
-    emergingHeading: 'Emerging Topics, Modern Stacks & Current Shifts',
+    emergingHeading: 'Real-Time Tax-Engine & Multi-State Burden Tools',
     emergingPoints: [
       { lead: 'State PFML Program Proliferation:', body: 'Over a dozen US states (including newer launches in DE, MD, ME, MN) now administer paid family and medical leave payroll deductions that reshape employer load tables annually.' },
       { lead: 'Healthcare Renewal Inflation:', body: 'Employer-sponsored US medical plan premiums continue rising 6%–9% annually, pushing fixed dollar load faster than wage inflation.' },
       { lead: 'Automated Multi-State Registration:', body: 'Modern EOR and payroll APIs automatically open state SUTA and withholding accounts when remote offers are signed.' },
     ],
-    futureHeading: 'Future Trends & Long-Term Trajectory',
+    futureHeading: 'Outlook for Employer Payroll Tax Planning',
     futureIntro:
       'Payroll burden modeling is moving away from static annual percentages toward real-time, cash-timing projections tied directly to state legislation.',
     futurePoints: [
@@ -572,7 +572,7 @@ ORDER BY avg_burden_pct DESC;`,
         ],
       },
     ],
-    stakeholdersHeading: 'Target Audience, User Personas & Stakeholder Alignment',
+    stakeholdersHeading: 'Payroll & Ops Teams Applying FLSA Overtime Rules',
     stakeholdersTable: {
       headers: ['Stakeholder Role', 'Primary Decision Question', 'Critical Output Needed'],
       rows: [
@@ -636,7 +636,7 @@ ORDER BY workweek_start DESC, ot_half_time_premium DESC;`,
       { lead: 'Clean Paystub Transparency:', body: 'Clear calculations dramatically cut monthly employee payroll support tickets.' },
       { lead: 'Multi-State Readiness:', body: 'Applying daily CA/CO rules systematically ensures seamless national expansion.' },
     ],
-    risksHeading: 'Friction Points, Cost Traps & Audit Failures',
+    risksHeading: 'FLSA Overtime Misclassification & Proration Traps',
     risksPoints: [
       { lead: 'Ignoring Attendance or Referral Bonuses:', body: 'Promised “$100 for perfect attendance” bonuses are non-discretionary and legally raise that week’s overtime rate.' },
       { lead: 'Working Off the Clock:', body: 'Remote Slack replies, laptop boot-up, or security checks performed before clocking in create compensable overtime liabilities.' },
@@ -677,13 +677,13 @@ ORDER BY workweek_start DESC, ot_half_time_premium DESC;`,
     ],
     scenarioFinding:
       'Missing just $10.00/week per worker may look trivial—but across 150 hourly reps over a 2-year FLSA lookback period with 100% liquidated damages, that single formula bug creates over $312,000 in back-pay liability plus attorney fees.',
-    emergingHeading: 'Emerging Topics, Modern Stacks & Current Shifts',
+    emergingHeading: 'Timekeeping Automation & Exemption-Threshold Tracking',
     emergingPoints: [
       { lead: 'Rising State Exempt Thresholds:', body: 'Annual CPI-linked exempt salary increases in CA, WA, NY, and CO steadily expand the pool of white-collar employees entitled to overtime.' },
       { lead: 'AI Timekeeping & Break Alerts:', body: 'Modern scheduling tools ping shift leads proactively at hour 7.5 (CA) or hour 38 weekly to curb avoidable premium spend.' },
       { lead: 'Remote Work Off-the-Clock Policies:', body: 'Clear “no after-hours messaging” policies paired with mobile-app lockouts reduce unintended overtime claims.' },
     ],
-    futureHeading: 'Future Trends & Long-Term Trajectory',
+    futureHeading: 'Outlook for Federal & State Overtime Rules',
     futureIntro:
       'Automated wage-and-hour engines are rapidly replacing manual spreadsheets as regulatory scrutiny intensifies around variable compensation and distributed hourly work.',
     futurePoints: [
@@ -804,7 +804,7 @@ ORDER BY workweek_start DESC, ot_half_time_premium DESC;`,
         ],
       },
     ],
-    stakeholdersHeading: 'Target Audience, User Personas & Stakeholder Alignment',
+    stakeholdersHeading: 'Legal, Procurement & HR Roles in Worker Classification',
     stakeholdersTable: {
       headers: ['Stakeholder Role', 'Primary Decision Question', 'Critical Output Needed'],
       rows: [
@@ -913,13 +913,13 @@ ORDER BY ytd_spend_usd DESC;`,
     ],
     scenarioFinding:
       'Because this role runs 12 months on core product engineering, Option B fails Prong B of strict state ABC tests AND costs $15,160/year more. Even if the contractor lowers the rate to $75/hr, W-2 employment remains the legally compliant choice.',
-    emergingHeading: 'Emerging Topics, Modern Stacks & Current Shifts',
+    emergingHeading: 'AOR/EOR Platforms & Classification Audit Controls',
     emergingPoints: [
       { lead: 'Shifting Federal & State Enforcement:', body: 'DOL economic-reality rules and active state labor agency cross-matching (comparing 1099-NEC filings against UI claims) steadily raise audit frequency.' },
       { lead: 'Fractional Executive Boom:', body: 'Experienced fractional CFOs, CMOs, and CHROs serving 3–5 simultaneous clients cleanly satisfy independent-contractor standards when properly scoped.' },
       { lead: 'Agent-of-Record Indemnification:', body: 'Enterprise procurement teams increasingly route high-volume freelance spend through indemnification platforms that absorb reclassification screening.' },
     ],
-    futureHeading: 'Future Trends & Long-Term Outlook',
+    futureHeading: 'Outlook for 1099 vs. W-2 Enforcement Standards',
     futureIntro:
       'The blended US workforce is maturing toward rigorous, automated classification governance rather than informal vendor hiring.',
     futurePoints: [

@@ -1,32 +1,71 @@
 import React, { useState } from 'react';
-import { Check, Copy } from 'lucide-react';
+import { Check, Copy, ExternalLink, Info } from 'lucide-react';
 import { ToolFAQ } from '../../types/hr';
 import { SeoTableData, SeoTakeaway, ToolSeoGuideData } from './types';
+
+export type GuideVariant = 'tool' | 'template' | 'state';
+
+export interface GuideSourceLink {
+  label: string;
+  url: string;
+}
 
 export interface TocItem {
   id: string;
   label: string;
 }
 
-export function buildToolTocItems(guide: ToolSeoGuideData, faqCount: number): TocItem[] {
-  return [
-    { id: 'def-scope', label: '01. Definition & Scope' },
-    { id: 'market-drivers', label: '02. Strategic Value & Drivers' },
-    { id: 'hubs-platforms', label: '03. US Hubs & Tech Stack' },
-    { id: 'timelines-cycles', label: '04. Cadences & Lifecycle' },
-    { id: 'stakeholders', label: '05. Audience & Stakeholders' },
-    { id: 'implementation', label: '06. Implementation Blueprint' },
-    { id: 'benefits-roi', label: '07. Benefits & ROI' },
-    { id: 'risks-friction', label: '08. Risks & Friction Points' },
-    { id: 'comparison', label: guide.tocLabels?.comparison ?? '09. Metric Comparison' },
-    { id: 'expert-views', label: '10. Expert Perspectives' },
-    { id: 'scenario-example', label: guide.tocLabels?.scenario ?? '11. Real-World Scenario' },
-    { id: 'emerging-shifts', label: '12. Emerging Shifts' },
-    { id: 'future-outlook', label: '13. Future Trajectory' },
-    { id: 'faq-section', label: `14. Detailed FAQs (${faqCount})` },
-    { id: 'next-steps', label: '15. Wrap-Up & Next Steps' },
+export function buildToolTocItems(
+  guide: ToolSeoGuideData,
+  faqCount: number,
+  variant: GuideVariant = 'tool',
+  hasSources = false
+): TocItem[] {
+  const items: TocItem[] = [
+    { id: 'def-scope', label: variant === 'state' ? 'Statutory Scope' : variant === 'template' ? 'Document Scope' : 'Definition & Scope' },
+    { id: 'market-drivers', label: variant === 'state' ? 'Compliance Drivers' : variant === 'template' ? 'Why Clauses Matter' : 'Strategic Value' },
+    { id: 'hubs-platforms', label: variant === 'state' ? 'Agencies & Hubs' : variant === 'template' ? 'State Variations' : 'US Hubs & Platforms' },
+    { id: 'timelines-cycles', label: variant === 'state' ? 'Deadlines & Cadence' : variant === 'template' ? 'Issuance Timing' : 'Cadences & Lifecycle' },
+    { id: 'stakeholders', label: variant === 'state' ? 'Who Must Comply' : variant === 'template' ? 'Review Roles' : 'Stakeholders' },
+    { id: 'implementation', label: variant === 'state' ? 'Compliance Checklist' : variant === 'template' ? 'Drafting Checklist' : 'Implementation Guide' },
+    { id: 'benefits-roi', label: variant === 'state' ? 'Business Impact' : variant === 'template' ? 'Risk Protection' : 'Benefits & ROI' },
+    { id: 'risks-friction', label: 'Risks & Pitfalls' },
+    { id: 'comparison', label: guide.tocLabels?.comparison ?? (variant === 'state' ? 'Jurisdiction Comparison' : 'Comparison Table') },
+    { id: 'expert-views', label: 'Policy Debates' },
+    { id: 'scenario-example', label: guide.tocLabels?.scenario ?? 'Illustrative Example' },
   ];
+
+  if (variant === 'tool') {
+    items.push({ id: 'emerging-shifts', label: 'Modern Stacks & Shifts' });
+  }
+
+  items.push({ id: 'faq-section', label: `FAQs (${faqCount})` });
+
+  if (hasSources) {
+    items.push({ id: 'official-sources', label: 'Official Sources' });
+  }
+
+  items.push({ id: 'next-steps', label: 'Next Steps' });
+  return items;
 }
+
+const PHASE_LABELS: Record<GuideVariant, { a: string; b: string; c: string }> = {
+  tool: {
+    a: 'Prerequisites & Data Inputs',
+    b: 'Calculation Steps & Technical Reference',
+    c: 'Verification & Reconciliation Checks',
+  },
+  template: {
+    a: 'Required Inputs & Jurisdiction Rules',
+    b: 'Drafting & Approval Steps',
+    c: 'Pre-Issue Compliance Checklist',
+  },
+  state: {
+    a: 'Required Registrations & Records',
+    b: 'Statutory Compliance Steps',
+    c: 'Audit & Filing Checklist',
+  },
+};
 
 const DataTable: React.FC<{ table: SeoTableData; compact?: boolean }> = ({ table, compact = false }) => {
   const cellPad = compact ? 'py-2.5 px-4' : 'py-3 px-4';
@@ -84,7 +123,7 @@ export const ToolExecutiveTakeaways: React.FC<{ takeaways: SeoTakeaway[] }> = ({
     className="bg-slate-50 border border-slate-200 rounded-xl p-6 mb-8"
   >
     <div className="text-xs font-semibold uppercase tracking-wider text-blue-950 mb-3">
-      Executive Takeaways
+      Key Takeaways
     </div>
     <ul className="space-y-2.5 text-sm text-slate-800 leading-relaxed list-disc pl-5">
       {takeaways.map((item) => (
@@ -104,11 +143,17 @@ const METRIC_TONE_CLASSES: Record<string, string> = {
   teal: 'text-teal-800',
 };
 
-export const ToolSeoGuideRenderer: React.FC<{ guide: ToolSeoGuideData; faqs: ToolFAQ[] }> = ({
-  guide,
-  faqs,
-}) => {
+export const ToolSeoGuideRenderer: React.FC<{
+  guide: ToolSeoGuideData;
+  faqs: ToolFAQ[];
+  variant?: GuideVariant;
+  sources?: GuideSourceLink[];
+  lastVerified?: string;
+}> = ({ guide, faqs, variant = 'tool', sources = [], lastVerified }) => {
   const [copiedCode, setCopiedCode] = useState(false);
+  const phases = PHASE_LABELS[variant];
+  const isTextChecklist = guide.codeFilename.endsWith('.txt');
+  const showCodeBlock = variant === 'tool' || (variant === 'template' && isTextChecklist);
 
   const handleCopyCode = async () => {
     try {
@@ -122,10 +167,20 @@ export const ToolSeoGuideRenderer: React.FC<{ guide: ToolSeoGuideData; faqs: Too
 
   return (
     <div className="space-y-12 text-slate-700 leading-relaxed">
-      {/* 01. Definition & Scope */}
+      {variant === 'state' && (
+        <div className="flex items-start gap-2.5 p-4 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600 leading-relaxed">
+          <Info className="w-4 h-4 text-slate-500 shrink-0 mt-0.5" aria-hidden="true" />
+          <p>
+            <strong className="font-semibold text-slate-800">Educational Compliance Reference:</strong>{' '}
+            Summarizes federal and state agency publications for HR planning and is not legal, tax, or accounting advice. Verify active statutory rates and filing rules with the official agencies linked below or qualified counsel.{' '}
+            <a href="/disclaimer" className="text-blue-900 underline underline-offset-2">Read disclaimer</a>.
+          </p>
+        </div>
+      )}
+      {/* Definition & Scope */}
       <section id="def-scope" className="scroll-mt-24 space-y-4">
         <h2 className="font-display text-2xl font-semibold text-slate-950">
-          01. {guide.definitionHeading}
+          {guide.definitionHeading}
         </h2>
         {guide.definitionParagraphs.map((para, i) => (
           <p key={i} className="text-[15px]">
@@ -135,10 +190,10 @@ export const ToolSeoGuideRenderer: React.FC<{ guide: ToolSeoGuideData; faqs: Too
         <DataTable table={guide.definitionTable} />
       </section>
 
-      {/* 02. Strategic Value & Market Drivers */}
+      {/* Strategic Value & Drivers */}
       <section id="market-drivers" className="scroll-mt-24 space-y-4">
         <h2 className="font-display text-2xl font-semibold text-slate-950">
-          02. {guide.driversHeading}
+          {guide.driversHeading}
         </h2>
         <p className="text-[15px]">{guide.driversIntro}</p>
         <ul className="space-y-2.5 list-disc pl-5 text-[15px]">
@@ -150,10 +205,10 @@ export const ToolSeoGuideRenderer: React.FC<{ guide: ToolSeoGuideData; faqs: Too
         </ul>
       </section>
 
-      {/* 03. Key US Locations, Corridors & Platforms */}
+      {/* Key US Locations, Corridors & Platforms */}
       <section id="hubs-platforms" className="scroll-mt-24 space-y-4">
         <h2 className="font-display text-2xl font-semibold text-slate-950">
-          03. {guide.hubsHeading}
+          {guide.hubsHeading}
         </h2>
         <p className="text-[15px]">{guide.hubsIntro}</p>
         <DataTable table={guide.hubsTable} />
@@ -163,10 +218,10 @@ export const ToolSeoGuideRenderer: React.FC<{ guide: ToolSeoGuideData; faqs: Too
         </p>
       </section>
 
-      {/* 04. Timelines, Cadences & Lifecycle */}
+      {/* Timelines, Cadences & Lifecycle */}
       <section id="timelines-cycles" className="scroll-mt-24 space-y-4">
         <h2 className="font-display text-2xl font-semibold text-slate-950">
-          04. {guide.cyclesHeading}
+          {guide.cyclesHeading}
         </h2>
         <p className="text-[15px]">{guide.cyclesIntro}</p>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -185,24 +240,22 @@ export const ToolSeoGuideRenderer: React.FC<{ guide: ToolSeoGuideData; faqs: Too
         </div>
       </section>
 
-      {/* 05. Target Audience & Stakeholders */}
+      {/* Target Audience & Stakeholders */}
       <section id="stakeholders" className="scroll-mt-24 space-y-4">
         <h2 className="font-display text-2xl font-semibold text-slate-950">
-          05. {guide.stakeholdersHeading}
+          {guide.stakeholdersHeading}
         </h2>
         <DataTable table={guide.stakeholdersTable} />
       </section>
 
-      {/* 06. Step-by-Step Implementation Blueprint */}
+      {/* Step-by-Step Implementation / Compliance Checklist */}
       <section id="implementation" className="scroll-mt-24 space-y-5">
         <h2 className="font-display text-2xl font-semibold text-slate-950">
-          06. {guide.implementationHeading}
+          {guide.implementationHeading}
         </h2>
 
         <div className="space-y-2.5">
-          <h3 className="text-base font-semibold text-slate-950">
-            Phase A — Prerequisites &amp; Data Readiness
-          </h3>
+          <h3 className="text-base font-semibold text-slate-950">{phases.a}</h3>
           <ul className="space-y-1.5 list-disc pl-5 text-[15px]">
             {guide.prerequisites.map((pt) => (
               <li key={pt.lead}>
@@ -213,49 +266,47 @@ export const ToolSeoGuideRenderer: React.FC<{ guide: ToolSeoGuideData; faqs: Too
         </div>
 
         <div className="space-y-2.5">
-          <h3 className="text-base font-semibold text-slate-950">
-            Phase B — Execution Protocol &amp; Technical Reference
-          </h3>
+          <h3 className="text-base font-semibold text-slate-950">{phases.b}</h3>
           <ol className="space-y-1.5 list-decimal pl-5 text-[15px]">
             {guide.executionSteps.map((step, i) => (
               <li key={i}>{step}</li>
             ))}
           </ol>
 
-          <div className="border border-slate-200 rounded-xl overflow-hidden bg-slate-950 mt-3">
-            <div className="flex items-center justify-between px-4 py-2.5 border-b border-slate-800 text-xs text-slate-300">
-              <span className="font-mono">{guide.codeFilename}</span>
-              <button
-                type="button"
-                onClick={handleCopyCode}
-                className="inline-flex items-center gap-1.5 px-2.5 py-1 text-xs font-medium text-slate-200 bg-slate-800 hover:bg-slate-700 rounded cursor-pointer"
-              >
-                {copiedCode ? (
-                  <Check className="w-3.5 h-3.5 text-emerald-400" />
-                ) : (
-                  <Copy className="w-3.5 h-3.5" />
-                )}
-                <span>{copiedCode ? 'Copied' : 'Copy Code'}</span>
-              </button>
+          {showCodeBlock && (
+            <div className="border border-slate-200 rounded-xl overflow-hidden bg-slate-950 mt-3">
+              <div className="flex items-center justify-between px-4 py-2.5 border-b border-slate-800 text-xs text-slate-300">
+                <span className="font-mono">{guide.codeFilename}</span>
+                <button
+                  type="button"
+                  onClick={handleCopyCode}
+                  className="inline-flex items-center gap-1.5 px-2.5 py-1 text-xs font-medium text-slate-200 bg-slate-800 hover:bg-slate-700 rounded cursor-pointer"
+                >
+                  {copiedCode ? (
+                    <Check className="w-3.5 h-3.5 text-emerald-400" />
+                  ) : (
+                    <Copy className="w-3.5 h-3.5" />
+                  )}
+                  <span>{copiedCode ? 'Copied' : 'Copy Reference'}</span>
+                </button>
+              </div>
+              <pre className="p-4 text-xs font-mono text-slate-100 overflow-x-auto leading-relaxed">
+                <code>{guide.codeSnippet}</code>
+              </pre>
             </div>
-            <pre className="p-4 text-xs font-mono text-slate-100 overflow-x-auto leading-relaxed">
-              <code>{guide.codeSnippet}</code>
-            </pre>
-          </div>
+          )}
         </div>
 
         <div className="space-y-2.5">
-          <h3 className="text-base font-semibold text-slate-950">
-            Phase C — Quality Checks &amp; Reconciliation Checklist
-          </h3>
+          <h3 className="text-base font-semibold text-slate-950">{phases.c}</h3>
           <DataTable table={guide.qualityChecksTable} compact />
         </div>
       </section>
 
-      {/* 07. Benefits & ROI */}
+      {/* Benefits & ROI */}
       <section id="benefits-roi" className="scroll-mt-24 space-y-4">
         <h2 className="font-display text-2xl font-semibold text-slate-950">
-          07. {guide.benefitsHeading}
+          {guide.benefitsHeading}
         </h2>
         <ul className="space-y-2.5 list-disc pl-5 text-[15px]">
           {guide.benefitsPoints.map((pt) => (
@@ -266,10 +317,10 @@ export const ToolSeoGuideRenderer: React.FC<{ guide: ToolSeoGuideData; faqs: Too
         </ul>
       </section>
 
-      {/* 08. Risks & Friction Points */}
+      {/* Risks & Friction Points */}
       <section id="risks-friction" className="scroll-mt-24 space-y-4">
         <h2 className="font-display text-2xl font-semibold text-slate-950">
-          08. {guide.risksHeading}
+          {guide.risksHeading}
         </h2>
         <ul className="space-y-2.5 list-disc pl-5 text-[15px]">
           {guide.risksPoints.map((pt) => (
@@ -280,19 +331,19 @@ export const ToolSeoGuideRenderer: React.FC<{ guide: ToolSeoGuideData; faqs: Too
         </ul>
       </section>
 
-      {/* 09. Comparative Breakdown */}
+      {/* Comparative Breakdown */}
       <section id="comparison" className="scroll-mt-24 space-y-4">
         <h2 className="font-display text-2xl font-semibold text-slate-950">
-          09. {guide.comparisonHeading}
+          {guide.comparisonHeading}
         </h2>
         <p className="text-[15px]">{guide.comparisonIntro}</p>
         <DataTable table={guide.comparisonTable} />
       </section>
 
-      {/* 10. Expert Perspectives & Counter-Arguments */}
+      {/* Expert Perspectives & Counter-Arguments */}
       <section id="expert-views" className="scroll-mt-24 space-y-4">
         <h2 className="font-display text-2xl font-semibold text-slate-950">
-          10. {guide.expertsHeading}
+          {guide.expertsHeading}
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           {guide.expertsDebates.map((debate) => (
@@ -304,14 +355,19 @@ export const ToolSeoGuideRenderer: React.FC<{ guide: ToolSeoGuideData; faqs: Too
         </div>
       </section>
 
-      {/* 11. Real-World Scenario */}
+      {/* Illustrative Worked Example */}
       <section id="scenario-example" className="scroll-mt-24 space-y-4">
         <h2 className="font-display text-2xl font-semibold text-slate-950">
-          11. {guide.scenarioHeading}
+          {guide.scenarioHeading.startsWith('Illustrative')
+            ? guide.scenarioHeading
+            : `Illustrative Example: ${guide.scenarioHeading.replace(/^(Real-World Scenario|Worked Scenario|Scenario)[:\s-]*/i, '')}`}
         </h2>
         <div className="p-6 bg-white border border-slate-200 rounded-xl space-y-4">
+          <div className="text-xs font-medium text-slate-500">
+            Hypothetical worked example using sample figures to demonstrate the framework. Not a client case study or legal opinion.
+          </div>
           <p className="text-sm text-slate-700 leading-relaxed">
-            <strong className="font-semibold text-slate-950">Baseline Context:</strong>{' '}
+            <strong className="font-semibold text-slate-950">Illustrative Baseline:</strong>{' '}
             {guide.scenarioContext}
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
@@ -330,45 +386,32 @@ export const ToolSeoGuideRenderer: React.FC<{ guide: ToolSeoGuideData; faqs: Too
             ))}
           </div>
           <p className="text-sm text-slate-700 leading-relaxed">
-            <strong className="font-semibold text-slate-950">Actionable Finding:</strong>{' '}
+            <strong className="font-semibold text-slate-950">Takeaway:</strong>{' '}
             {guide.scenarioFinding}
           </p>
         </div>
       </section>
 
-      {/* 12. Emerging Topics & Modern Stacks */}
-      <section id="emerging-shifts" className="scroll-mt-24 space-y-4">
-        <h2 className="font-display text-2xl font-semibold text-slate-950">
-          12. {guide.emergingHeading}
-        </h2>
-        <ul className="space-y-2.5 list-disc pl-5 text-[15px]">
-          {guide.emergingPoints.map((pt) => (
-            <li key={pt.lead}>
-              <strong className="font-semibold text-slate-900">{pt.lead}</strong> {pt.body}
-            </li>
-          ))}
-        </ul>
-      </section>
+      {/* Modern Stacks & Current Shifts (tools only, keeps templates & state guides task-focused) */}
+      {variant === 'tool' && (
+        <section id="emerging-shifts" className="scroll-mt-24 space-y-4">
+          <h2 className="font-display text-2xl font-semibold text-slate-950">
+            {guide.emergingHeading}
+          </h2>
+          <ul className="space-y-2.5 list-disc pl-5 text-[15px]">
+            {guide.emergingPoints.map((pt) => (
+              <li key={pt.lead}>
+                <strong className="font-semibold text-slate-900">{pt.lead}</strong> {pt.body}
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
-      {/* 13. Future Trajectory */}
-      <section id="future-outlook" className="scroll-mt-24 space-y-4">
-        <h2 className="font-display text-2xl font-semibold text-slate-950">
-          13. {guide.futureHeading}
-        </h2>
-        <p className="text-[15px]">{guide.futureIntro}</p>
-        <ul className="space-y-2.5 list-disc pl-5 text-[15px]">
-          {guide.futurePoints.map((pt) => (
-            <li key={pt.lead}>
-              <strong className="font-semibold text-slate-900">{pt.lead}</strong> {pt.body}
-            </li>
-          ))}
-        </ul>
-      </section>
-
-      {/* 14. Comprehensive FAQ (Visible H3s for AI Overviews & GEO) */}
+      {/* Comprehensive FAQ */}
       <section id="faq-section" className="scroll-mt-24 space-y-5">
         <h2 className="font-display text-2xl font-semibold text-slate-950">
-          14. Frequently Asked Questions (FAQ)
+          Frequently Asked Questions
         </h2>
         <div className="divide-y divide-slate-200 border border-slate-200 rounded-xl bg-white">
           {faqs.map((faq) => (
@@ -382,13 +425,49 @@ export const ToolSeoGuideRenderer: React.FC<{ guide: ToolSeoGuideData; faqs: Too
         </div>
       </section>
 
-      {/* 15. Wrap-Up & Actionable Next Steps */}
+      {/* Official Primary Sources & Review Accountability */}
+      {sources.length > 0 && (
+        <section id="official-sources" className="scroll-mt-24 space-y-3 pt-4 border-t border-slate-200">
+          <h2 className="font-display text-xl font-semibold text-slate-950">
+            Official Primary Sources &amp; Verification
+          </h2>
+          <p className="text-xs text-slate-600 leading-relaxed">
+            Rules, definitions, and thresholds on this page are cross-checked against official federal, state, and recognized HR publications.
+            {lastVerified ? ` Last reviewed ${lastVerified}.` : ''}{' '}
+            Read our{' '}
+            <a href="/editorial-policy" className="text-blue-900 underline underline-offset-2">
+              Editorial Policy
+            </a>{' '}
+            and{' '}
+            <a href="/disclaimer" className="text-blue-900 underline underline-offset-2">
+              Legal Disclaimer
+            </a>.
+          </p>
+          <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            {sources.map((src) => (
+              <li key={src.url}>
+                <a
+                  href={src.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center justify-between gap-2 px-4 py-3 bg-white border border-slate-200 rounded-lg text-xs font-medium text-blue-900 hover:bg-slate-50 hover:border-slate-300 transition-colors"
+                >
+                  <span className="truncate">{src.label}</span>
+                  <ExternalLink className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      {/* Wrap-Up & Actionable Next Steps */}
       <section
         id="next-steps"
         className="scroll-mt-24 p-6 sm:p-7 bg-slate-50 border border-slate-200 rounded-xl space-y-4"
       >
         <h2 className="font-display text-2xl font-semibold text-slate-950">
-          15. Wrap-Up &amp; Actionable Next Steps
+          Wrap-Up &amp; Next Steps
         </h2>
         <p className="text-[15px] text-slate-700 leading-relaxed">{guide.nextStepsSummary}</p>
         <ol className="space-y-1.5 list-decimal pl-5 text-sm text-slate-800 leading-relaxed">
