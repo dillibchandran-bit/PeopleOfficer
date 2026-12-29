@@ -9,6 +9,13 @@ export function updatePageSEO(opts: {
   template?: HRTemplateDef;
   country?: CountryCode;
   includeCountrySchema?: boolean;
+  canonicalUrl?: string;
+  webPage?: {
+    name: string;
+    breadcrumbLabel: string;
+    lastModified?: string;
+    type?: 'WebPage' | 'AboutPage' | 'ContactPage';
+  };
 }) {
   if (typeof document === 'undefined') return;
 
@@ -32,7 +39,7 @@ export function updatePageSEO(opts: {
     canonical.rel = 'canonical';
     document.head.appendChild(canonical);
   }
-  canonical.href = window.location.href;
+  canonical.href = opts.canonicalUrl || window.location.href;
 
   // Update Schema.org JSON-LD dynamically
   const jsonLdScript = document.getElementById('po-jsonld');
@@ -209,6 +216,38 @@ export function updatePageSEO(opts: {
         };
         jsonLdScript.textContent = JSON.stringify(schema);
       }
+    } else if (opts.webPage) {
+      const pageUrl = opts.canonicalUrl || window.location.href;
+      const schema = {
+        '@context': 'https://schema.org',
+        '@graph': [
+          {
+            '@type': opts.webPage.type || 'WebPage',
+            name: opts.webPage.name,
+            description: opts.description,
+            url: pageUrl,
+            dateModified: opts.webPage.lastModified || '2026-12-29',
+            isPartOf: {
+              '@type': 'WebSite',
+              name: 'PeopleOfficer',
+              url: window.location.origin,
+            },
+            publisher: {
+              '@type': 'Organization',
+              name: 'PeopleOfficer',
+              url: window.location.origin,
+            },
+          },
+          {
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'PeopleOfficer', item: window.location.origin },
+              { '@type': 'ListItem', position: 2, name: opts.webPage.breadcrumbLabel, item: pageUrl },
+            ],
+          },
+        ],
+      };
+      jsonLdScript.textContent = JSON.stringify(schema);
     }
   }
 }

@@ -53,6 +53,82 @@ async function startServer() {
     }
   });
 
+  // Lightweight validated editorial / privacy contact endpoint (in-memory rate limit)
+  const contactRateBuckets = new Map<string, number[]>();
+  app.post('/api/contact', (req, res) => {
+    try {
+      const ip = String(req.ip || req.socket.remoteAddress || 'unknown');
+      const now = Date.now();
+      const recent = (contactRateBuckets.get(ip) || []).filter((ts) => now - ts < 15 * 60 * 1000);
+      if (recent.length >= 5) {
+        return res.status(429).json({
+          error: 'Too many submissions from this address. Please wait 15 minutes or email editorial@peopleofficer.com directly.',
+        });
+      }
+
+      const body = req.body && typeof req.body === 'object' ? req.body : {};
+      const name = String(body.name ?? '').trim().slice(0, 120);
+      const email = String(body.email ?? '').trim().slice(0, 160);
+      const jurisdiction = String(body.country ?? 'US Federal / Multi-State').trim().slice(0, 80);
+      const topic = String(body.topic ?? 'General Inquiry').trim().slice(0, 100);
+      const sourceUrl = String(body.sourceUrl ?? '').trim().slice(0, 300);
+      const message = String(body.message ?? '').trim().slice(0, 3000);
+
+      if (!name || name.length < 2) {
+        return res.status(400).json({ error: 'Please provide your name (at least 2 characters).' });
+      }
+      if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        return res.status(400).json({ error: 'Please provide a valid email address.' });
+      }
+      if (!message || message.length < 10) {
+        return res.status(400).json({ error: 'Please include at least 10 characters describing your inquiry.' });
+      }
+      if (sourceUrl && !/^https?:\/\//i.test(sourceUrl)) {
+        return res.status(400).json({ error: 'Reference source URL must start with https:// or http://.' });
+      }
+
+      const referenceId = `PO-${Date.now().toString(36).toUpperCase()}`;
+      const record = {
+        referenceId,
+        receivedAt: new Date().toISOString(),
+        name,
+        email,
+        jurisdiction,
+        topic,
+        sourceUrl: sourceUrl || null,
+        message,
+      };
+
+      const dataDir = path.resolve(__dirname, 'data');
+      if (!fs.existsSync(dataDir)) fs.mkdirSync(dataDir, { recursive: true });
+      const filePath = path.resolve(dataDir, 'contact-submissions.json');
+      let existing: unknown[] = [];
+      if (fs.existsSync(filePath)) {
+        try {
+          const parsed = JSON.parse(fs.readFileSync(filePath, 'utf-8'));
+          if (Array.isArray(parsed)) existing = parsed;
+        } catch {
+          existing = [];
+        }
+      }
+      existing.unshift(record);
+      // Keep bounded log (latest 500 submissions)
+      fs.writeFileSync(filePath, JSON.stringify(existing.slice(0, 500), null, 2));
+
+      recent.push(now);
+      contactRateBuckets.set(ip, recent);
+
+      return res.status(201).json({
+        ok: true,
+        referenceId,
+        receivedAt: record.receivedAt,
+      });
+    } catch (err) {
+      console.error('Error handling /api/contact:', err);
+      return res.status(500).json({ error: 'Unable to record inquiry right now. Please email us directly.' });
+    }
+  });
+
   // Health endpoint
   app.get('/api/health', (_req, res) => {
     res.json({

@@ -25,9 +25,13 @@ export type NavSection =
   | 'glossary'
   | 'saved'
   | 'about'
+  | 'editorial'
   | 'contact'
   | 'privacy'
-  | 'disclaimer';
+  | 'cookies'
+  | 'terms'
+  | 'disclaimer'
+  | 'accessibility';
 
 export type SavedItemKind = 'tool' | 'country' | 'template' | 'update';
 

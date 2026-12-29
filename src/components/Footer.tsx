@@ -5,12 +5,25 @@ interface FooterProps {
   onNavigate: (section: NavSection) => void;
   onOpenTool: (toolId: string) => void;
   onSelectCountry: (code: CountryCode) => void;
+  onOpenCookiePreferences?: () => void;
 }
+
+const TRUST_LINKS: Array<{ section: NavSection; href: string; label: string }> = [
+  { section: 'about', href: '/about', label: 'About Us' },
+  { section: 'editorial', href: '/editorial-policy', label: 'Editorial Policy' },
+  { section: 'contact', href: '/contact', label: 'Contact & Corrections' },
+  { section: 'privacy', href: '/privacy-policy', label: 'Privacy Policy' },
+  { section: 'cookies', href: '/cookie-policy', label: 'Cookie Policy' },
+  { section: 'terms', href: '/terms', label: 'Terms of Service' },
+  { section: 'disclaimer', href: '/disclaimer', label: 'Legal Disclaimer' },
+  { section: 'accessibility', href: '/accessibility', label: 'Accessibility Statement' },
+];
 
 export const Footer: React.FC<FooterProps> = ({
   onNavigate,
   onOpenTool,
   onSelectCountry,
+  onOpenCookiePreferences,
 }) => {
   return (
     <footer className="mt-16 border-t border-slate-200 bg-white">
@@ -75,12 +88,12 @@ export const Footer: React.FC<FooterProps> = ({
 
         <div className="space-y-2.5">
           <h3 className="text-xs font-semibold uppercase tracking-wider text-slate-900">
-            US State Playbooks
+            US State Playbooks &amp; Tools
           </h3>
           <ul className="grid grid-cols-2 gap-x-4 gap-y-1.5 text-xs text-slate-600">
             <li>
               <button type="button" onClick={() => { onSelectCountry('US_FED'); onNavigate('countries'); }} className="hover:text-blue-900 hover:underline cursor-pointer">
-                US Federal Baseline
+                US Federal
               </button>
             </li>
             <li>
@@ -105,7 +118,7 @@ export const Footer: React.FC<FooterProps> = ({
             </li>
             <li>
               <button type="button" onClick={() => { onSelectCountry('MA'); onNavigate('countries'); }} className="hover:text-blue-900 hover:underline cursor-pointer">
-                Massachusetts (MA)
+                Massachusetts
               </button>
             </li>
             <li>
@@ -129,68 +142,78 @@ export const Footer: React.FC<FooterProps> = ({
               </button>
             </li>
           </ul>
-        </div>
-
-        <div className="space-y-2.5">
-          <h3 className="text-xs font-semibold uppercase tracking-wider text-slate-900">
-            Workspace &amp; Governance
-          </h3>
-          <ul className="space-y-1.5 text-xs text-slate-600">
+          <ul className="pt-2 border-t border-slate-100 grid grid-cols-2 gap-x-4 gap-y-1.5 text-xs text-slate-600">
             <li>
-              <button type="button" onClick={() => onNavigate('jobs')} className="hover:text-blue-900 hover:underline cursor-pointer">
-                US HR Jobs Directory
-              </button>
-            </li>
-            <li>
-              <button type="button" onClick={() => onNavigate('jobs-admin')} className="hover:text-blue-900 hover:underline cursor-pointer">
-                Job Portal Admin
-              </button>
-            </li>
-            <li>
-              <button type="button" onClick={() => onNavigate('mis')} className="hover:text-blue-900 hover:underline cursor-pointer">
-                HR Dashboard &amp; Monthly MIS
-              </button>
+              <a
+                href="/jobs"
+                onClick={(e) => {
+                  e.preventDefault();
+                  onNavigate('jobs');
+                }}
+                className="hover:text-blue-900 hover:underline"
+              >
+                US HR Jobs
+              </a>
             </li>
             <li>
               <button type="button" onClick={() => onNavigate('templates')} className="hover:text-blue-900 hover:underline cursor-pointer">
-                HR Document Templates
+                HR Templates
               </button>
             </li>
             <li>
               <button type="button" onClick={() => onNavigate('benchmarks')} className="hover:text-blue-900 hover:underline cursor-pointer">
-                You vs. Industry Benchmarks
+                Benchmarks
               </button>
             </li>
             <li>
               <button type="button" onClick={() => onNavigate('glossary')} className="hover:text-blue-900 hover:underline cursor-pointer">
-                HR Formula Bible &amp; Glossary
+                HR Glossary
+              </button>
+            </li>
+            <li>
+              <button type="button" onClick={() => onNavigate('mis')} className="hover:text-blue-900 hover:underline cursor-pointer">
+                MIS Dashboard
               </button>
             </li>
             <li>
               <button type="button" onClick={() => onNavigate('saved')} className="hover:text-blue-900 hover:underline cursor-pointer">
-                Saved HR Toolkit
+                Saved Toolkit
               </button>
             </li>
-            <li>
-              <button type="button" onClick={() => onNavigate('about')} className="hover:text-blue-900 hover:underline cursor-pointer">
-                About &amp; Verification Methodology
-              </button>
-            </li>
-            <li>
-              <button type="button" onClick={() => onNavigate('contact')} className="hover:text-blue-900 hover:underline cursor-pointer">
-                Contact &amp; Statutory Corrections
-              </button>
-            </li>
-            <li>
-              <button type="button" onClick={() => onNavigate('privacy')} className="hover:text-blue-900 hover:underline cursor-pointer">
-                Privacy &amp; Cookie Policy
-              </button>
-            </li>
-            <li>
-              <button type="button" onClick={() => onNavigate('disclaimer')} className="hover:text-blue-900 hover:underline cursor-pointer">
-                Terms of Use &amp; Legal Disclaimer
-              </button>
-            </li>
+          </ul>
+        </div>
+
+        <div className="space-y-2.5">
+          <h3 className="text-xs font-semibold uppercase tracking-wider text-slate-900">
+            Policies, Trust &amp; Legal
+          </h3>
+          <ul className="space-y-1.5 text-xs text-slate-600">
+            {TRUST_LINKS.map((item) => (
+              <li key={item.section}>
+                <a
+                  href={item.href}
+                  onClick={(e) => {
+                    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+                    e.preventDefault();
+                    onNavigate(item.section);
+                  }}
+                  className="hover:text-blue-900 hover:underline"
+                >
+                  {item.label}
+                </a>
+              </li>
+            ))}
+            {onOpenCookiePreferences && (
+              <li className="pt-1">
+                <button
+                  type="button"
+                  onClick={onOpenCookiePreferences}
+                  className="text-blue-900 font-medium hover:underline cursor-pointer"
+                >
+                  Cookie Preferences
+                </button>
+              </li>
+            )}
           </ul>
         </div>
       </div>
@@ -198,7 +221,31 @@ export const Footer: React.FC<FooterProps> = ({
       <div className="border-t border-slate-100 bg-slate-50/70">
         <div className="max-w-[1280px] mx-auto px-6 lg:px-8 py-4 flex flex-wrap items-center justify-between gap-4 text-xs text-slate-500">
           <span>&copy; {new Date().getFullYear()} PeopleOfficer. Independent US HR Reference.</span>
-          <span>Browser-Local Calculations · Official US Federal &amp; State Sources</span>
+          <div className="flex flex-wrap items-center gap-3">
+            <span>Browser-Local Calculations · Official US Federal &amp; State Sources</span>
+            <a
+              href="/privacy-policy"
+              onClick={(e) => {
+                if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+                e.preventDefault();
+                onNavigate('privacy');
+              }}
+              className="hover:text-blue-900 hover:underline"
+            >
+              Privacy
+            </a>
+            <a
+              href="/terms"
+              onClick={(e) => {
+                if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+                e.preventDefault();
+                onNavigate('terms');
+              }}
+              className="hover:text-blue-900 hover:underline"
+            >
+              Terms
+            </a>
+          </div>
         </div>
       </div>
     </footer>

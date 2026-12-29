@@ -13,7 +13,9 @@ import { TemplatesView } from './components/TemplatesView';
 import { BenchmarksView } from './components/BenchmarksView';
 import { GlossaryView } from './components/GlossaryView';
 import { SavedToolkitView } from './components/SavedToolkitView';
-import { TrustPageView } from './components/TrustPages';
+import { TrustPageView, TrustSection } from './components/TrustPages';
+import { CookieConsentBanner } from './components/CookieConsentBanner';
+import { useCookieConsent } from './hooks/useCookieConsent';
 import { SearchModal } from './components/SearchModal';
 import { Footer } from './components/Footer';
 import { JobDirectoryView } from './components/jobs/JobDirectoryView';
@@ -49,10 +51,81 @@ const VALID_SECTIONS: NavSection[] = [
   'glossary',
   'saved',
   'about',
+  'editorial',
   'contact',
   'privacy',
+  'cookies',
+  'terms',
   'disclaimer',
+  'accessibility',
 ];
+
+const TRUST_PATH_MAP: Record<TrustSection, string> = {
+  about: '/about',
+  editorial: '/editorial-policy',
+  contact: '/contact',
+  privacy: '/privacy-policy',
+  cookies: '/cookie-policy',
+  terms: '/terms',
+  disclaimer: '/disclaimer',
+  accessibility: '/accessibility',
+};
+
+const TRUST_SEO_META: Record<
+  TrustSection,
+  { title: string; description: string; breadcrumbLabel: string; type?: 'WebPage' | 'AboutPage' | 'ContactPage' }
+> = {
+  about: {
+    title: 'About PeopleOfficer – Independent US HR Reference Platform',
+    description:
+      'Learn about PeopleOfficer’s mission, zero-upload US HR calculators, state compliance playbooks, primary .gov sources, and transparent funding model.',
+    breadcrumbLabel: 'About Us',
+    type: 'AboutPage',
+  },
+  editorial: {
+    title: 'Editorial Policy & Fact-Checking Standards – PeopleOfficer',
+    description:
+      'How PeopleOfficer verifies US HR formulas, federal and state statutory rates, regulatory updates, and HR job listings with editorial independence.',
+    breadcrumbLabel: 'Editorial Policy',
+  },
+  contact: {
+    title: 'Contact PeopleOfficer – Corrections, Privacy & Support',
+    description:
+      'Submit statutory corrections with .gov citations, privacy/data rights requests, accessibility feedback, or partnership inquiries to PeopleOfficer.',
+    breadcrumbLabel: 'Contact Us',
+    type: 'ContactPage',
+  },
+  privacy: {
+    title: 'Privacy Policy (AdSense, CCPA/CPRA & GDPR) – PeopleOfficer',
+    description:
+      'Complete Privacy Policy covering zero-upload browser-local calculators, Google AdSense advertising cookies, US state privacy rights, GPC, and GDPR.',
+    breadcrumbLabel: 'Privacy Policy',
+  },
+  cookies: {
+    title: 'Cookie Policy & Ad Preferences – PeopleOfficer',
+    description:
+      'Full inventory of PeopleOfficer browser storage keys and third-party Google AdSense cookies, with live consent preference controls.',
+    breadcrumbLabel: 'Cookie Policy',
+  },
+  terms: {
+    title: 'Terms of Service – PeopleOfficer',
+    description:
+      'Terms governing access to PeopleOfficer HR calculators, compliance guides, customizable templates, and the US HR Job Portal.',
+    breadcrumbLabel: 'Terms of Service',
+  },
+  disclaimer: {
+    title: 'Legal, Tax, HR & Advertising Disclaimer – PeopleOfficer',
+    description:
+      'Important YMYL disclaimer clarifying that PeopleOfficer calculators and guides are informational only—not legal, tax, or payroll advice.',
+    breadcrumbLabel: 'Legal Disclaimer',
+  },
+  accessibility: {
+    title: 'Accessibility Statement (WCAG 2.1 AA) – PeopleOfficer',
+    description:
+      'PeopleOfficer’s commitment to WCAG 2.1 Level AA web accessibility, implemented measures, known limitations, and feedback channel.',
+    breadcrumbLabel: 'Accessibility Statement',
+  },
+};
 
 const VALID_COUNTRIES: CountryCode[] = [
   'US_FED',
@@ -118,6 +191,19 @@ function readInitialRoute(): {
   if (pathname === '/admin/jobs') {
     return { section: 'jobs-admin', toolId: null, templateId: HR_TEMPLATES[0].id, jobId: null, country: 'US_FED' };
   }
+  const cleanPath = pathname.replace(/\/+$/, '') || '/';
+  const matchedTrustEntry = (Object.entries(TRUST_PATH_MAP) as Array<[TrustSection, string]>).find(
+    ([, path]) => path === cleanPath
+  );
+  if (matchedTrustEntry) {
+    return {
+      section: matchedTrustEntry[0],
+      toolId: null,
+      templateId: HR_TEMPLATES[0].id,
+      jobId: null,
+      country: 'US_FED',
+    };
+  }
 
   const params = new URLSearchParams(window.location.search);
   const tab = params.get('tab') as NavSection | null;
@@ -152,6 +238,16 @@ export default function App() {
   const [savedJobIds, setSavedJobIdsState] = useState<string[]>(() => getSavedJobIds());
   const [adsenseConfig, setAdsenseConfig] = useState<AdSenseConfig | null>(null);
   const { savedItems, isSaved, toggleSave, removeSaved, clearSaved } = useSavedItems();
+  const {
+    record: consentRecord,
+    effectiveStatus: effectiveConsentStatus,
+    hasGpcSignal,
+    isBannerOpen: isCookieBannerOpen,
+    acceptAll: acceptAllCookies,
+    essentialOnly: essentialCookiesOnly,
+    openPreferences: openCookiePreferences,
+    closeBanner: closeCookieBanner,
+  } = useCookieConsent();
 
   const toggleSaveJob = useCallback((jobId: string) => {
     setSavedJobIdsState((prev) => {
@@ -292,6 +388,27 @@ export default function App() {
       });
       return;
     }
+    if (activeSection in TRUST_PATH_MAP) {
+      const trustSec = activeSection as TrustSection;
+      const cleanPath = TRUST_PATH_MAP[trustSec];
+      const canonical = `${window.location.origin}${cleanPath}`;
+      if (window.location.pathname !== cleanPath || window.location.search) {
+        window.history.replaceState(null, '', cleanPath);
+      }
+      const meta = TRUST_SEO_META[trustSec];
+      updatePageSEO({
+        title: meta.title,
+        description: meta.description,
+        canonicalUrl: canonical,
+        webPage: {
+          name: meta.title,
+          breadcrumbLabel: meta.breadcrumbLabel,
+          lastModified: '2026-12-29',
+          type: meta.type || 'WebPage',
+        },
+      });
+      return;
+    }
 
     const params = new URLSearchParams();
     params.set('tab', activeSection);
@@ -393,6 +510,8 @@ export default function App() {
       window.history.pushState(null, '', '/jobs');
     } else if (section === 'jobs-admin') {
       window.history.pushState(null, '', '/admin/jobs');
+    } else if (section in TRUST_PATH_MAP) {
+      window.history.pushState(null, '', TRUST_PATH_MAP[section as TrustSection]);
     }
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
@@ -586,11 +705,16 @@ export default function App() {
           />
         )}
 
-        {(activeSection === 'about' ||
-          activeSection === 'contact' ||
-          activeSection === 'privacy' ||
-          activeSection === 'disclaimer') && (
-          <TrustPageView section={activeSection} onNavigate={handleNavigate} />
+        {activeSection in TRUST_PATH_MAP && (
+          <TrustPageView
+            section={activeSection as TrustSection}
+            onNavigate={handleNavigate}
+            consentRecord={consentRecord}
+            effectiveConsentStatus={effectiveConsentStatus}
+            hasGpcSignal={hasGpcSignal}
+            onAcceptAllCookies={acceptAllCookies}
+            onEssentialCookiesOnly={essentialCookiesOnly}
+          />
         )}
       </main>
 
@@ -598,6 +722,16 @@ export default function App() {
         onNavigate={handleNavigate}
         onOpenTool={handleOpenTool}
         onSelectCountry={setActiveCountry}
+        onOpenCookiePreferences={openCookiePreferences}
+      />
+
+      <CookieConsentBanner
+        isOpen={isCookieBannerOpen}
+        hasGpcSignal={hasGpcSignal}
+        onAcceptAll={acceptAllCookies}
+        onEssentialOnly={essentialCookiesOnly}
+        onClose={closeCookieBanner}
+        onNavigate={handleNavigate}
       />
 
       <SearchModal

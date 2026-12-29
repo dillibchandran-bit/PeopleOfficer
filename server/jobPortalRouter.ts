@@ -184,6 +184,14 @@ export function registerJobPortal(app: Express, rootDir: string, isProd: boolean
     const urls = [
       { loc: `${safeOrigin}/`, lastmod: today, changefreq: 'daily', priority: '1.0' },
       { loc: `${safeOrigin}/jobs`, lastmod: today, changefreq: 'hourly', priority: '0.9' },
+      { loc: `${safeOrigin}/about`, lastmod: today, changefreq: 'monthly', priority: '0.6' },
+      { loc: `${safeOrigin}/editorial-policy`, lastmod: today, changefreq: 'monthly', priority: '0.6' },
+      { loc: `${safeOrigin}/contact`, lastmod: today, changefreq: 'monthly', priority: '0.6' },
+      { loc: `${safeOrigin}/privacy-policy`, lastmod: today, changefreq: 'monthly', priority: '0.5' },
+      { loc: `${safeOrigin}/cookie-policy`, lastmod: today, changefreq: 'monthly', priority: '0.5' },
+      { loc: `${safeOrigin}/terms`, lastmod: today, changefreq: 'monthly', priority: '0.5' },
+      { loc: `${safeOrigin}/disclaimer`, lastmod: today, changefreq: 'monthly', priority: '0.5' },
+      { loc: `${safeOrigin}/accessibility`, lastmod: today, changefreq: 'monthly', priority: '0.4' },
       ...activeJobs.map((j) => ({
         loc: `${safeOrigin}/job/${encodeURIComponent(j.id)}`,
         lastmod: (j.datePosted || today).slice(0, 10),
