@@ -263,3 +263,28 @@ export function getCachedJobPreview(jobId: string): JobPosting | null {
     return null;
   }
 }
+
+export function extractRootDomain(websiteUrl?: string): string | null {
+  if (!websiteUrl || typeof websiteUrl !== 'string') return null;
+  try {
+    const normalized = websiteUrl.includes('://') ? websiteUrl : `https://${websiteUrl}`;
+    const host = new URL(normalized).hostname.toLowerCase().trim();
+    if (!host || !host.includes('.')) return null;
+    const stripped = host.replace(/^(www|about|careers|jobs|boards|app|apply)\./, '');
+    return stripped || host;
+  } catch {
+    return null;
+  }
+}
+
+export function buildLightweightLogoUrl(websiteUrl?: string, size = 128): string | undefined {
+  const domain = extractRootDomain(websiteUrl);
+  if (!domain) return undefined;
+  return `https://www.google.com/s2/favicons?domain=${encodeURIComponent(domain)}&sz=${size}`;
+}
+
+export function buildFallbackLogoUrl(websiteUrl?: string): string | undefined {
+  const domain = extractRootDomain(websiteUrl);
+  if (!domain) return undefined;
+  return `https://icons.duckduckgo.com/ip3/${encodeURIComponent(domain)}.ico`;
+}

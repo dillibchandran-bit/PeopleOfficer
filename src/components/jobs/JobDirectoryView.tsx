@@ -510,7 +510,7 @@ export const JobDirectoryView: React.FC<JobDirectoryViewProps> = ({
                 <article className="p-5 bg-white border border-slate-200 hover:border-slate-300 rounded-xl transition-colors">
                   <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
                     <div className="flex items-start gap-3.5 min-w-0 flex-1">
-                      <CompanyLogo company={job.company} logoUrl={job.companyLogo} size="md" />
+                      <CompanyLogo company={job.company} logoUrl={job.companyLogo} companyWebsite={job.companyWebsite} size="md" />
                       <div className="min-w-0 flex-1 space-y-1.5">
                         <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs text-slate-600">
                           <span className="font-semibold text-slate-900">{job.company}</span>
@@ -632,7 +632,7 @@ export const JobDirectoryView: React.FC<JobDirectoryViewProps> = ({
                 <div className="space-y-3">
                   <div className="flex items-start justify-between gap-3">
                     <div className="flex items-center gap-3 min-w-0">
-                      <CompanyLogo company={job.company} logoUrl={job.companyLogo} size="sm" />
+                      <CompanyLogo company={job.company} logoUrl={job.companyLogo} companyWebsite={job.companyWebsite} size="sm" />
                       <div className="min-w-0">
                         <div className="text-xs font-semibold text-slate-900 truncate">
                           {job.company}

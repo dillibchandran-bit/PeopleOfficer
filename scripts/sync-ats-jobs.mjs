@@ -16,6 +16,19 @@ const PER_COMPANY_CAP = 8;
 const PER_RUN_CAP = 60;
 const MAX_POSTING_AGE_DAYS = 90;
 
+function buildLightweightLogoUrl(websiteUrl, size = 128) {
+  if (!websiteUrl || typeof websiteUrl !== 'string') return undefined;
+  try {
+    const normalized = websiteUrl.includes('://') ? websiteUrl : `https://${websiteUrl}`;
+    const host = new URL(normalized).hostname.toLowerCase().trim();
+    if (!host || !host.includes('.')) return undefined;
+    const domain = host.replace(/^(www|about|careers|jobs|boards|app|apply)\./, '') || host;
+    return `https://www.google.com/s2/favicons?domain=${encodeURIComponent(domain)}&sz=${size}`;
+  } catch {
+    return undefined;
+  }
+}
+
 // Verified public employer ATS boards with strong US HR footprints
 const ATS_BOARDS = [
   { provider: 'greenhouse', token: 'gitlab', company: 'GitLab', website: 'https://about.gitlab.com' },
@@ -338,7 +351,7 @@ async function pullBoard(board) {
         id: makeJobId('gh', j.id, board.company, title),
         title,
         company: board.company,
-        companyLogo: undefined,
+        companyLogo: buildLightweightLogoUrl(board.website),
         companyWebsite: board.website,
         fingerprint: fingerprint(board.company, title, loc),
         location: loc || 'United States',
@@ -396,6 +409,7 @@ async function pullBoard(board) {
         id: makeJobId('ashby', j.id, board.company, title),
         title,
         company: board.company,
+        companyLogo: buildLightweightLogoUrl(board.website),
         companyWebsite: board.website,
         fingerprint: fingerprint(board.company, title, loc),
         location: loc || 'United States',
@@ -453,6 +467,7 @@ async function pullBoard(board) {
         id: makeJobId('lever', j.id, board.company, title),
         title,
         company: board.company,
+        companyLogo: buildLightweightLogoUrl(board.website),
         companyWebsite: board.website,
         fingerprint: fingerprint(board.company, title, loc),
         location: loc || 'United States',
@@ -523,6 +538,7 @@ async function pullBoard(board) {
         id: makeJobId('sr', j.id, board.company, title),
         title,
         company: board.company,
+        companyLogo: buildLightweightLogoUrl(board.website),
         companyWebsite: board.website,
         fingerprint: fingerprint(board.company, title, loc),
         location: loc || 'United States',

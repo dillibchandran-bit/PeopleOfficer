@@ -538,7 +538,21 @@ export function registerJobPortal(app: Express, rootDir: string, isProd: boolean
       id,
       title,
       company,
-      companyLogo: sanitizeExternalUrl(input.companyLogo) || undefined,
+      companyLogo:
+        sanitizeExternalUrl(input.companyLogo) ||
+        (() => {
+          const site = sanitizeExternalUrl(input.companyWebsite);
+          if (!site) return undefined;
+          try {
+            const host = new URL(site).hostname.toLowerCase().trim();
+            const domain = host.replace(/^(www|about|careers|jobs|boards|app|apply)\./, '') || host;
+            return domain.includes('.')
+              ? `https://www.google.com/s2/favicons?domain=${encodeURIComponent(domain)}&sz=128`
+              : undefined;
+          } catch {
+            return undefined;
+          }
+        })(),
       companyWebsite: sanitizeExternalUrl(input.companyWebsite) || undefined,
       fingerprint: normalizeFingerprint(company, title, location),
       location,

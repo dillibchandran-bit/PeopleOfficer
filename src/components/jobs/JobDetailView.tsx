@@ -310,7 +310,7 @@ export const JobDetailView: React.FC<JobDetailViewProps> = ({
         <article className="lg:col-span-8 space-y-6">
           <header className="p-6 bg-white border border-slate-200 rounded-xl space-y-5">
             <div className="flex items-start gap-4">
-              <CompanyLogo company={job.company} logoUrl={job.companyLogo} size="lg" />
+              <CompanyLogo company={job.company} logoUrl={job.companyLogo} companyWebsite={job.companyWebsite} size="lg" />
               <div className="min-w-0 flex-1 space-y-1.5">
                 <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-sm text-slate-600">
                   <span className="font-semibold text-slate-900">{job.company}</span>
