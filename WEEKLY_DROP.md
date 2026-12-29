@@ -1,11 +1,12 @@
-# PeopleOfficer Weekly US HR Job Drop (2026-12-28)
+# PeopleOfficer Weekly US HR Job Drop (2026-12-29)
 
-Active US HR Openings: **85** | Unique Employers: **15** | Disclosed Pay: **51**
+Active US HR Openings: **86** | Unique Employers: **15** | Disclosed Pay: **52**
 
 Browse all roles: https://peopleofficer.com/jobs
 
 ## Latest Verified HR Roles
 
+- **Director, Chief of Staff, Chief People Officer** — Lyft (San Francisco, CA · On-site · $192,000–$240,000/yr) — [View Role](https://peopleofficer.com/job/lyft-director-chief-of-staff-chief-people-of-02b5a4)
 - **Benefits Care Manager** — Gusto (Atlanta, GA - Hybrid; Denver, CO - Hybrid; Scottsdale, AZ - Hybrid · Hybrid · $93,160–$116,540/yr) — [View Role](https://peopleofficer.com/job/gusto-benefits-care-manager-6881e3)
 - **Benefits Support Advocate - Future Opportunities** — Gusto (Denver, CO - Hybrid; Scottsdale, AZ - Hybrid · Hybrid) — [View Role](https://peopleofficer.com/job/gusto-benefits-support-advocate-future-oppor-5a5f5b)
 - **Licensed Benefits Advisor - Future Opportunities** — Gusto (Denver, CO - Hybrid; Scottsdale, AZ - Hybrid · Hybrid) — [View Role](https://peopleofficer.com/job/gusto-licensed-benefits-advisor-future-oppor-c12d6e)
@@ -30,4 +31,3 @@ Browse all roles: https://peopleofficer.com/jobs
 - **Office Manager, SF** — Ramp (San Francisco, CA · On-site) — [View Role](https://peopleofficer.com/job/ramp-office-manager-sf-87b54f)
 - **Senior Labour Relations Partner** — OpenAI (London, UK (Remote) · Remote) — [View Role](https://peopleofficer.com/job/openai-senior-labour-relations-partner-18cfcc)
 - **Senior Employment Investigations Partner** — OpenAI (London, UK (Remote) · Remote) — [View Role](https://peopleofficer.com/job/openai-senior-employment-investigations-part-6d5007)
-- **Senior Employee Relations Partner** — OpenAI (London, UK (Remote) · Remote) — [View Role](https://peopleofficer.com/job/openai-senior-employee-relations-partner-af75ab)
