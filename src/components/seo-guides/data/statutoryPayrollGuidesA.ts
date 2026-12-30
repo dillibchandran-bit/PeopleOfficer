@@ -634,7 +634,7 @@ ORDER BY workweek_start DESC, ot_half_time_premium DESC;`,
       { lead: 'Eliminates Back-Pay Exposure:', body: 'Preventing regular-rate errors stops liquidated double-damages claims before audits occur.' },
       { lead: 'Fair Shift Distribution:', body: 'Accurate OT tracking shows managers when adding one FTE is cheaper than sustaining chronic 1.5× overtime.' },
       { lead: 'Clean Paystub Transparency:', body: 'Clear calculations dramatically cut monthly employee payroll support tickets.' },
-      { lead: 'Multi-State Readiness:', body: 'Applying daily CA/CO rules systematically ensures seamless national expansion.' },
+      { lead: 'Multi-State Readiness:', body: 'Applying daily CA/CO rules systematically makes national expansion easier to audit.' },
     ],
     risksHeading: 'FLSA Overtime Misclassification & Proration Traps',
     risksPoints: [

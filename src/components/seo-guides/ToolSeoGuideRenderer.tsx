@@ -1,7 +1,117 @@
 import React, { useState } from 'react';
-import { Check, Copy, ExternalLink, Info } from 'lucide-react';
+import { ArrowRight, Check, Copy, ExternalLink, Info } from 'lucide-react';
 import { ToolFAQ } from '../../types/hr';
 import { SeoTableData, SeoTakeaway, ToolSeoGuideData } from './types';
+import { getRelatedGuideLinks } from './data/relatedLinks';
+
+const OFFICIAL_NON_GOV_DOMAINS = ['floridajobs.org', 'floridarevenue.com'];
+
+export function isPrimaryGovernmentSource(url: string): boolean {
+  try {
+    const host = new URL(url).hostname.toLowerCase();
+    return host.endsWith('.gov') || OFFICIAL_NON_GOV_DOMAINS.some((d) => host === d || host.endsWith(`.${d}`));
+  } catch {
+    return false;
+  }
+}
+
+export const SourcesBlock: React.FC<{
+  sources: GuideSourceLink[];
+  lastVerified?: string;
+}> = ({ sources, lastVerified }) => {
+  if (sources.length === 0) return null;
+  const primary = sources.filter((s) => isPrimaryGovernmentSource(s.url));
+  const secondary = sources.filter((s) => !isPrimaryGovernmentSource(s.url));
+
+  const renderGrid = (items: GuideSourceLink[]) => (
+    <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+      {items.map((src) => (
+        <li key={src.url}>
+          <a
+            href={src.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center justify-between gap-2 px-4 py-3 bg-white border border-slate-200 rounded-lg text-xs font-medium text-blue-900 hover:bg-slate-50 hover:border-slate-300 transition-colors"
+          >
+            <span className="truncate">{src.label}</span>
+            <ExternalLink className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+          </a>
+        </li>
+      ))}
+    </ul>
+  );
+
+  return (
+    <section id="official-sources" className="scroll-mt-24 space-y-4 pt-4 border-t border-slate-200">
+      <h2 className="font-display text-xl font-semibold text-slate-950">
+        Sources &amp; Verification
+      </h2>
+      <p className="text-xs text-slate-600 leading-relaxed">
+        Primary government rules are separated below from industry standards and secondary references.
+        {lastVerified ? ` Last reviewed ${lastVerified}.` : ''}{' '}
+        Read our{' '}
+        <a href="/editorial-policy" className="text-blue-900 underline underline-offset-2">
+          Editorial Policy
+        </a>{' '}
+        and{' '}
+        <a href="/disclaimer" className="text-blue-900 underline underline-offset-2">
+          Legal Disclaimer
+        </a>.
+      </p>
+
+      {primary.length > 0 && (
+        <div className="space-y-2">
+          <div className="text-[11px] font-semibold uppercase tracking-wider text-slate-500">
+            Primary Government &amp; Statutory Sources
+          </div>
+          {renderGrid(primary)}
+        </div>
+      )}
+
+      {secondary.length > 0 && (
+        <div className="space-y-2">
+          <div className="text-[11px] font-semibold uppercase tracking-wider text-slate-500">
+            Industry Standards &amp; Secondary References
+          </div>
+          {renderGrid(secondary)}
+        </div>
+      )}
+    </section>
+  );
+};
+
+export const RelatedLinksBlock: React.FC<{ pageId: string }> = ({ pageId }) => {
+  const related = getRelatedGuideLinks(pageId);
+  if (related.length === 0) return null;
+
+  return (
+    <section aria-labelledby="related-guides-heading" className="space-y-3 pt-4 border-t border-slate-200">
+      <h2 id="related-guides-heading" className="font-display text-xl font-semibold text-slate-950">
+        Related Tools, Templates &amp; Guides
+      </h2>
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+        {related.map((item) => (
+          <a
+            key={item.href}
+            href={item.href}
+            className="group p-4 bg-white border border-slate-200 hover:border-slate-300 hover:bg-slate-50 rounded-xl transition-colors flex flex-col justify-between gap-2"
+          >
+            <div className="space-y-1">
+              <div className="text-[11px] font-semibold uppercase tracking-wider text-slate-500">
+                {item.kind}
+              </div>
+              <div className="text-sm font-semibold text-slate-950 group-hover:text-blue-900 flex items-center justify-between gap-2">
+                <span>{item.label}</span>
+                <ArrowRight className="w-3.5 h-3.5 text-slate-400 group-hover:text-blue-900 shrink-0" aria-hidden="true" />
+              </div>
+              <p className="text-xs text-slate-600 leading-relaxed">{item.description}</p>
+            </div>
+          </a>
+        ))}
+      </div>
+    </section>
+  );
+};
 
 export type GuideVariant = 'tool' | 'template' | 'state';
 
@@ -167,16 +277,24 @@ export const ToolSeoGuideRenderer: React.FC<{
 
   return (
     <div className="space-y-12 text-slate-700 leading-relaxed">
-      {variant === 'state' && (
-        <div className="flex items-start gap-2.5 p-4 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600 leading-relaxed">
-          <Info className="w-4 h-4 text-slate-500 shrink-0 mt-0.5" aria-hidden="true" />
-          <p>
-            <strong className="font-semibold text-slate-800">Educational Compliance Reference:</strong>{' '}
-            Summarizes federal and state agency publications for HR planning and is not legal, tax, or accounting advice. Verify active statutory rates and filing rules with the official agencies linked below or qualified counsel.{' '}
-            <a href="/disclaimer" className="text-blue-900 underline underline-offset-2">Read disclaimer</a>.
-          </p>
-        </div>
-      )}
+      <div className="flex items-start gap-2.5 p-4 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600 leading-relaxed">
+        <Info className="w-4 h-4 text-slate-500 shrink-0 mt-0.5" aria-hidden="true" />
+        <p>
+          <strong className="font-semibold text-slate-800">
+            {variant === 'state'
+              ? 'Educational Compliance Reference:'
+              : variant === 'template'
+                ? 'Template Scope Notice:'
+                : 'Methodology & Scope Notice:'}
+          </strong>{' '}
+          {variant === 'state'
+            ? 'Summarizes federal and state agency publications for HR planning and is not legal, tax, or accounting advice. Verify active statutory rates and filing rules with the official agencies linked below or qualified counsel.'
+            : variant === 'template'
+              ? 'Customizable starting drafts only—not legal advice. Required clauses, notice periods, and pay disclosures vary by state, city, headcount, and company policy. Review with counsel before issuing.'
+              : 'Planning estimates and formulas vary by company policy, pay band, benefit structure, and jurisdiction. Verify active tax rates, thresholds, and statutory rules with official agency publications or qualified counsel.'}{' '}
+          <a href="/disclaimer" className="text-blue-900 underline underline-offset-2">Read disclaimer</a>.
+        </p>
+      </div>
       {/* Definition & Scope */}
       <section id="def-scope" className="scroll-mt-24 space-y-4">
         <h2 className="font-display text-2xl font-semibold text-slate-950">
@@ -425,41 +543,9 @@ export const ToolSeoGuideRenderer: React.FC<{
         </div>
       </section>
 
-      {/* Official Primary Sources & Review Accountability */}
-      {sources.length > 0 && (
-        <section id="official-sources" className="scroll-mt-24 space-y-3 pt-4 border-t border-slate-200">
-          <h2 className="font-display text-xl font-semibold text-slate-950">
-            Official Primary Sources &amp; Verification
-          </h2>
-          <p className="text-xs text-slate-600 leading-relaxed">
-            Rules, definitions, and thresholds on this page are cross-checked against official federal, state, and recognized HR publications.
-            {lastVerified ? ` Last reviewed ${lastVerified}.` : ''}{' '}
-            Read our{' '}
-            <a href="/editorial-policy" className="text-blue-900 underline underline-offset-2">
-              Editorial Policy
-            </a>{' '}
-            and{' '}
-            <a href="/disclaimer" className="text-blue-900 underline underline-offset-2">
-              Legal Disclaimer
-            </a>.
-          </p>
-          <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-            {sources.map((src) => (
-              <li key={src.url}>
-                <a
-                  href={src.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center justify-between gap-2 px-4 py-3 bg-white border border-slate-200 rounded-lg text-xs font-medium text-blue-900 hover:bg-slate-50 hover:border-slate-300 transition-colors"
-                >
-                  <span className="truncate">{src.label}</span>
-                  <ExternalLink className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
-                </a>
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
+      <SourcesBlock sources={sources} lastVerified={lastVerified} />
+
+      <RelatedLinksBlock pageId={guide.toolId} />
 
       {/* Wrap-Up & Actionable Next Steps */}
       <section

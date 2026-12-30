@@ -1,6 +1,7 @@
 import { CountryCode, HRToolDef } from '../types/hr';
 import { HRTemplateDef } from '../data/templates';
 import { COUNTRY_PACKS } from '../data/countries';
+import { EditorialGuide } from '../types/guides';
 
 export function updatePageSEO(opts: {
   title: string;
@@ -10,6 +11,8 @@ export function updatePageSEO(opts: {
   country?: CountryCode;
   includeCountrySchema?: boolean;
   canonicalUrl?: string;
+  guide?: EditorialGuide;
+  guidesIndex?: boolean;
   webPage?: {
     name: string;
     breadcrumbLabel: string;
@@ -197,6 +200,68 @@ export function updatePageSEO(opts: {
         };
         jsonLdScript.textContent = JSON.stringify(schema);
       }
+    } else if (opts.guide) {
+      const pageUrl = opts.canonicalUrl || window.location.href;
+      const schema = {
+        '@context': 'https://schema.org',
+        '@graph': [
+          {
+            '@type': 'Article',
+            headline: opts.guide.title,
+            description: opts.description,
+            datePublished: opts.guide.publishedDate,
+            dateModified: opts.guide.updatedDate,
+            citation: opts.guide.primarySources.map((s) => s.url),
+            author: {
+              '@type': 'Organization',
+              name: 'PeopleOfficer',
+              url: `${window.location.origin}/editorial-policy`,
+            },
+            publisher: {
+              '@type': 'Organization',
+              name: 'PeopleOfficer',
+              url: window.location.origin,
+              publishingPrinciples: `${window.location.origin}/editorial-policy`,
+            },
+            mainEntityOfPage: pageUrl,
+          },
+          {
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'PeopleOfficer', item: window.location.origin },
+              { '@type': 'ListItem', position: 2, name: 'Guides', item: `${window.location.origin}/guides` },
+              { '@type': 'ListItem', position: 3, name: opts.guide.title, item: pageUrl },
+            ],
+          },
+        ],
+      };
+      jsonLdScript.textContent = JSON.stringify(schema);
+    } else if (opts.guidesIndex) {
+      const pageUrl = opts.canonicalUrl || `${window.location.origin}/guides`;
+      const schema = {
+        '@context': 'https://schema.org',
+        '@graph': [
+          {
+            '@type': 'CollectionPage',
+            name: opts.title,
+            description: opts.description,
+            url: pageUrl,
+            publisher: {
+              '@type': 'Organization',
+              name: 'PeopleOfficer',
+              url: window.location.origin,
+            },
+          },
+          {
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'PeopleOfficer', item: window.location.origin },
+              { '@type': 'ListItem', position: 2, name: 'Guides', item: pageUrl },
+            ],
+          },
+        ],
+      };
+      jsonLdScript.textContent = JSON.stringify(schema);
     } else if (opts.webPage) {
       const pageUrl = opts.canonicalUrl || window.location.href;
       const schema = {

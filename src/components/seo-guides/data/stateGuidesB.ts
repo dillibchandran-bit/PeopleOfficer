@@ -57,7 +57,7 @@ export const STATE_SEO_GUIDES_B: Record<string, ToolSeoGuideData> = {
       },
       {
         lead: 'PFML Private-Plan Optimization:',
-        body: 'Many Massachusetts employers qualify for DFML-approved private PFML plans to streamline administration and align seamlessly with corporate parental leave.',
+        body: 'Many Massachusetts employers qualify for DFML-approved private PFML plans to streamline administration and align cleanly with corporate parental leave.',
       },
       {
         lead: 'Pay-Equity Safe Harbor Incentives:',

@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
-import { Check, Copy, ExternalLink } from 'lucide-react';
+import { Check, Copy, Info } from 'lucide-react';
 import { HR_TOOLS } from '../../data/tools';
-import { GuideSourceLink } from './ToolSeoGuideRenderer';
+import { GuideSourceLink, RelatedLinksBlock, SourcesBlock } from './ToolSeoGuideRenderer';
 
 export const ATTRITION_OVERVIEW_SUMMARY =
   'An Attrition & Cost-of-Turnover Calculator measures how fast employees leave an organization and quantifies the total financial impact of replacing them. Standard HR turnover divides total separations by average headcount—multiplied by 100—while cost-of-turnover combines recruiting fees, hiring-manager time, onboarding expenses, lost productivity during ramp, and vacancy drag. Splitting voluntary, involuntary, and regrettable exits helps US HR and Finance leaders protect EBITDA, prioritize retention budgets, and benchmark performance against BLS JOLTS and SHRM norms.';
@@ -125,6 +125,14 @@ export const AttritionTurnoverSeoGuide: React.FC<{
 
   return (
     <div className="space-y-12 text-slate-700 leading-relaxed">
+      <div className="flex items-start gap-2.5 p-4 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600 leading-relaxed">
+        <Info className="w-4 h-4 text-slate-500 shrink-0 mt-0.5" aria-hidden="true" />
+        <p>
+          <strong className="font-semibold text-slate-800">Methodology &amp; Scope Notice:</strong>{' '}
+          Turnover benchmarks and replacement-cost multipliers vary by industry, role level, benefit load, and state market. Confirm financial reserves and accounting treatment with your Finance team.{' '}
+          <a href="/disclaimer" className="text-blue-900 underline underline-offset-2">Read disclaimer</a>.
+        </p>
+      </div>
       {/* 3. Exact Nature, Scope & Technical Definition */}
       <section id="def-scope" className="scroll-mt-24 space-y-4">
         <h2 className="font-display text-2xl font-semibold text-slate-950">
@@ -577,34 +585,9 @@ export const AttritionTurnoverSeoGuide: React.FC<{
         </div>
       </section>
 
-      {activeSources.length > 0 && (
-        <section id="official-sources" className="scroll-mt-24 space-y-3 pt-4 border-t border-slate-200">
-          <h2 className="font-display text-xl font-semibold text-slate-950">
-            Official Primary Sources &amp; Standards
-          </h2>
-          <p className="text-xs text-slate-600 leading-relaxed">
-            Benchmarks and definitions are cross-checked against public agency releases and recognized HR reporting standards.
-            {verifiedDate ? ` Last reviewed ${verifiedDate}.` : ''}{' '}
-            See our <a href="/editorial-policy" className="text-blue-900 underline underline-offset-2">Editorial Policy</a> and{' '}
-            <a href="/disclaimer" className="text-blue-900 underline underline-offset-2">Disclaimer</a>.
-          </p>
-          <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-            {activeSources.map((src) => (
-              <li key={src.url}>
-                <a
-                  href={src.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center justify-between gap-2 px-4 py-3 bg-white border border-slate-200 rounded-lg text-xs font-medium text-blue-900 hover:bg-slate-50 hover:border-slate-300 transition-colors"
-                >
-                  <span className="truncate">{src.label}</span>
-                  <ExternalLink className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
-                </a>
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
+      <SourcesBlock sources={activeSources} lastVerified={verifiedDate} />
+
+      <RelatedLinksBlock pageId="attrition-turnover" />
 
       {/* Wrap-Up & Actionable Next Steps */}
       <section

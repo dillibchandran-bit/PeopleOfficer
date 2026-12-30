@@ -184,6 +184,11 @@ export function registerJobPortal(app: Express, rootDir: string, isProd: boolean
     const urls = [
       { loc: `${safeOrigin}/`, lastmod: today, changefreq: 'daily', priority: '1.0' },
       { loc: `${safeOrigin}/jobs`, lastmod: today, changefreq: 'hourly', priority: '0.9' },
+      { loc: `${safeOrigin}/guides`, lastmod: today, changefreq: 'weekly', priority: '0.9' },
+      { loc: `${safeOrigin}/guides/exempt-vs-non-exempt-audit-guide`, lastmod: '2026-12-29', changefreq: 'monthly', priority: '0.8' },
+      { loc: `${safeOrigin}/guides/multi-state-remote-hiring-checklist`, lastmod: '2026-12-29', changefreq: 'monthly', priority: '0.8' },
+      { loc: `${safeOrigin}/guides/pay-transparency-offer-letter-audit`, lastmod: '2026-12-29', changefreq: 'monthly', priority: '0.8' },
+      { loc: `${safeOrigin}/guides/us-offboarding-final-pay-checklist`, lastmod: '2026-12-29', changefreq: 'monthly', priority: '0.8' },
       { loc: `${safeOrigin}/about`, lastmod: today, changefreq: 'monthly', priority: '0.6' },
       { loc: `${safeOrigin}/editorial-policy`, lastmod: today, changefreq: 'monthly', priority: '0.6' },
       { loc: `${safeOrigin}/contact`, lastmod: today, changefreq: 'monthly', priority: '0.6' },

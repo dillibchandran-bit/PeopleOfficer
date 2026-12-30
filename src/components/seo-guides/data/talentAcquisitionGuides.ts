@@ -463,7 +463,7 @@ ORDER BY qoh_index_100 DESC;`,
     ],
     futureHeading: 'Outlook for Evidence-Based Hiring Analytics',
     futureIntro:
-      'Hiring analytics is converging toward closed-loop systems linking ATS funnel events seamlessly to post-hire productivity.',
+      'Hiring analytics is converging toward closed-loop systems linking ATS funnel events directly to post-hire productivity.',
     futurePoints: [
       { lead: 'Predictive Funnel Forecasting:', body: 'Teams simulate hiring start dates by stage-velocity cohorts directly inside Finance headcount models.' },
       { lead: 'Interviewer Calibration Scoring:', body: 'Analytics flag overly harsh or lenient interviewers whose scores correlate poorly with 12-month performance.' },

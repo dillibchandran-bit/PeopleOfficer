@@ -21,9 +21,13 @@ import { Footer } from './components/Footer';
 import { JobDirectoryView } from './components/jobs/JobDirectoryView';
 import { JobDetailView } from './components/jobs/JobDetailView';
 import { JobAdminView } from './components/jobs/JobAdminView';
+import { GuidesListView } from './components/guides/GuidesListView';
+import { GuideDetailView } from './components/guides/GuideDetailView';
 import { COUNTRY_PACKS } from './data/countries';
+import { EDITORIAL_GUIDES, getGuideBySlug } from './data/guides';
 import { HR_TOOLS } from './data/tools';
 import { useSavedItems } from './hooks/useSavedItems';
+import { EditorialGuide } from './types/guides';
 import {
   CountryCode,
   HRUpdatesFeed,
@@ -41,6 +45,8 @@ const VALID_SECTIONS: NavSection[] = [
   'jobs',
   'job-detail',
   'jobs-admin',
+  'guides',
+  'guide-detail',
   'mis',
   'templates',
   'countries',
@@ -169,14 +175,15 @@ function readInitialRoute(): {
   toolId: string | null;
   templateId: string;
   jobId: string | null;
+  guideSlug: string | null;
   country: CountryCode;
 } {
   if (typeof window === 'undefined') {
-    return { section: 'tools', toolId: null, templateId: HR_TEMPLATES[0].id, jobId: null, country: 'US_FED' };
+    return { section: 'tools', toolId: null, templateId: HR_TEMPLATES[0].id, jobId: null, guideSlug: null, country: 'US_FED' };
   }
   const pathname = window.location.pathname;
   if (pathname === '/jobs') {
-    return { section: 'jobs', toolId: null, templateId: HR_TEMPLATES[0].id, jobId: null, country: 'US_FED' };
+    return { section: 'jobs', toolId: null, templateId: HR_TEMPLATES[0].id, jobId: null, guideSlug: null, country: 'US_FED' };
   }
   const jobMatch = pathname.match(/^\/jobs?\/([^/]+)$/);
   if (jobMatch) {
@@ -185,13 +192,29 @@ function readInitialRoute(): {
       toolId: null,
       templateId: HR_TEMPLATES[0].id,
       jobId: decodeURIComponent(jobMatch[1]),
+      guideSlug: null,
       country: 'US_FED',
     };
   }
   if (pathname === '/admin/jobs') {
-    return { section: 'jobs-admin', toolId: null, templateId: HR_TEMPLATES[0].id, jobId: null, country: 'US_FED' };
+    return { section: 'jobs-admin', toolId: null, templateId: HR_TEMPLATES[0].id, jobId: null, guideSlug: null, country: 'US_FED' };
   }
   const cleanPath = pathname.replace(/\/+$/, '') || '/';
+  if (cleanPath === '/guides' || cleanPath === '/blog') {
+    return { section: 'guides', toolId: null, templateId: HR_TEMPLATES[0].id, jobId: null, guideSlug: null, country: 'US_FED' };
+  }
+  const guideMatch = cleanPath.match(/^\/guides\/([^/]+)$/);
+  if (guideMatch) {
+    const slug = decodeURIComponent(guideMatch[1]);
+    return {
+      section: getGuideBySlug(slug) ? 'guide-detail' : 'guides',
+      toolId: null,
+      templateId: HR_TEMPLATES[0].id,
+      jobId: null,
+      guideSlug: getGuideBySlug(slug) ? slug : null,
+      country: 'US_FED',
+    };
+  }
   const matchedTrustEntry = (Object.entries(TRUST_PATH_MAP) as Array<[TrustSection, string]>).find(
     ([, path]) => path === cleanPath
   );
@@ -201,6 +224,7 @@ function readInitialRoute(): {
       toolId: null,
       templateId: HR_TEMPLATES[0].id,
       jobId: null,
+      guideSlug: null,
       country: 'US_FED',
     };
   }
@@ -216,6 +240,7 @@ function readInitialRoute(): {
     toolId: tool && HR_TOOLS.some((t) => t.id === tool) ? tool : null,
     templateId: template && HR_TEMPLATES.some((t) => t.id === template) ? template : HR_TEMPLATES[0].id,
     jobId: null,
+    guideSlug: null,
     country: country && VALID_COUNTRIES.includes(country) ? country : 'US_FED',
   };
 }
@@ -227,6 +252,7 @@ export default function App() {
   const [selectedToolId, setSelectedToolId] = useState<string | null>(initial.toolId);
   const [selectedTemplateId, setSelectedTemplateId] = useState<string>(initial.templateId);
   const [selectedJobId, setSelectedJobId] = useState<string | null>(initial.jobId);
+  const [selectedGuideSlug, setSelectedGuideSlug] = useState<string | null>(initial.guideSlug);
   const [activeCountry, setActiveCountry] = useState<CountryCode>(initial.country);
   const [categoryFilter, setCategoryFilter] = useState<ToolCategory>('All');
   const [isSearchOpen, setIsSearchOpen] = useState(false);
@@ -388,6 +414,35 @@ export default function App() {
       });
       return;
     }
+    if (activeSection === 'guides') {
+      if (window.location.pathname !== '/guides' || window.location.search) {
+        window.history.replaceState(null, '', '/guides');
+      }
+      updatePageSEO({
+        title: 'US HR Practical Guides – PeopleOfficer',
+        description:
+          'Verified, practical US Human Resources guides covering payroll audits, multi-state remote hiring, pay transparency, and compliance checklists.',
+        canonicalUrl: `${window.location.origin}/guides`,
+        guidesIndex: true,
+      });
+      return;
+    }
+    if (activeSection === 'guide-detail' && selectedGuideSlug) {
+      const guide = getGuideBySlug(selectedGuideSlug);
+      if (guide) {
+        const cleanPath = `/guides/${encodeURIComponent(guide.slug)}`;
+        if (window.location.pathname !== cleanPath || window.location.search) {
+          window.history.replaceState(null, '', cleanPath);
+        }
+        updatePageSEO({
+          title: guide.seoTitle,
+          description: guide.metaDescription,
+          canonicalUrl: `${window.location.origin}${cleanPath}`,
+          guide,
+        });
+        return;
+      }
+    }
     if (activeSection in TRUST_PATH_MAP) {
       const trustSec = activeSection as TrustSection;
       const cleanPath = TRUST_PATH_MAP[trustSec];
@@ -500,19 +555,29 @@ export default function App() {
         country: activeCountry,
       });
     }
-  }, [activeSection, selectedToolId, selectedTemplateId, selectedJobId, activeCountry, jobsSnapshot]);
+  }, [activeSection, selectedToolId, selectedTemplateId, selectedJobId, selectedGuideSlug, activeCountry, jobsSnapshot]);
 
   const handleNavigate = (section: NavSection) => {
     setActiveSection(section);
     if (section !== 'tools') setSelectedToolId(null);
     if (section !== 'job-detail') setSelectedJobId(null);
+    if (section !== 'guide-detail') setSelectedGuideSlug(null);
     if (section === 'jobs') {
       window.history.pushState(null, '', '/jobs');
     } else if (section === 'jobs-admin') {
       window.history.pushState(null, '', '/admin/jobs');
+    } else if (section === 'guides') {
+      window.history.pushState(null, '', '/guides');
     } else if (section in TRUST_PATH_MAP) {
       window.history.pushState(null, '', TRUST_PATH_MAP[section as TrustSection]);
     }
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const handleOpenGuide = (guide: EditorialGuide) => {
+    setSelectedGuideSlug(guide.slug);
+    setActiveSection('guide-detail');
+    window.history.pushState(null, '', `/guides/${encodeURIComponent(guide.slug)}`);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
@@ -627,6 +692,20 @@ export default function App() {
             onNavigate={handleNavigate}
           />
         )}
+
+        {activeSection === 'guides' && (
+          <GuidesListView onOpenGuide={handleOpenGuide} />
+        )}
+
+        {activeSection === 'guide-detail' && selectedGuideSlug && (() => {
+          const activeGuide = getGuideBySlug(selectedGuideSlug) ?? EDITORIAL_GUIDES[0];
+          return (
+            <GuideDetailView
+              guide={activeGuide}
+              onBack={() => handleNavigate('guides')}
+            />
+          );
+        })()}
 
         {activeSection === 'mis' && (
           <MisDashboardView

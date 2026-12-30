@@ -13,6 +13,7 @@ const NAV_ITEMS: { id: NavSection; label: string }[] = [
   { id: 'tools', label: 'Tools' },
   { id: 'templates', label: 'Templates' },
   { id: 'countries', label: 'States' },
+  { id: 'guides', label: 'Guides' },
   { id: 'benchmarks', label: 'Benchmarks' },
   { id: 'updates', label: 'Updates' },
 ];
@@ -54,7 +55,8 @@ export const Header: React.FC<HeaderProps> = ({
           {NAV_ITEMS.map((item) => {
             const isActive =
               activeSection === item.id ||
-              (item.id === 'jobs' && (activeSection === 'job-detail' || activeSection === 'jobs-admin'));
+              (item.id === 'jobs' && (activeSection === 'job-detail' || activeSection === 'jobs-admin')) ||
+              (item.id === 'guides' && activeSection === 'guide-detail');
             return (
               <button
                 key={item.id}
@@ -99,7 +101,9 @@ export const Header: React.FC<HeaderProps> = ({
       {mobileOpen && (
         <nav className="md:hidden border-t border-slate-200 bg-white px-6 py-4 space-y-1.5" aria-label="Mobile navigation">
           {[...NAV_ITEMS, ...MOBILE_SECONDARY_ITEMS].map((item) => {
-            const isActive = activeSection === item.id;
+            const isActive =
+              activeSection === item.id ||
+              (item.id === 'guides' && activeSection === 'guide-detail');
             return (
               <button
                 key={item.id}

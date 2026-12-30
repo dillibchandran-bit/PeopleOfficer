@@ -58,7 +58,7 @@ export const STATUTORY_PAYROLL_GUIDES_B: Record<string, ToolSeoGuideData> = {
         body: 'Mixing raw part-time headcount with FTE distorts Revenue-per-FTE, HR-to-Employee ratios, and store-level labor scheduling.',
       },
       {
-        lead: 'Unlocks Seamless M&A Diligence:',
+        lead: 'Cleaner M&A Diligence:',
         body: 'Buyers routinely deduct unaccrued multi-state vacation liabilities dollar-for-dollar from acquisition purchase prices.',
       },
     ],

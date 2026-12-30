@@ -142,10 +142,14 @@ async function startServer() {
   registerJobPortal(app, __dirname, isProd);
 
   if (!isProd) {
+    // Disable HMR WebSocket port 24678 and file watching in preview middleware mode
+    process.env.DISABLE_HMR = 'true';
     const vite = await createViteServer({
       server: {
         middlewareMode: true,
         hmr: false,
+        ws: false,
+        watch: null,
       },
       appType: 'spa',
     });
