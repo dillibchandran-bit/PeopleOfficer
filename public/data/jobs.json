@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-30T06:27:04.110Z",
+  "lastSyncedAt": "2026-12-30T19:32:27.681Z",
   "totalActive": 87,
   "disclosedPayCount": 52,
   "uniqueCompanies": 15,
@@ -48,7 +48,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:41.064Z"
+      "lastHealthCheckedAt": "2026-12-30T19:31:58.181Z"
     },
     {
       "id": "gusto-benefits-care-manager-6881e3",
@@ -94,7 +94,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:41.246Z",
+      "lastHealthCheckedAt": "2026-12-30T19:31:58.537Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=gusto.com&sz=128"
     },
     {
@@ -136,7 +136,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:41.364Z",
+      "lastHealthCheckedAt": "2026-12-30T19:31:58.746Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=gusto.com&sz=128"
     },
     {
@@ -177,7 +177,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:41.530Z",
+      "lastHealthCheckedAt": "2026-12-30T19:31:58.978Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=gusto.com&sz=128"
     },
     {
@@ -218,7 +218,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:41.661Z",
+      "lastHealthCheckedAt": "2026-12-30T19:31:59.130Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=gusto.com&sz=128"
     },
     {
@@ -265,7 +265,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:41.988Z"
+      "lastHealthCheckedAt": "2026-12-30T19:31:59.484Z"
     },
     {
       "id": "lyft-executive-business-partner-7105bd",
@@ -310,7 +310,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:42.086Z",
+      "lastHealthCheckedAt": "2026-12-30T19:31:59.567Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=lyft.com&sz=128"
     },
     {
@@ -357,7 +357,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:42.478Z"
+      "lastHealthCheckedAt": "2026-12-30T19:31:59.903Z"
     },
     {
       "id": "coinbase-people-operations-associate-general-98110c",
@@ -403,7 +403,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:42.550Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:00.056Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=coinbase.com&sz=128"
     },
     {
@@ -442,7 +442,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:43.060Z"
+      "lastHealthCheckedAt": "2026-12-30T19:32:00.435Z"
     },
     {
       "id": "figma-hris-program-manager-integrations-d7d10a",
@@ -490,7 +490,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:43.222Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:00.797Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=figma.com&sz=128"
     },
     {
@@ -530,7 +530,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:43.509Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:01.499Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=stripe.com&sz=128"
     },
     {
@@ -576,7 +576,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:43.698Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:01.844Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=robinhood.com&sz=128"
     },
     {
@@ -622,7 +622,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:43.862Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:02.215Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=robinhood.com&sz=128"
     },
     {
@@ -661,7 +661,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:44.172Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:02.927Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=stripe.com&sz=128"
     },
     {
@@ -708,7 +708,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:44.351Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:03.465Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=robinhood.com&sz=128"
     },
     {
@@ -755,7 +755,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:44.525Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:03.792Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=figma.com&sz=128"
     },
     {
@@ -802,7 +802,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:44.632Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:04.283Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=gusto.com&sz=128"
     },
     {
@@ -846,7 +846,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:44.808Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:04.665Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=cloudflare.com&sz=128"
     },
     {
@@ -894,7 +894,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:45.000Z"
+      "lastHealthCheckedAt": "2026-12-30T19:32:05.266Z"
     },
     {
       "id": "robinhood-data-solutions-analytics-senior-an-b93fde",
@@ -940,7 +940,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:45.162Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:05.812Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=robinhood.com&sz=128"
     },
     {
@@ -987,7 +987,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:45.319Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:06.174Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=robinhood.com&sz=128"
     },
     {
@@ -1028,7 +1028,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:45.658Z"
+      "lastHealthCheckedAt": "2026-12-30T19:32:06.518Z"
     },
     {
       "id": "openai-senior-labour-relations-partner-18cfcc",
@@ -1066,7 +1066,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:46.418Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:06.823Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=openai.com&sz=128"
     },
     {
@@ -1107,7 +1107,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:46.836Z"
+      "lastHealthCheckedAt": "2026-12-30T19:32:07.506Z"
     },
     {
       "id": "openai-senior-employee-relations-partner-af75ab",
@@ -1146,7 +1146,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:47.177Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:07.755Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=openai.com&sz=128"
     },
     {
@@ -1184,7 +1184,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:47.463Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:08.394Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=stripe.com&sz=128"
     },
     {
@@ -1232,7 +1232,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:47.656Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:08.476Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=lyft.com&sz=128"
     },
     {
@@ -1274,7 +1274,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:47.782Z"
+      "lastHealthCheckedAt": "2026-12-30T19:32:08.652Z"
     },
     {
       "id": "stripe-people-process-optimization-specialis-f4f9a5",
@@ -1310,7 +1310,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:48.145Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:09.355Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=stripe.com&sz=128"
     },
     {
@@ -1352,7 +1352,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:48.263Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:09.561Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=gusto.com&sz=128"
     },
     {
@@ -1394,7 +1394,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:48.662Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:10.356Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=dropbox.com&sz=128"
     },
     {
@@ -1433,7 +1433,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:49.077Z"
+      "lastHealthCheckedAt": "2026-12-30T19:32:10.727Z"
     },
     {
       "id": "gitlab-senior-recruiter-security-bde119",
@@ -1477,7 +1477,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:49.181Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:10.936Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=gitlab.com&sz=128"
     },
     {
@@ -1522,7 +1522,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:49.294Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:11.116Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=gitlab.com&sz=128"
     },
     {
@@ -1564,7 +1564,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:49.679Z"
+      "lastHealthCheckedAt": "2026-12-30T19:32:11.420Z"
     },
     {
       "id": "gitlab-principal-executive-recruiter-r-d-ffc2d5",
@@ -1608,7 +1608,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:49.784Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:11.611Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=gitlab.com&sz=128"
     },
     {
@@ -1653,7 +1653,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:49.893Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:11.805Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=gitlab.com&sz=128"
     },
     {
@@ -1691,7 +1691,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:50.217Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:12.529Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=stripe.com&sz=128"
     },
     {
@@ -1729,7 +1729,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:50.466Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:13.180Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=stripe.com&sz=128"
     },
     {
@@ -1775,7 +1775,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:50.687Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:13.257Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=lyft.com&sz=128"
     },
     {
@@ -1820,7 +1820,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:50.813Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:13.441Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=gitlab.com&sz=128"
     },
     {
@@ -1864,7 +1864,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:50.922Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:13.520Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=lyft.com&sz=128"
     },
     {
@@ -1906,7 +1906,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:51.049Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:13.795Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=gusto.com&sz=128"
     },
     {
@@ -1953,7 +1953,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:51.329Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:14.377Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=robinhood.com&sz=128"
     },
     {
@@ -2000,7 +2000,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:51.499Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:14.646Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=figma.com&sz=128"
     },
     {
@@ -2047,7 +2047,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:51.856Z"
+      "lastHealthCheckedAt": "2026-12-30T19:32:15.007Z"
     },
     {
       "id": "openai-program-manager-m-a-recruiting-people-578a12",
@@ -2087,7 +2087,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:52.273Z"
+      "lastHealthCheckedAt": "2026-12-30T19:32:15.740Z"
     },
     {
       "id": "ramp-senior-brand-design-recruiter-8c9f95",
@@ -2125,7 +2125,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:52.618Z"
+      "lastHealthCheckedAt": "2026-12-30T19:32:16.015Z"
     },
     {
       "id": "ramp-recruiting-coordinator-temporary-full-t-f8c5d7",
@@ -2165,7 +2165,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:52.968Z"
+      "lastHealthCheckedAt": "2026-12-30T19:32:16.749Z"
     },
     {
       "id": "stripe-recruiting-scheduler-9c705b",
@@ -2200,7 +2200,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:53.280Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:17.406Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=stripe.com&sz=128"
     },
     {
@@ -2245,7 +2245,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:53.449Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:17.589Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=gitlab.com&sz=128"
     },
     {
@@ -2292,7 +2292,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:53.610Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:17.856Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=figma.com&sz=128"
     },
     {
@@ -2338,7 +2338,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:53.837Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:18.181Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=robinhood.com&sz=128"
     },
     {
@@ -2385,7 +2385,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:53.941Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:18.477Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=datadoghq.com&sz=128"
     },
     {
@@ -2424,7 +2424,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:54.308Z"
+      "lastHealthCheckedAt": "2026-12-30T19:32:18.564Z"
     },
     {
       "id": "plaid-people-operations-manager-74ce8d",
@@ -2465,7 +2465,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:55.518Z"
+      "lastHealthCheckedAt": "2026-12-30T19:32:18.952Z"
     },
     {
       "id": "notion-executive-operations-partner-epd-exec-c2a84a",
@@ -2510,7 +2510,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:55.888Z"
+      "lastHealthCheckedAt": "2026-12-30T19:32:19.048Z"
     },
     {
       "id": "gitlab-manager-sales-recruiting-amer-f9641b",
@@ -2553,7 +2553,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:56.001Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:19.231Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=gitlab.com&sz=128"
     },
     {
@@ -2602,7 +2602,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:56.099Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:19.505Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=datadoghq.com&sz=128"
     },
     {
@@ -2655,7 +2655,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:56.261Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:19.838Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=robinhood.com&sz=128"
     },
     {
@@ -2697,7 +2697,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:57.384Z"
+      "lastHealthCheckedAt": "2026-12-30T19:32:20.107Z"
     },
     {
       "id": "notion-business-recruiter-foundation-g-a-31aa3d",
@@ -2742,7 +2742,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:57.725Z"
+      "lastHealthCheckedAt": "2026-12-30T19:32:20.454Z"
     },
     {
       "id": "lyft-senior-payroll-accountant-3a7337",
@@ -2788,7 +2788,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:57.939Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:20.543Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=lyft.com&sz=128"
     },
     {
@@ -2834,7 +2834,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:58.036Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:20.733Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=datadoghq.com&sz=128"
     },
     {
@@ -2880,7 +2880,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:58.159Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:21.038Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=datadoghq.com&sz=128"
     },
     {
@@ -2927,7 +2927,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:59.151Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:21.502Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=airbnb.com&sz=128"
     },
     {
@@ -2969,7 +2969,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:59.523Z"
+      "lastHealthCheckedAt": "2026-12-30T19:32:21.883Z"
     },
     {
       "id": "openai-compensation-programs-operations-lead-2ee86b",
@@ -3007,7 +3007,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:26:59.880Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:22.220Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=openai.com&sz=128"
     },
     {
@@ -3048,7 +3048,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:27:00.192Z"
+      "lastHealthCheckedAt": "2026-12-30T19:32:22.541Z"
     },
     {
       "id": "ramp-technical-sourcer-engineering-contract-908f23",
@@ -3088,7 +3088,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:27:00.483Z"
+      "lastHealthCheckedAt": "2026-12-30T19:32:23.090Z"
     },
     {
       "id": "datadog-director-recruiting-operations-a6ca29",
@@ -3135,7 +3135,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:27:00.582Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:23.321Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=datadoghq.com&sz=128"
     },
     {
@@ -3174,7 +3174,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:27:01.426Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:23.683Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=openai.com&sz=128"
     },
     {
@@ -3220,7 +3220,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:27:01.483Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:23.784Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=coinbase.com&sz=128"
     },
     {
@@ -3258,7 +3258,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:27:01.804Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:24.118Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=openai.com&sz=128"
     },
     {
@@ -3300,7 +3300,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:27:01.866Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:24.202Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=coinbase.com&sz=128"
     },
     {
@@ -3345,7 +3345,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:27:01.982Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:24.387Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=gitlab.com&sz=128"
     },
     {
@@ -3393,7 +3393,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:27:02.097Z"
+      "lastHealthCheckedAt": "2026-12-30T19:32:24.692Z"
     },
     {
       "id": "datadog-compensation-specialist-94b3cb",
@@ -3439,7 +3439,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:27:02.195Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:24.934Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=datadoghq.com&sz=128"
     },
     {
@@ -3487,7 +3487,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:27:02.229Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:25.192Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=datadoghq.com&sz=128"
     },
     {
@@ -3523,7 +3523,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:27:02.556Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:25.859Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=stripe.com&sz=128"
     },
     {
@@ -3566,7 +3566,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:27:03.038Z"
+      "lastHealthCheckedAt": "2026-12-30T19:32:26.223Z"
     },
     {
       "id": "datadog-recruiting-coordinator-d66e68",
@@ -3613,7 +3613,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:27:03.130Z"
+      "lastHealthCheckedAt": "2026-12-30T19:32:26.455Z"
     },
     {
       "id": "notion-payroll-analyst-americas-d2f110",
@@ -3660,7 +3660,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:27:03.493Z"
+      "lastHealthCheckedAt": "2026-12-30T19:32:26.833Z"
     },
     {
       "id": "notion-head-of-sales-recruiting-amer-a5a263",
@@ -3706,7 +3706,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:27:03.854Z"
+      "lastHealthCheckedAt": "2026-12-30T19:32:27.192Z"
     },
     {
       "id": "gusto-compensation-partner-83cf95",
@@ -3755,7 +3755,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:27:03.966Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:27.409Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=gusto.com&sz=128"
     },
     {
@@ -3801,7 +3801,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T06:27:04.057Z",
+      "lastHealthCheckedAt": "2026-12-30T19:32:27.613Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=datadoghq.com&sz=128"
     }
   ]
