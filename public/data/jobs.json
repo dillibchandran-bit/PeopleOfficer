@@ -1,7 +1,7 @@
 {
-  "lastSyncedAt": "2026-12-30T19:32:27.681Z",
-  "totalActive": 87,
-  "disclosedPayCount": 52,
+  "lastSyncedAt": "2026-12-31T06:22:17.923Z",
+  "totalActive": 88,
+  "disclosedPayCount": 53,
   "uniqueCompanies": 15,
   "jobs": [
     {
@@ -48,7 +48,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:31:58.181Z"
+      "lastHealthCheckedAt": "2026-12-31T06:21:56.574Z"
     },
     {
       "id": "gusto-benefits-care-manager-6881e3",
@@ -94,7 +94,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:31:58.537Z",
+      "lastHealthCheckedAt": "2026-12-31T06:21:56.680Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=gusto.com&sz=128"
     },
     {
@@ -136,7 +136,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:31:58.746Z",
+      "lastHealthCheckedAt": "2026-12-31T06:21:56.823Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=gusto.com&sz=128"
     },
     {
@@ -177,7 +177,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:31:58.978Z",
+      "lastHealthCheckedAt": "2026-12-31T06:21:56.937Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=gusto.com&sz=128"
     },
     {
@@ -218,7 +218,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:31:59.130Z",
+      "lastHealthCheckedAt": "2026-12-31T06:21:57.066Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=gusto.com&sz=128"
     },
     {
@@ -265,7 +265,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:31:59.484Z"
+      "lastHealthCheckedAt": "2026-12-31T06:21:57.417Z"
     },
     {
       "id": "lyft-executive-business-partner-7105bd",
@@ -310,7 +310,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:31:59.567Z",
+      "lastHealthCheckedAt": "2026-12-31T06:21:57.606Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=lyft.com&sz=128"
     },
     {
@@ -357,7 +357,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:31:59.903Z"
+      "lastHealthCheckedAt": "2026-12-31T06:21:57.982Z"
     },
     {
       "id": "coinbase-people-operations-associate-general-98110c",
@@ -403,7 +403,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:00.056Z",
+      "lastHealthCheckedAt": "2026-12-31T06:21:58.049Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=coinbase.com&sz=128"
     },
     {
@@ -442,7 +442,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:00.435Z"
+      "lastHealthCheckedAt": "2026-12-31T06:21:58.519Z"
     },
     {
       "id": "figma-hris-program-manager-integrations-d7d10a",
@@ -490,7 +490,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:00.797Z",
+      "lastHealthCheckedAt": "2026-12-31T06:21:58.720Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=figma.com&sz=128"
     },
     {
@@ -530,7 +530,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:01.499Z",
+      "lastHealthCheckedAt": "2026-12-31T06:21:58.976Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=stripe.com&sz=128"
     },
     {
@@ -576,7 +576,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:01.844Z",
+      "lastHealthCheckedAt": "2026-12-31T06:21:59.177Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=robinhood.com&sz=128"
     },
     {
@@ -622,7 +622,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:02.215Z",
+      "lastHealthCheckedAt": "2026-12-31T06:21:59.399Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=robinhood.com&sz=128"
     },
     {
@@ -661,7 +661,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:02.927Z",
+      "lastHealthCheckedAt": "2026-12-31T06:21:59.699Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=stripe.com&sz=128"
     },
     {
@@ -708,7 +708,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:03.465Z",
+      "lastHealthCheckedAt": "2026-12-31T06:21:59.973Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=robinhood.com&sz=128"
     },
     {
@@ -755,7 +755,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:03.792Z",
+      "lastHealthCheckedAt": "2026-12-31T06:22:00.146Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=figma.com&sz=128"
     },
     {
@@ -802,8 +802,55 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:04.283Z",
+      "lastHealthCheckedAt": "2026-12-31T06:22:00.271Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=gusto.com&sz=128"
+    },
+    {
+      "id": "gusto-product-marketing-lead-employee-benefi-0437cc",
+      "title": "Product Marketing Lead, Employee Benefits",
+      "company": "Gusto",
+      "companyLogo": "https://www.google.com/s2/favicons?domain=gusto.com&sz=128",
+      "companyWebsite": "https://gusto.com",
+      "fingerprint": "gusto--product-marketing-lead-employee-benefits--denver-co-hybrid-new-york-ny-hybrid-san-francisco-ca-hybrid",
+      "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
+      "city": "Denver",
+      "state": "CO",
+      "country": "US",
+      "isRemote": false,
+      "workMode": "Hybrid",
+      "applicantLocationRequirements": "US",
+      "category": "Total Rewards / Compensation & Benefits",
+      "experienceLevel": "Senior",
+      "employmentType": "FULL_TIME",
+      "salary": {
+        "min": 211000,
+        "max": 249000,
+        "currency": "USD",
+        "unit": "YEAR"
+      },
+      "salaryDisclosed": true,
+      "description": "About Gusto\n\n At Gusto, we're on a mission to grow the small business economy. We handle the hard stuff — payroll, health insurance, 401(k)s, and HR — so owners can focus on their craft and their customers. With teams in Denver, San Francisco, and New York, we support more than 500,000 small businesses nationwide and are building a workplace that reflects the people we serve.\n\n All full-time employees receive competitive base pay, benefits, and equity (RSUs) — because everyone who helps build Gusto should share in its success. Offer amounts are determined by role, level, and location. Learn more about our Total Rewards philosophy .\n\n AI is a fundamental part of how work gets done at Gusto. We expect all team members to actively engage with AI tools relevant to their role and grow their fluency as the technology evolves. AI experience requirements vary by role and will be assessed during the interview process.\n\n About the Role:\n\n We’re looking for an experienced, customer-obsessed, AI-fluent product marketing leader to set the direction for Gusto’s employee benefits growth strategy and serve as principal advisor to Product, Sales, and Growth leaders, starting with health insurance and 401(k). You’ll identify market opportunities, shape how we position and package our solutions, and build scalable go-to-market strategies that accelerate adoption.\n\n Small business owners don’t shop for benefits one product at a time.\n\n This is a strategic, hands-on role requiring deep benefits expertise, strong commercial instincts, and the ability to turn ambiguity into action.\n\n About the Team:\n\n You’ll join Gusto’s Product Marketing team as an individual contributor with no direct reports. The health insurance and 401(k) PMMs keep GTM for their own products, and Product, Sales, and Growth own their roadmaps, motions, and channels. You’ll shape their priorities with customer research, data, and a clear point of view on benefits strategy, and work with Legal and Compliance so every claim ships approved.\n\n Here’s what you’ll do day-to-day:\n\n• Identify market opportunities and customer needs. Lead customer research, competitive intelligence, and market analysis to uncover growth opportunities, using AI to accelerate research and insights. Develop actionable segments, ideal customer profiles, and jobs-to-be-done frameworks that inform product strategy, targeting, and GTM investments.\n\n• Define differentiated positioning and messaging. Build compelling value propositions and messaging that connect Gusto’s benefits offerings into one cohesive story. Translate complex products into simple, differentiated narratives that drive consideration and adoption.\n\n• Shape packaging and commercialization. Develop customer-centric packaging, pricing, and cross-sell strategies that make it easier for small businesses to adopt multiple benefits. Partner with Product, Finance, and Growth to identify the right product combinations and purchase journeys. Build the frameworks other teams run on. Define the segmentation, bundle architecture, and shared measurement model that the health insurance and 401(k) PMMs and Growth adopt.\n\n• Architect and execute GTM strategies. Lead integrated go-to-market strategies that accelerate benefits adoption. Partner across Product, Growth, Sales, and Marketing to design customer journeys, activate channels, and orchestrate execution. Enable cross-product selling. Equip Sales with positioning, playbooks, competitive insights, and enablement to shift from single-product selling to a consultative, cross-product approach.\n\n• Experiment, optimize, and scale. Partner with Growth and Product to test new positioning, packaging, and cross-sell motions. Use insights and performance data to optimize conversion and scale successful strategies.\n\n• Drive measurable business growth. Establish shared targets across adoption, attach rate, pipeline, and revenue. Measure performance, identify opportunities, and drive continuous improvement, taking accountability for GTM effectiveness and business impact. Set multi-year targets. Set multi-year benefits growth targets with Finance and Product, and align roadmap, investment, and GTM plans to them.\n\n• Lead through influence. Bring a point of view on benefits strategy into executive and roadmap discussions, align senior stakeholders around shared priorities, and build scalable processes that elevate GTM execution. Be the external voice on SMB benefits. Represent Gusto’s point of view on small business benefits with brokers, carriers, and partners.\n\n Here’s what we're looking for:\n\n• 15+ years in marketing, product management, or strategic GTM roles, including 8+ years in product marketing.\n\n• AI fluency: Demonstrated ability to use AI to accelerate insights, improve GTM effectiveness, and build scalable workflows.\n\n• 3+ years working with employee benefits products, such as health insurance or retirement; SMB experience strongly preferred. Comfort operating in complex, regulated categories; experience at a benefits platform, broker, carrier, PEO, or HR/payroll company is a plus.\n\n• Deep experience in customer research, segmentation, competitive intelligence, and translating insights into business strategy.\n\n• Proven success developing positioning, messaging, pricing, packaging, and GTM strategies, ideally for multi-product offerings.\n\n• Track record of driving measurable business outcomes across adoption, cross-sell, pipeline, or revenue. Experience executing integrated GTM strategies, building sales enablement, and optimizing growth through experimentation.\n\n• Ability to shape strategy and execute in ambiguous, 0-to-1 environments, balancing strategic thinking with hands-on execution. Exceptional cross-functional leadership and ability to influence senior stakeholders without formal authority.\n\n Compensation\n\n Our cash compensation amount for this role is targeted at $211,000 - $249,000/yr in Denver, and $249,000 - $292,000/yr for New York and San Francisco. Final offer amounts are determined by multiple factors including candidate experience and expertise and may vary from the amounts listed above.\n\n At Gusto, we don't use titles the traditional way, as a signal of rank or hierarchy. Instead, our titles describe two things at once — your craft (what you do, e.g. Engineering, Design) and your scope of ownership (what you're accountable for) — which is why you'll see something like \"Head of X\" instead of a rank word like \"Director\" that tells you neither. Because of this, the title on this posting may look different from what you'd expect based on the scope and seniority of the role, and from how similar roles are typically titled elsewhere. If you have questions about how this role compares to your current title or level, your recruiter can help translate.\n\n Gusto has physical office spaces in Denver, San Francisco, and New York City. Employees who are based in those locations will be expected to work from the office on designated days approximately 2-3 days per week (or more depending on role). The same office expectations apply to all Symmetry roles, Gusto's subsidiary, whose physical office is in Scottsdale.\n\n Note: The San Francisco office expectations encompass both the San Francisco and San Jose metro areas.\n\n When approved to work from a location other than a Gusto office, a secure, reliable, and consistent internet connection is required. This includes non-office days for hybrid employees.\n\n Reliable, consistent presence: We expect regular and predictable attendance, whether you're working in-office, hybrid, or fully remote, so that you stay closely connected to your team, customers, and stakeholders in real time and ensure colleagues and customers receive the timely support and responsiveness they deserve.\n\n Our customers come from all walks of life and so do we. We hire great people from a wide variety of backgrounds, not just because it's the right thing to do, but because it makes our company stronger. If you share our values and our enthusiasm for small businesses, you will find a home at Gusto.\n\n Gusto is proud to be an equal opportunity employer. We do not discriminate in hiring or any employment decision based on race, color, religion, national origin, age, sex (including pregnancy, childbirth, or related medical conditions), marital status, ancestry, physical or mental disability, genetic information, veteran status, gender identity or expression, sexual orientation, or other applicable legally protected characteristic. Gusto considers qualified applicants with criminal histories, consistent with applicable federal, state and local law. Gusto is also committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. We want to see our candidates perform to the best of their ability. If you require a medical or religious accommodation at any time throughout your candidate journey, please fill out this form and a member of our team will get in touch with you.\n\n Gusto takes security and protection of your personal information very seriously. Please review our Fraudulent Activity Disclaimer .\n\n Personal information collected and processed as part of your Gusto application will be subject to Gusto's Applicant Privacy Notice .",
+      "descriptionHtml": "<p><p>&nbsp;</p>\n<hr>\n<p><strong>About Gusto</strong></p>\n<p>At Gusto, we're on a mission to grow the small business economy. We handle the hard stuff — payroll, health insurance, 401(k)s, and HR — so owners can focus on their craft and their customers. With teams in Denver, San Francisco, and New York, we support more than 500,000 small businesses nationwide and are building a workplace that reflects the people we serve.</p>\n<p>All full-time employees receive competitive base pay, benefits, and equity (RSUs) — because everyone who helps build Gusto should share in its success. Offer amounts are determined by role, level, and location. Learn more about our<a href=\"https://gusto.com/about/careers/total-rewards\" target=\"_blank\" rel=\"noopener noreferrer\"> Total Rewards philosophy</a>.</p>\n<p>AI is a fundamental part of how work gets done at Gusto. We expect all team members to actively engage with AI tools relevant to their role and grow their fluency as the technology evolves. AI experience requirements vary by role and will be assessed during the interview process.</p></p><p><strong>About the Role:</strong></p>\n<p>We’re looking for an experienced, customer-obsessed, AI-fluent product marketing leader to set the direction for Gusto’s employee benefits growth strategy and serve as principal advisor to Product, Sales, and Growth leaders, starting with health insurance and 401(k). You’ll identify market opportunities, shape how we position and package our solutions, and build scalable go-to-market strategies that accelerate adoption.</p>\n<p>Small business owners don’t shop for benefits one product at a time.</p>\n<p>This is a strategic, hands-on role requiring deep benefits expertise, strong commercial instincts, and the ability to turn ambiguity into action.</p>\n<p><strong>About the Team:</strong></p>\n<p>You’ll join Gusto’s Product Marketing team as an individual contributor with no direct reports. The health insurance and 401(k) PMMs keep GTM for their own products, and Product, Sales, and Growth own their roadmaps, motions, and channels. You’ll shape their priorities with customer research, data, and a clear point of view on benefits strategy, and work with Legal and Compliance so every claim ships approved.</p>\n<p><strong>Here’s what you’ll do day-to-day:</strong></p>\n<ul>\n<li><strong>Identify market opportunities and customer needs.</strong> Lead customer research, competitive intelligence, and market analysis to uncover growth opportunities, using AI to accelerate research and insights. Develop actionable segments, ideal customer profiles, and jobs-to-be-done frameworks that inform product strategy, targeting, and GTM investments.</li>\n<li><strong>Define differentiated positioning and messaging.</strong> Build compelling value propositions and messaging that connect Gusto’s benefits offerings into one cohesive story. Translate complex products into simple, differentiated narratives that drive consideration and adoption.</li>\n<li><strong>Shape packaging and commercialization.</strong> Develop customer-centric packaging, pricing, and cross-sell strategies that make it easier for small businesses to adopt multiple benefits. Partner with Product, Finance, and Growth to identify the right product combinations and purchase journeys. <strong>Build the frameworks other teams run on.</strong> Define the segmentation, bundle architecture, and shared measurement model that the health insurance and 401(k) PMMs and Growth adopt.</li>\n<li><strong>Architect and execute GTM strategies.</strong> Lead integrated go-to-market strategies that accelerate benefits adoption. Partner across Product, Growth, Sales, and Marketing to design customer journeys, activate channels, and orchestrate execution. <strong>Enable cross-product selling.</strong> Equip Sales with positioning, playbooks, competitive insights, and enablement to shift from single-product selling to a consultative, cross-product approach.</li>\n<li><strong>Experiment, optimize, and scale.</strong> Partner with Growth and Product to test new positioning, packaging, and cross-sell motions. Use insights and performance data to optimize conversion and scale successful strategies.</li>\n<li><strong>Drive measurable business growth.</strong> Establish shared targets across adoption, attach rate, pipeline, and revenue. Measure performance, identify opportunities, and drive continuous improvement, taking accountability for GTM effectiveness and business impact. <strong>Set multi-year targets.</strong> Set multi-year benefits growth targets with Finance and Product, and align roadmap, investment, and GTM plans to them.</li>\n<li><strong>Lead through influence.</strong> Bring a point of view on benefits strategy into executive and roadmap discussions, align senior stakeholders around shared priorities, and build scalable processes that elevate GTM execution. <strong>Be the external voice on SMB benefits.</strong> Represent Gusto’s point of view on small business benefits with brokers, carriers, and partners.</li>\n</ul>\n<p><strong>Here’s what we're looking for:</strong></p>\n<ul>\n<li>15+ years in marketing, product management, or strategic GTM roles, including 8+ years in product marketing.</li>\n<li><strong>AI fluency:</strong> Demonstrated ability to use AI to accelerate insights, improve GTM effectiveness, and build scalable workflows.</li>\n<li>3+ years working with employee benefits products, such as health insurance or retirement; SMB experience strongly preferred. Comfort operating in complex, regulated categories; experience at a benefits platform, broker, carrier, PEO, or HR/payroll company is a plus.</li>\n<li>Deep experience in customer research, segmentation, competitive intelligence, and translating insights into business strategy.</li>\n<li>Proven success developing positioning, messaging, pricing, packaging, and GTM strategies, ideally for multi-product offerings.</li>\n<li>Track record of driving measurable business outcomes across adoption, cross-sell, pipeline, or revenue. Experience executing integrated GTM strategies, building sales enablement, and optimizing growth through experimentation.</li>\n<li>Ability to shape strategy and execute in ambiguous, 0-to-1 environments, balancing strategic thinking with hands-on execution. Exceptional cross-functional leadership and ability to influence senior stakeholders without formal authority.</li>\n</ul>\n<p><strong>Compensation</strong></p>\n<p>Our cash compensation amount for this role is targeted at $211,000 - $249,000/yr in Denver, and $249,000 - $292,000/yr for New York and San Francisco. Final offer amounts are determined by multiple factors including candidate experience and expertise and may vary from the amounts listed above.</p><p><hr>\n<p>At Gusto, we don't use titles the traditional way, as a signal of rank or hierarchy. Instead, our titles describe two things at once — your craft (what you do, e.g. Engineering, Design) and your scope of ownership (what you're accountable for) — which is why you'll see something like \"Head of X\" instead of a rank word like \"Director\" that tells you neither. Because of this, the title on this posting may look different from what you'd expect based on the scope and seniority of the role, and from how similar roles are typically titled elsewhere. If you have questions about how this role compares to your current title or level, your recruiter can help translate.</p>\n<hr>\n<p>Gusto has physical office spaces in Denver, San Francisco, and New York City. Employees who are based in those locations will be expected to work from the office on designated days approximately 2-3 days per week (or more depending on role). The same office expectations apply to all Symmetry roles, Gusto's subsidiary, whose physical office is in Scottsdale.</p>\n<p>Note: The San Francisco office expectations encompass both the San Francisco and San Jose metro areas.&nbsp;</p>\n<p>When approved to work from a location other than a Gusto office, a secure, reliable, and consistent internet connection is required. This includes non-office days for hybrid employees.</p>\n<p><strong>Reliable, consistent presence: </strong>We expect regular and predictable attendance, whether you're working in-office, hybrid, or fully remote, so that you stay closely connected to your team, customers, and stakeholders in real time and ensure colleagues and customers receive the timely support and responsiveness they deserve.</p>\n<hr>\n<p>Our customers come from all walks of life and so do we. We hire great people from a wide variety of backgrounds, not just because it's the right thing to do, but because it makes our company stronger. If you share our values and our enthusiasm for small businesses, you will find a home at Gusto.&nbsp;</p>\n<p>Gusto is proud to be an equal opportunity employer. We do not discriminate in hiring or any employment decision based on race, color, religion, national origin, age, sex (including pregnancy, childbirth, or related medical conditions), marital status, ancestry, physical or mental disability, genetic information, veteran status, gender identity or expression, sexual orientation, or other applicable legally protected characteristic. Gusto considers qualified applicants with criminal histories, consistent with applicable federal, state and local law. Gusto is also committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. We want to see our candidates perform to the best of their ability. If you require a medical or religious accommodation at any time throughout your candidate journey, please fill out <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSdEfl7Bp-Twz7LLlhGlha46CrxZ9Kacgakmarf3K2TbnaEgKQ/viewform\" target=\"_blank\" rel=\"noopener noreferrer\">this form</a> and a member of our team will get in touch with you.</p>\n<p>Gusto takes security and protection of your personal information very seriously. Please review our <a href=\"https://gusto.com/about/careers/fraudulent-activity-disclaimer\" target=\"_blank\" rel=\"noopener noreferrer\">Fraudulent Activity Disclaimer</a>.</p>\n<p>Personal information collected and processed as part of your Gusto application will be subject to&nbsp;<a href=\"https://gusto.com/about/careers/applicant-privacy-notice\" target=\"_blank\" rel=\"noopener noreferrer\">Gusto's Applicant Privacy Notice</a>.</p></p>",
+      "responsibilities": [],
+      "qualifications": [],
+      "skills": [
+        "Gusto",
+        "FMLA/ADA"
+      ],
+      "applyUrl": "https://job-boards.greenhouse.io/gusto/jobs/8473715",
+      "datePosted": "2026-12-10",
+      "postedAt": "2026-12-10T19:31:30.000Z",
+      "validThrough": "2027-02-08",
+      "status": "ACTIVE",
+      "source": "AUTOMATED_SYNC",
+      "atsProvider": "Greenhouse",
+      "atsVerified": true,
+      "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/gusto/jobs/8473715",
+      "featured": false,
+      "viewsCount": 0,
+      "closedReportCount": 0,
+      "healthStatus": "HEALTHY",
+      "lastHealthCheckedAt": "2026-12-31T06:22:00.406Z"
     },
     {
       "id": "cloudflare-principal-sales-compensation-stra-3f9983",
@@ -846,7 +893,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:04.665Z",
+      "lastHealthCheckedAt": "2026-12-31T06:22:00.647Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=cloudflare.com&sz=128"
     },
     {
@@ -894,7 +941,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:05.266Z"
+      "lastHealthCheckedAt": "2026-12-31T06:22:00.808Z"
     },
     {
       "id": "robinhood-data-solutions-analytics-senior-an-b93fde",
@@ -940,7 +987,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:05.812Z",
+      "lastHealthCheckedAt": "2026-12-31T06:22:00.979Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=robinhood.com&sz=128"
     },
     {
@@ -987,7 +1034,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:06.174Z",
+      "lastHealthCheckedAt": "2026-12-31T06:22:01.150Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=robinhood.com&sz=128"
     },
     {
@@ -1028,7 +1075,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:06.518Z"
+      "lastHealthCheckedAt": "2026-12-31T06:22:01.458Z"
     },
     {
       "id": "openai-senior-labour-relations-partner-18cfcc",
@@ -1066,7 +1113,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:06.823Z",
+      "lastHealthCheckedAt": "2026-12-31T06:22:01.791Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=openai.com&sz=128"
     },
     {
@@ -1107,7 +1154,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:07.506Z"
+      "lastHealthCheckedAt": "2026-12-31T06:22:02.083Z"
     },
     {
       "id": "openai-senior-employee-relations-partner-af75ab",
@@ -1146,7 +1193,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:07.755Z",
+      "lastHealthCheckedAt": "2026-12-31T06:22:02.375Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=openai.com&sz=128"
     },
     {
@@ -1184,7 +1231,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:08.394Z",
+      "lastHealthCheckedAt": "2026-12-31T06:22:02.697Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=stripe.com&sz=128"
     },
     {
@@ -1232,7 +1279,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:08.476Z",
+      "lastHealthCheckedAt": "2026-12-31T06:22:02.968Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=lyft.com&sz=128"
     },
     {
@@ -1274,7 +1321,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:08.652Z"
+      "lastHealthCheckedAt": "2026-12-31T06:22:03.092Z"
     },
     {
       "id": "stripe-people-process-optimization-specialis-f4f9a5",
@@ -1310,7 +1357,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:09.355Z",
+      "lastHealthCheckedAt": "2026-12-31T06:22:03.410Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=stripe.com&sz=128"
     },
     {
@@ -1352,7 +1399,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:09.561Z",
+      "lastHealthCheckedAt": "2026-12-31T06:22:03.527Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=gusto.com&sz=128"
     },
     {
@@ -1394,7 +1441,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:10.356Z",
+      "lastHealthCheckedAt": "2026-12-31T06:22:03.883Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=dropbox.com&sz=128"
     },
     {
@@ -1433,7 +1480,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:10.727Z"
+      "lastHealthCheckedAt": "2026-12-31T06:22:04.294Z"
     },
     {
       "id": "gitlab-senior-recruiter-security-bde119",
@@ -1477,7 +1524,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:10.936Z",
+      "lastHealthCheckedAt": "2026-12-31T06:22:04.411Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=gitlab.com&sz=128"
     },
     {
@@ -1522,7 +1569,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:11.116Z",
+      "lastHealthCheckedAt": "2026-12-31T06:22:04.527Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=gitlab.com&sz=128"
     },
     {
@@ -1564,7 +1611,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:11.420Z"
+      "lastHealthCheckedAt": "2026-12-31T06:22:04.924Z"
     },
     {
       "id": "gitlab-principal-executive-recruiter-r-d-ffc2d5",
@@ -1608,7 +1655,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:11.611Z",
+      "lastHealthCheckedAt": "2026-12-31T06:22:05.045Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=gitlab.com&sz=128"
     },
     {
@@ -1653,7 +1700,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:11.805Z",
+      "lastHealthCheckedAt": "2026-12-31T06:22:05.168Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=gitlab.com&sz=128"
     },
     {
@@ -1691,7 +1738,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:12.529Z",
+      "lastHealthCheckedAt": "2026-12-31T06:22:05.474Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=stripe.com&sz=128"
     },
     {
@@ -1729,7 +1776,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:13.180Z",
+      "lastHealthCheckedAt": "2026-12-31T06:22:05.774Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=stripe.com&sz=128"
     },
     {
@@ -1775,7 +1822,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:13.257Z",
+      "lastHealthCheckedAt": "2026-12-31T06:22:05.982Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=lyft.com&sz=128"
     },
     {
@@ -1820,7 +1867,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:13.441Z",
+      "lastHealthCheckedAt": "2026-12-31T06:22:06.124Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=gitlab.com&sz=128"
     },
     {
@@ -1864,7 +1911,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:13.520Z",
+      "lastHealthCheckedAt": "2026-12-31T06:22:06.313Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=lyft.com&sz=128"
     },
     {
@@ -1906,7 +1953,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:13.795Z",
+      "lastHealthCheckedAt": "2026-12-31T06:22:06.444Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=gusto.com&sz=128"
     },
     {
@@ -1953,7 +2000,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:14.377Z",
+      "lastHealthCheckedAt": "2026-12-31T06:22:06.748Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=robinhood.com&sz=128"
     },
     {
@@ -2000,7 +2047,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:14.646Z",
+      "lastHealthCheckedAt": "2026-12-31T06:22:06.894Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=figma.com&sz=128"
     },
     {
@@ -2047,7 +2094,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:15.007Z"
+      "lastHealthCheckedAt": "2026-12-31T06:22:07.241Z"
     },
     {
       "id": "openai-program-manager-m-a-recruiting-people-578a12",
@@ -2087,7 +2134,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:15.740Z"
+      "lastHealthCheckedAt": "2026-12-31T06:22:07.578Z"
     },
     {
       "id": "ramp-senior-brand-design-recruiter-8c9f95",
@@ -2125,7 +2172,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:16.015Z"
+      "lastHealthCheckedAt": "2026-12-31T06:22:07.947Z"
     },
     {
       "id": "ramp-recruiting-coordinator-temporary-full-t-f8c5d7",
@@ -2165,7 +2212,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:16.749Z"
+      "lastHealthCheckedAt": "2026-12-31T06:22:08.293Z"
     },
     {
       "id": "stripe-recruiting-scheduler-9c705b",
@@ -2200,7 +2247,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:17.406Z",
+      "lastHealthCheckedAt": "2026-12-31T06:22:08.589Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=stripe.com&sz=128"
     },
     {
@@ -2245,7 +2292,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:17.589Z",
+      "lastHealthCheckedAt": "2026-12-31T06:22:08.721Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=gitlab.com&sz=128"
     },
     {
@@ -2292,7 +2339,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:17.856Z",
+      "lastHealthCheckedAt": "2026-12-31T06:22:08.866Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=figma.com&sz=128"
     },
     {
@@ -2338,7 +2385,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:18.181Z",
+      "lastHealthCheckedAt": "2026-12-31T06:22:09.068Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=robinhood.com&sz=128"
     },
     {
@@ -2385,7 +2432,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:18.477Z",
+      "lastHealthCheckedAt": "2026-12-31T06:22:09.179Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=datadoghq.com&sz=128"
     },
     {
@@ -2424,7 +2471,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:18.564Z"
+      "lastHealthCheckedAt": "2026-12-31T06:22:09.618Z"
     },
     {
       "id": "plaid-people-operations-manager-74ce8d",
@@ -2465,7 +2512,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:18.952Z"
+      "lastHealthCheckedAt": "2026-12-31T06:22:10.161Z"
     },
     {
       "id": "notion-executive-operations-partner-epd-exec-c2a84a",
@@ -2510,7 +2557,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:19.048Z"
+      "lastHealthCheckedAt": "2026-12-31T06:22:10.480Z"
     },
     {
       "id": "gitlab-manager-sales-recruiting-amer-f9641b",
@@ -2553,7 +2600,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:19.231Z",
+      "lastHealthCheckedAt": "2026-12-31T06:22:10.620Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=gitlab.com&sz=128"
     },
     {
@@ -2602,7 +2649,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:19.505Z",
+      "lastHealthCheckedAt": "2026-12-31T06:22:10.727Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=datadoghq.com&sz=128"
     },
     {
@@ -2655,7 +2702,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:19.838Z",
+      "lastHealthCheckedAt": "2026-12-31T06:22:11.015Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=robinhood.com&sz=128"
     },
     {
@@ -2697,7 +2744,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:20.107Z"
+      "lastHealthCheckedAt": "2026-12-31T06:22:11.371Z"
     },
     {
       "id": "notion-business-recruiter-foundation-g-a-31aa3d",
@@ -2742,7 +2789,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:20.454Z"
+      "lastHealthCheckedAt": "2026-12-31T06:22:11.781Z"
     },
     {
       "id": "lyft-senior-payroll-accountant-3a7337",
@@ -2788,7 +2835,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:20.543Z",
+      "lastHealthCheckedAt": "2026-12-31T06:22:11.974Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=lyft.com&sz=128"
     },
     {
@@ -2834,7 +2881,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:20.733Z",
+      "lastHealthCheckedAt": "2026-12-31T06:22:12.008Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=datadoghq.com&sz=128"
     },
     {
@@ -2880,7 +2927,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:21.038Z",
+      "lastHealthCheckedAt": "2026-12-31T06:22:12.104Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=datadoghq.com&sz=128"
     },
     {
@@ -2927,7 +2974,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:21.502Z",
+      "lastHealthCheckedAt": "2026-12-31T06:22:13.072Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=airbnb.com&sz=128"
     },
     {
@@ -2969,7 +3016,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:21.883Z"
+      "lastHealthCheckedAt": "2026-12-31T06:22:13.404Z"
     },
     {
       "id": "openai-compensation-programs-operations-lead-2ee86b",
@@ -3007,7 +3054,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:22.220Z",
+      "lastHealthCheckedAt": "2026-12-31T06:22:13.767Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=openai.com&sz=128"
     },
     {
@@ -3048,7 +3095,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:22.541Z"
+      "lastHealthCheckedAt": "2026-12-31T06:22:14.083Z"
     },
     {
       "id": "ramp-technical-sourcer-engineering-contract-908f23",
@@ -3088,7 +3135,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:23.090Z"
+      "lastHealthCheckedAt": "2026-12-31T06:22:14.403Z"
     },
     {
       "id": "datadog-director-recruiting-operations-a6ca29",
@@ -3135,7 +3182,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:23.321Z",
+      "lastHealthCheckedAt": "2026-12-31T06:22:14.510Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=datadoghq.com&sz=128"
     },
     {
@@ -3174,7 +3221,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:23.683Z",
+      "lastHealthCheckedAt": "2026-12-31T06:22:14.857Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=openai.com&sz=128"
     },
     {
@@ -3220,7 +3267,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:23.784Z",
+      "lastHealthCheckedAt": "2026-12-31T06:22:14.920Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=coinbase.com&sz=128"
     },
     {
@@ -3258,7 +3305,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:24.118Z",
+      "lastHealthCheckedAt": "2026-12-31T06:22:15.303Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=openai.com&sz=128"
     },
     {
@@ -3300,7 +3347,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:24.202Z",
+      "lastHealthCheckedAt": "2026-12-31T06:22:15.364Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=coinbase.com&sz=128"
     },
     {
@@ -3345,7 +3392,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:24.387Z",
+      "lastHealthCheckedAt": "2026-12-31T06:22:15.572Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=gitlab.com&sz=128"
     },
     {
@@ -3393,7 +3440,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:24.692Z"
+      "lastHealthCheckedAt": "2026-12-31T06:22:16.027Z"
     },
     {
       "id": "datadog-compensation-specialist-94b3cb",
@@ -3439,7 +3486,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:24.934Z",
+      "lastHealthCheckedAt": "2026-12-31T06:22:16.139Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=datadoghq.com&sz=128"
     },
     {
@@ -3487,7 +3534,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:25.192Z",
+      "lastHealthCheckedAt": "2026-12-31T06:22:16.239Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=datadoghq.com&sz=128"
     },
     {
@@ -3523,7 +3570,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:25.859Z",
+      "lastHealthCheckedAt": "2026-12-31T06:22:16.566Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=stripe.com&sz=128"
     },
     {
@@ -3566,7 +3613,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:26.223Z"
+      "lastHealthCheckedAt": "2026-12-31T06:22:16.941Z"
     },
     {
       "id": "datadog-recruiting-coordinator-d66e68",
@@ -3613,7 +3660,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:26.455Z"
+      "lastHealthCheckedAt": "2026-12-31T06:22:17.049Z"
     },
     {
       "id": "notion-payroll-analyst-americas-d2f110",
@@ -3660,7 +3707,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:26.833Z"
+      "lastHealthCheckedAt": "2026-12-31T06:22:17.377Z"
     },
     {
       "id": "notion-head-of-sales-recruiting-amer-a5a263",
@@ -3706,7 +3753,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:27.192Z"
+      "lastHealthCheckedAt": "2026-12-31T06:22:17.707Z"
     },
     {
       "id": "gusto-compensation-partner-83cf95",
@@ -3755,7 +3802,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:27.409Z",
+      "lastHealthCheckedAt": "2026-12-31T06:22:17.830Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=gusto.com&sz=128"
     },
     {
@@ -3801,7 +3848,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-30T19:32:27.613Z",
+      "lastHealthCheckedAt": "2026-12-31T06:22:17.869Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=datadoghq.com&sz=128"
     }
   ]

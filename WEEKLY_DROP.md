@@ -1,6 +1,6 @@
-# PeopleOfficer Weekly US HR Job Drop (2026-12-30)
+# PeopleOfficer Weekly US HR Job Drop (2026-12-31)
 
-Active US HR Openings: **87** | Unique Employers: **15** | Disclosed Pay: **52**
+Active US HR Openings: **88** | Unique Employers: **15** | Disclosed Pay: **53**
 
 Browse all roles: https://peopleofficer.com/jobs
 
@@ -24,10 +24,10 @@ Browse all roles: https://peopleofficer.com/jobs
 - **Manager, Global Mobility & Immigration** — Robinhood (Chicago, IL; Menlo Park, CA; New York, NY · On-site · $153,000–$180,000/yr) — [View Role](https://peopleofficer.com/job/robinhood-manager-global-mobility-immigratio-377f3f)
 - **L&D & Onboarding Partner** — Figma (San Francisco, CA · On-site · $105,000–$221,000/yr) — [View Role](https://peopleofficer.com/job/figma-l-d-onboarding-partner-b8e26c)
 - **Product Marketing Lead, Employee Benefits** — Gusto (Denver, CO - Hybrid; New York, NY - Hybrid · Hybrid · $211,000–$249,000/yr) — [View Role](https://peopleofficer.com/job/gusto-product-marketing-lead-employee-benefi-0437cc)
+- **Product Marketing Lead, Employee Benefits** — Gusto (Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid · Hybrid · $211,000–$249,000/yr) — [View Role](https://peopleofficer.com/job/gusto-product-marketing-lead-employee-benefi-0437cc)
 - **Principal Sales Compensation & Strategy Manager** — Cloudflare (Remote · Remote · $184,000–$253,000/yr) — [View Role](https://peopleofficer.com/job/cloudflare-principal-sales-compensation-stra-3f9983)
 - **Strategy and Operations Manager** — Robinhood (New York, NY · On-site · $242,299–$278,643/yr) — [View Role](https://peopleofficer.com/job/robinhood-strategy-and-operations-manager-14b408)
 - **Data Solutions & Analytics Senior Analyst** — Robinhood (Westlake, TX · On-site · $146,515–$168,492/yr) — [View Role](https://peopleofficer.com/job/robinhood-data-solutions-analytics-senior-an-b93fde)
 - **Senior Credit Business Analyst** — Robinhood (Menlo Park, CA · On-site · $162,926–$187,364/yr) — [View Role](https://peopleofficer.com/job/robinhood-senior-credit-business-analyst-9a942a)
 - **Office Manager, SF** — Ramp (San Francisco, CA · On-site) — [View Role](https://peopleofficer.com/job/ramp-office-manager-sf-87b54f)
 - **Senior Labour Relations Partner** — OpenAI (London, UK (Remote) · Remote) — [View Role](https://peopleofficer.com/job/openai-senior-labour-relations-partner-18cfcc)
-- **Senior Employment Investigations Partner** — OpenAI (London, UK (Remote) · Remote) — [View Role](https://peopleofficer.com/job/openai-senior-employment-investigations-part-6d5007)
