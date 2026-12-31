@@ -1,7 +1,7 @@
 {
-  "lastSyncedAt": "2026-12-31T06:22:17.923Z",
-  "totalActive": 88,
-  "disclosedPayCount": 53,
+  "lastSyncedAt": "2026-12-31T19:51:07.072Z",
+  "totalActive": 87,
+  "disclosedPayCount": 52,
   "uniqueCompanies": 15,
   "jobs": [
     {
@@ -48,7 +48,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:21:56.574Z"
+      "lastHealthCheckedAt": "2026-12-31T19:50:40.249Z"
     },
     {
       "id": "gusto-benefits-care-manager-6881e3",
@@ -94,7 +94,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:21:56.680Z",
+      "lastHealthCheckedAt": "2026-12-31T19:50:40.510Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=gusto.com&sz=128"
     },
     {
@@ -136,7 +136,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:21:56.823Z",
+      "lastHealthCheckedAt": "2026-12-31T19:50:40.727Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=gusto.com&sz=128"
     },
     {
@@ -177,7 +177,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:21:56.937Z",
+      "lastHealthCheckedAt": "2026-12-31T19:50:40.941Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=gusto.com&sz=128"
     },
     {
@@ -218,7 +218,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:21:57.066Z",
+      "lastHealthCheckedAt": "2026-12-31T19:50:41.115Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=gusto.com&sz=128"
     },
     {
@@ -265,7 +265,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:21:57.417Z"
+      "lastHealthCheckedAt": "2026-12-31T19:50:41.453Z"
     },
     {
       "id": "lyft-executive-business-partner-7105bd",
@@ -310,7 +310,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:21:57.606Z",
+      "lastHealthCheckedAt": "2026-12-31T19:50:41.531Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=lyft.com&sz=128"
     },
     {
@@ -357,7 +357,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:21:57.982Z"
+      "lastHealthCheckedAt": "2026-12-31T19:50:41.870Z"
     },
     {
       "id": "coinbase-people-operations-associate-general-98110c",
@@ -403,7 +403,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:21:58.049Z",
+      "lastHealthCheckedAt": "2026-12-31T19:50:41.977Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=coinbase.com&sz=128"
     },
     {
@@ -442,7 +442,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:21:58.519Z"
+      "lastHealthCheckedAt": "2026-12-31T19:50:42.477Z"
     },
     {
       "id": "figma-hris-program-manager-integrations-d7d10a",
@@ -490,7 +490,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:21:58.720Z",
+      "lastHealthCheckedAt": "2026-12-31T19:50:42.735Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=figma.com&sz=128"
     },
     {
@@ -530,7 +530,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:21:58.976Z",
+      "lastHealthCheckedAt": "2026-12-31T19:50:43.404Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=stripe.com&sz=128"
     },
     {
@@ -576,7 +576,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:21:59.177Z",
+      "lastHealthCheckedAt": "2026-12-31T19:50:43.718Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=robinhood.com&sz=128"
     },
     {
@@ -622,7 +622,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:21:59.399Z",
+      "lastHealthCheckedAt": "2026-12-31T19:50:44.079Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=robinhood.com&sz=128"
     },
     {
@@ -661,7 +661,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:21:59.699Z",
+      "lastHealthCheckedAt": "2026-12-31T19:50:44.995Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=stripe.com&sz=128"
     },
     {
@@ -708,7 +708,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:21:59.973Z",
+      "lastHealthCheckedAt": "2026-12-31T19:50:45.336Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=robinhood.com&sz=128"
     },
     {
@@ -755,7 +755,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:00.146Z",
+      "lastHealthCheckedAt": "2026-12-31T19:50:45.656Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=figma.com&sz=128"
     },
     {
@@ -802,7 +802,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:00.271Z",
+      "lastHealthCheckedAt": "2026-12-31T19:50:45.799Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=gusto.com&sz=128"
     },
     {
@@ -850,7 +850,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:00.406Z"
+      "lastHealthCheckedAt": "2026-12-31T19:50:46.001Z"
     },
     {
       "id": "cloudflare-principal-sales-compensation-stra-3f9983",
@@ -893,7 +893,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:00.647Z",
+      "lastHealthCheckedAt": "2026-12-31T19:50:46.308Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=cloudflare.com&sz=128"
     },
     {
@@ -941,7 +941,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:00.808Z"
+      "lastHealthCheckedAt": "2026-12-31T19:50:46.548Z"
     },
     {
       "id": "robinhood-data-solutions-analytics-senior-an-b93fde",
@@ -987,7 +987,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:00.979Z",
+      "lastHealthCheckedAt": "2026-12-31T19:50:46.836Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=robinhood.com&sz=128"
     },
     {
@@ -1034,7 +1034,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:01.150Z",
+      "lastHealthCheckedAt": "2026-12-31T19:50:47.065Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=robinhood.com&sz=128"
     },
     {
@@ -1075,7 +1075,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:01.458Z"
+      "lastHealthCheckedAt": "2026-12-31T19:50:47.363Z"
     },
     {
       "id": "openai-senior-labour-relations-partner-18cfcc",
@@ -1113,7 +1113,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:01.791Z",
+      "lastHealthCheckedAt": "2026-12-31T19:50:47.668Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=openai.com&sz=128"
     },
     {
@@ -1154,7 +1154,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:02.083Z"
+      "lastHealthCheckedAt": "2026-12-31T19:50:47.938Z"
     },
     {
       "id": "openai-senior-employee-relations-partner-af75ab",
@@ -1193,7 +1193,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:02.375Z",
+      "lastHealthCheckedAt": "2026-12-31T19:50:48.201Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=openai.com&sz=128"
     },
     {
@@ -1231,7 +1231,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:02.697Z",
+      "lastHealthCheckedAt": "2026-12-31T19:50:48.932Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=stripe.com&sz=128"
     },
     {
@@ -1279,7 +1279,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:02.968Z",
+      "lastHealthCheckedAt": "2026-12-31T19:50:49.000Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=lyft.com&sz=128"
     },
     {
@@ -1321,7 +1321,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:03.092Z"
+      "lastHealthCheckedAt": "2026-12-31T19:50:49.159Z"
     },
     {
       "id": "stripe-people-process-optimization-specialis-f4f9a5",
@@ -1357,7 +1357,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:03.410Z",
+      "lastHealthCheckedAt": "2026-12-31T19:50:49.883Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=stripe.com&sz=128"
     },
     {
@@ -1399,7 +1399,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:03.527Z",
+      "lastHealthCheckedAt": "2026-12-31T19:50:50.039Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=gusto.com&sz=128"
     },
     {
@@ -1441,7 +1441,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:03.883Z",
+      "lastHealthCheckedAt": "2026-12-31T19:50:50.758Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=dropbox.com&sz=128"
     },
     {
@@ -1480,7 +1480,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:04.294Z"
+      "lastHealthCheckedAt": "2026-12-31T19:50:51.101Z"
     },
     {
       "id": "gitlab-senior-recruiter-security-bde119",
@@ -1524,7 +1524,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:04.411Z",
+      "lastHealthCheckedAt": "2026-12-31T19:50:51.260Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=gitlab.com&sz=128"
     },
     {
@@ -1569,7 +1569,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:04.527Z",
+      "lastHealthCheckedAt": "2026-12-31T19:50:51.416Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=gitlab.com&sz=128"
     },
     {
@@ -1611,7 +1611,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:04.924Z"
+      "lastHealthCheckedAt": "2026-12-31T19:50:52.240Z"
     },
     {
       "id": "gitlab-principal-executive-recruiter-r-d-ffc2d5",
@@ -1655,7 +1655,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:05.045Z",
+      "lastHealthCheckedAt": "2026-12-31T19:50:52.456Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=gitlab.com&sz=128"
     },
     {
@@ -1700,7 +1700,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:05.168Z",
+      "lastHealthCheckedAt": "2026-12-31T19:50:52.593Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=gitlab.com&sz=128"
     },
     {
@@ -1738,7 +1738,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:05.474Z",
+      "lastHealthCheckedAt": "2026-12-31T19:50:53.289Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=stripe.com&sz=128"
     },
     {
@@ -1776,7 +1776,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:05.774Z",
+      "lastHealthCheckedAt": "2026-12-31T19:50:54.051Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=stripe.com&sz=128"
     },
     {
@@ -1822,7 +1822,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:05.982Z",
+      "lastHealthCheckedAt": "2026-12-31T19:50:54.128Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=lyft.com&sz=128"
     },
     {
@@ -1867,7 +1867,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:06.124Z",
+      "lastHealthCheckedAt": "2026-12-31T19:50:54.320Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=gitlab.com&sz=128"
     },
     {
@@ -1911,7 +1911,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:06.313Z",
+      "lastHealthCheckedAt": "2026-12-31T19:50:54.385Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=lyft.com&sz=128"
     },
     {
@@ -1953,7 +1953,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:06.444Z",
+      "lastHealthCheckedAt": "2026-12-31T19:50:54.637Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=gusto.com&sz=128"
     },
     {
@@ -2000,7 +2000,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:06.748Z",
+      "lastHealthCheckedAt": "2026-12-31T19:50:55.161Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=robinhood.com&sz=128"
     },
     {
@@ -2047,7 +2047,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:06.894Z",
+      "lastHealthCheckedAt": "2026-12-31T19:50:55.402Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=figma.com&sz=128"
     },
     {
@@ -2094,7 +2094,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:07.241Z"
+      "lastHealthCheckedAt": "2026-12-31T19:50:55.740Z"
     },
     {
       "id": "openai-program-manager-m-a-recruiting-people-578a12",
@@ -2134,7 +2134,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:07.578Z"
+      "lastHealthCheckedAt": "2026-12-31T19:50:56.205Z"
     },
     {
       "id": "ramp-senior-brand-design-recruiter-8c9f95",
@@ -2172,7 +2172,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:07.947Z"
+      "lastHealthCheckedAt": "2026-12-31T19:50:56.532Z"
     },
     {
       "id": "ramp-recruiting-coordinator-temporary-full-t-f8c5d7",
@@ -2212,7 +2212,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:08.293Z"
+      "lastHealthCheckedAt": "2026-12-31T19:50:56.832Z"
     },
     {
       "id": "stripe-recruiting-scheduler-9c705b",
@@ -2247,7 +2247,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:08.589Z",
+      "lastHealthCheckedAt": "2026-12-31T19:50:57.405Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=stripe.com&sz=128"
     },
     {
@@ -2292,7 +2292,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:08.721Z",
+      "lastHealthCheckedAt": "2026-12-31T19:50:57.599Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=gitlab.com&sz=128"
     },
     {
@@ -2339,7 +2339,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:08.866Z",
+      "lastHealthCheckedAt": "2026-12-31T19:50:57.832Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=figma.com&sz=128"
     },
     {
@@ -2385,7 +2385,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:09.068Z",
+      "lastHealthCheckedAt": "2026-12-31T19:50:58.154Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=robinhood.com&sz=128"
     },
     {
@@ -2432,7 +2432,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:09.179Z",
+      "lastHealthCheckedAt": "2026-12-31T19:50:58.336Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=datadoghq.com&sz=128"
     },
     {
@@ -2471,7 +2471,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:09.618Z"
+      "lastHealthCheckedAt": "2026-12-31T19:50:58.683Z"
     },
     {
       "id": "plaid-people-operations-manager-74ce8d",
@@ -2512,7 +2512,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:10.161Z"
+      "lastHealthCheckedAt": "2026-12-31T19:50:59.190Z"
     },
     {
       "id": "notion-executive-operations-partner-epd-exec-c2a84a",
@@ -2557,7 +2557,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:10.480Z"
+      "lastHealthCheckedAt": "2026-12-31T19:50:59.610Z"
     },
     {
       "id": "gitlab-manager-sales-recruiting-amer-f9641b",
@@ -2600,7 +2600,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:10.620Z",
+      "lastHealthCheckedAt": "2026-12-31T19:50:59.837Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=gitlab.com&sz=128"
     },
     {
@@ -2649,7 +2649,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:10.727Z",
+      "lastHealthCheckedAt": "2026-12-31T19:50:59.993Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=datadoghq.com&sz=128"
     },
     {
@@ -2702,7 +2702,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:11.015Z",
+      "lastHealthCheckedAt": "2026-12-31T19:51:00.366Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=robinhood.com&sz=128"
     },
     {
@@ -2744,7 +2744,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:11.371Z"
+      "lastHealthCheckedAt": "2026-12-31T19:51:00.694Z"
     },
     {
       "id": "notion-business-recruiter-foundation-g-a-31aa3d",
@@ -2789,7 +2789,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:11.781Z"
+      "lastHealthCheckedAt": "2026-12-31T19:51:01.039Z"
     },
     {
       "id": "lyft-senior-payroll-accountant-3a7337",
@@ -2835,7 +2835,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:11.974Z",
+      "lastHealthCheckedAt": "2026-12-31T19:51:01.109Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=lyft.com&sz=128"
     },
     {
@@ -2881,7 +2881,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:12.008Z",
+      "lastHealthCheckedAt": "2026-12-31T19:51:01.326Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=datadoghq.com&sz=128"
     },
     {
@@ -2927,7 +2927,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:12.104Z",
+      "lastHealthCheckedAt": "2026-12-31T19:51:01.486Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=datadoghq.com&sz=128"
     },
     {
@@ -2974,7 +2974,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:13.072Z",
+      "lastHealthCheckedAt": "2026-12-31T19:51:02.126Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=airbnb.com&sz=128"
     },
     {
@@ -3016,7 +3016,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:13.404Z"
+      "lastHealthCheckedAt": "2026-12-31T19:51:02.483Z"
     },
     {
       "id": "openai-compensation-programs-operations-lead-2ee86b",
@@ -3054,7 +3054,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:13.767Z",
+      "lastHealthCheckedAt": "2026-12-31T19:51:02.839Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=openai.com&sz=128"
     },
     {
@@ -3095,7 +3095,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:14.083Z"
+      "lastHealthCheckedAt": "2026-12-31T19:51:03.125Z"
     },
     {
       "id": "ramp-technical-sourcer-engineering-contract-908f23",
@@ -3135,7 +3135,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:14.403Z"
+      "lastHealthCheckedAt": "2026-12-31T19:51:03.412Z"
     },
     {
       "id": "datadog-director-recruiting-operations-a6ca29",
@@ -3182,7 +3182,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:14.510Z",
+      "lastHealthCheckedAt": "2026-12-31T19:51:03.522Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=datadoghq.com&sz=128"
     },
     {
@@ -3221,7 +3221,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:14.857Z",
+      "lastHealthCheckedAt": "2026-12-31T19:51:03.866Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=openai.com&sz=128"
     },
     {
@@ -3267,7 +3267,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:14.920Z",
+      "lastHealthCheckedAt": "2026-12-31T19:51:03.936Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=coinbase.com&sz=128"
     },
     {
@@ -3305,7 +3305,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:15.303Z",
+      "lastHealthCheckedAt": "2026-12-31T19:51:04.250Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=openai.com&sz=128"
     },
     {
@@ -3347,7 +3347,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:15.364Z",
+      "lastHealthCheckedAt": "2026-12-31T19:51:04.329Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=coinbase.com&sz=128"
     },
     {
@@ -3392,7 +3392,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:15.572Z",
+      "lastHealthCheckedAt": "2026-12-31T19:51:04.526Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=gitlab.com&sz=128"
     },
     {
@@ -3440,7 +3440,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:16.027Z"
+      "lastHealthCheckedAt": "2026-12-31T19:51:04.894Z"
     },
     {
       "id": "datadog-compensation-specialist-94b3cb",
@@ -3486,7 +3486,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:16.139Z",
+      "lastHealthCheckedAt": "2026-12-31T19:51:05.061Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=datadoghq.com&sz=128"
     },
     {
@@ -3534,7 +3534,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:16.239Z",
+      "lastHealthCheckedAt": "2026-12-31T19:51:05.204Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=datadoghq.com&sz=128"
     },
     {
@@ -3570,7 +3570,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:16.566Z",
+      "lastHealthCheckedAt": "2026-12-31T19:51:05.874Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=stripe.com&sz=128"
     },
     {
@@ -3613,7 +3613,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:16.941Z"
+      "lastHealthCheckedAt": "2026-12-31T19:51:06.209Z"
     },
     {
       "id": "datadog-recruiting-coordinator-d66e68",
@@ -3660,7 +3660,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:17.049Z"
+      "lastHealthCheckedAt": "2026-12-31T19:51:06.363Z"
     },
     {
       "id": "notion-payroll-analyst-americas-d2f110",
@@ -3707,53 +3707,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:17.377Z"
-    },
-    {
-      "id": "notion-head-of-sales-recruiting-amer-a5a263",
-      "title": "Head of Sales Recruiting, AMER",
-      "company": "Notion",
-      "companyLogo": "https://www.google.com/s2/favicons?domain=notion.so&sz=128",
-      "companyWebsite": "https://www.notion.so",
-      "fingerprint": "notion--head-of-sales-recruiting-amer--san-francisco-california-remote",
-      "location": "San Francisco, California (Remote)",
-      "state": "CA",
-      "country": "US",
-      "isRemote": true,
-      "workMode": "Remote",
-      "applicantLocationRequirements": "CA",
-      "category": "Other HR",
-      "experienceLevel": "Director / VP",
-      "employmentType": "FULL_TIME",
-      "salary": {
-        "min": 225000,
-        "max": 275000,
-        "currency": "USD",
-        "unit": "YEAR"
-      },
-      "salaryDisclosed": true,
-      "description": "WHO WE ARE\n\nNotion is the collaborative AI workspace where teams and agents think together https://www.youtube.com/watch?v=vkpYpWfEK5s. We're building one place where your knowledge, projects, meetings, and AI tools live side by side, so work is faster, clearer, and less fragmented. Millions of individuals, small teams, and large companies run their work on Notion.\n\n\n\nNotinos (our employees) are customer zero in bringing this future of work to life. We care about craft, building things that last, and the belief that great work is still fundamentally human. Our goal isn’t to ship the next feature. Each and every team of Notinos is working to set the standard for how humans work together in the AI era. From building a business’s system of record to making and managing AI agents to automating away the busy work, we care deeply about giving our customers more time for their life’s work.\n\n\n\n\nABOUT THE ROLE:\n\nWe are seeking an experienced sales recruiting leader to drive recruiting efforts across the Americas (AMER). This leadership role will be responsible for building high-caliber sales teams across Solutions Consultants, Outcomes Architects, Business Development Representatives, and field leadership roles. The ideal candidate will bring deep expertise in sales recruiting and a proven track record of pairing strong people leadership with the operational rigor required to deliver aggressive hiring plans. This person will stay close to headcount and pipeline data and work closely with sales leadership to keep hiring targets on track.\n\n \n\nThis role can be based in either San Francisco or New York City. We work from our offices on Mondays, Tuesdays and Thursdays (our Anchor Days) because we do our best thinking and building together in person. We’re looking for someone who’s excited to work alongside the team during those days. \n\n\n\n\nWHAT YOU'LL ACHIEVE:\n\n - Own AMER hiring strategy: Shape and execute the AMER Sales hiring strategy through headcount forecasting, pipeline analysis, and recruiting capacity planning, with clear accountability for delivering against ambitious growth targets\n\n - Protect talent density: Partner with AMER Sales leaders to define exceptional talent profiles, calibrate hiring teams on evidence-based assessment, and ensure every hire raises the bar.\n\n - Influence business strategy: Serve as the hiring subject matter expert and trusted advisor to the GM of AMER Sales and broader Sales leadership team, using talent, market, and recruiting insights to shape business decisions, workforce plans, and hiring priorities.\n\n - Team leadership: Build and lead a high-performing team of sales recruiters, hiring exceptional talent and providing clear direction, coaching, and development.\n\n - Drive operational rigor: Establish a consistent weekly operating rhythm to review headcount, pipeline health, recruiter capacity, risks, and progress against hiring targets, taking action when plans are off track\n\n - Talent pipeline development: Build and maintain robust talent pipelines for current and future hiring needs across all sales disciplines\n\n - Shape decisions through data: Leverage headcount, pipeline, market, and recruiting performance data to generate insights, influence business decisions, and shape workforce and hiring strategy.\n\n - Employer branding: Collaborate with marketing and talent brand teams to strengthen our employer value proposition in the sales community\n\n\n\n\nSKILLS YOU'LL NEED TO BRING: \n\n - 7+ years of recruiting leadership experience with a focus on sales and GTM roles\n\n - Proven track record of building and scaling sales organizations in high-growth environments\n\n - Strong leadership skills with a track record of building, growing, and developing high-performing recruiting teams where people do their best work.\n\n - Strategic mindset with the ability to balance long-term planning with tactical execution\n\n - Hands-on forecasting and analytical capability with experience using headcount, pipeline, and capacity data to manage hiring-plan delivery in close partnership with RevOps and Finance\n\n - Excellent stakeholder management and ability to influence senior sales leadership\n\n - Knowledge of market dynamics and sales compensation trends\n\n - You don’t need to be an AI expert, but you’re curious and willing to adopt AI tools to work smarter and deliver better results\n\n\n\n\nNotion is committed to providing highly competitive cash compensation, equity, and benefits. The compensation offered for this role will be based on multiple factors such as location, the role’s scope and complexity, and the candidate’s experience and expertise, and may vary from the range provided below. For roles based in San Francisco or New York City, the estimated base salary range for this role is $225,000 - $275,000 per year.\n\n\n\nBy clicking “Submit Application”, I understand and agree that Notion and its affiliates and subsidiaries will collect and process my information in accordance with Notion’s Global Recruiting Privacy Policy https://notion.notion.site/Notion-Global-Recruiting-Privacy-Policy-fc3eb4e829354a26a2bb6fd5e289b550?pvs=74 and NYLL 144 https://notion.notion.site/Ashby-AI-Bias-Audit-2b0efdeead05803bbbfae159ec86c528.\n\n\n\n#LI-Onsite\n\n\n\n\nA NOTE ON AI\n\nYou don’t need deep AI expertise for every role, but we do expect every Notino to be intellectually curious, drawn to tinkering and discovery, and excited to use AI as a real collaborator in their work. For some roles, AI fluency is a core requirement — when that’s the case, we'll say so explicitly in the qualifications. People who thrive here don’t treat AI as a novelty. They use it to think better, and make their work easier for others to build on.\n\n\n\n\nEQUAL OPPORTUNITY & ACCOMMODATIONS\n\nWe hire talented people from a wide range of backgrounds. If you’re excited about this role but don’t meet every bullet, we still encourage you to apply. Notion is an equal opportunity employer and does not discriminate on the basis of any legally protected characteristic. Consistent with applicable law, we will consider for employment qualified applicants with arrest and conviction records. Notion provides reasonable accommodations during the application process; if you need one, please let your recruiter know.\n\n\n\nNotion is proud to be an equal opportunity employer. We do not discriminate in hiring or any employment decision based on race, color, religion, national origin, age, sex (including pregnancy, childbirth, or related medical conditions), marital status, ancestry, physical or mental disability, genetic information, veteran status, gender identity or expression, sexual orientation, or other applicable legally protected characteristic. Notion considers qualified applicants with criminal histories, consistent with applicable federal, state and local law. Notion is also committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If you need assistance or an accommodation due to a disability, please let your recruiter know.",
-      "descriptionHtml": "<h2>Who We Are</h2><p>Notion is the collaborative AI workspace where teams and agents <a href=\"https://www.youtube.com/watch?v=vkpYpWfEK5s\" target=\"_blank\" rel=\"noopener noreferrer\">think together</a>. We're building one place where your knowledge, projects, meetings, and AI tools live side by side, so work is faster, clearer, and less fragmented. Millions of individuals, small teams, and large companies run their work on Notion.</p><p>Notinos (our employees) are customer zero in bringing this future of work to life. We care about craft, building things that last, and the belief that great work is still fundamentally human. Our goal isn’t to ship the next feature. Each and every team of Notinos is working to set the standard for how humans work together in the AI era. From building a business’s system of record to making and managing AI agents to automating away the busy work, we care deeply about giving our customers more time for their life’s work.</p><h2>About the Role:</h2><p>We are seeking an experienced sales recruiting leader to drive recruiting efforts across the Americas (AMER). This leadership role will be responsible for building high-caliber sales teams across Solutions Consultants, Outcomes Architects, Business Development Representatives, and field leadership roles. The ideal candidate will bring deep expertise in sales recruiting and a proven track record of pairing strong people leadership with the operational rigor required to deliver aggressive hiring plans. This person will stay close to headcount and pipeline data and work closely with sales leadership to keep hiring targets on track.</p><p>This role can be based in either San Francisco or New York City. We work from our offices on Mondays, Tuesdays and Thursdays (our Anchor Days) because we do our best thinking and building together in person. We’re looking for someone who’s excited to work alongside the team during those days. </p><h2>What You'll Achieve:</h2><ul><li><p><strong>Own AMER hiring strategy:</strong> Shape and execute the AMER Sales hiring strategy through headcount forecasting, pipeline analysis, and recruiting capacity planning, with clear accountability for delivering against ambitious growth targets</p></li><li><p><strong>Protect talent density:</strong> Partner with AMER Sales leaders to define exceptional talent profiles, calibrate hiring teams on evidence-based assessment, and ensure every hire raises the bar.</p></li><li><p><strong>Influence business strategy:</strong> Serve as the hiring subject matter expert and trusted advisor to the GM of AMER Sales and broader Sales leadership team, using talent, market, and recruiting insights to shape business decisions, workforce plans, and hiring priorities.</p></li><li><p><strong>Team leadership:</strong> Build and lead a high-performing team of sales recruiters, hiring exceptional talent and providing clear direction, coaching, and development.</p></li><li><p><strong>Drive operational rigor:</strong> Establish a consistent weekly operating rhythm to review headcount, pipeline health, recruiter capacity, risks, and progress against hiring targets, taking action when plans are off track</p></li><li><p><strong>Talent pipeline development:</strong> Build and maintain robust talent pipelines for current and future hiring needs across all sales disciplines</p></li><li><p><strong>Shape decisions through data:</strong> Leverage headcount, pipeline, market, and recruiting performance data to generate insights, influence business decisions, and shape workforce and hiring strategy.</p></li><li><p><strong>Employer branding:</strong> Collaborate with marketing and talent brand teams to strengthen our employer value proposition in the sales community</p></li></ul><h2>Skills You'll Need to Bring: </h2><ul><li><p><strong>7+ years of recruiting leadership experience</strong> with a focus on sales and GTM roles</p></li><li><p><strong>Proven track record</strong> of building and scaling sales organizations in high-growth environments</p></li><li><p><strong>Strong leadership skills</strong> with a track record of building, growing, and developing high-performing recruiting teams where people do their best work.</p></li><li><p><strong>Strategic mindset</strong> with the ability to balance long-term planning with tactical execution</p></li><li><p><strong>Hands-on forecasting and analytical capability</strong> with experience using headcount, pipeline, and capacity data to manage hiring-plan delivery in close partnership with RevOps and Finance</p></li><li><p><strong>Excellent stakeholder management</strong> and ability to influence senior sales leadership</p></li><li><p><strong>Knowledge of market dynamics</strong> and sales compensation trends</p></li><li><p>You don’t need to be an AI expert, but you’re curious and willing to adopt AI tools to work smarter and deliver better results</p></li></ul><h2></h2><p>Notion is committed to providing highly competitive cash compensation, equity, and benefits. The compensation offered for this role will be based on multiple factors such as location, the role’s scope and complexity, and the candidate’s experience and expertise, and may vary from the range provided below. For roles based in San Francisco or New York City, the estimated base salary range for this role is $225,000 - $275,000 per year.</p><p>By clicking “Submit Application”, I understand and agree that Notion and its affiliates and subsidiaries will collect and process my information in accordance with Notion’s <a href=\"https://notion.notion.site/Notion-Global-Recruiting-Privacy-Policy-fc3eb4e829354a26a2bb6fd5e289b550?pvs=74\" target=\"_blank\" rel=\"noopener noreferrer\">Global Recruiting Privacy Policy</a> and <a href=\"https://notion.notion.site/Ashby-AI-Bias-Audit-2b0efdeead05803bbbfae159ec86c528\" target=\"_blank\" rel=\"noopener noreferrer\">NYLL 144</a>.</p><p>#LI-Onsite</p><h2>A Note on AI</h2><p>You don’t need deep AI expertise for every role, but we do expect every Notino to be intellectually curious, drawn to tinkering and discovery, and excited to use AI as a real collaborator in their work. For some roles, AI fluency is a core requirement — when that’s the case, we'll say so explicitly in the qualifications. People who thrive here don’t treat AI as a novelty. They use it to think better, and make their work easier for others to build on.</p><h2>Equal Opportunity &amp; Accommodations</h2><p>We hire talented people from a wide range of backgrounds. If you’re excited about this role but don’t meet every bullet, we still encourage you to apply. Notion is an equal opportunity employer and does not discriminate on the basis of any legally protected characteristic. Consistent with applicable law, we will consider for employment qualified applicants with arrest and conviction records. Notion provides reasonable accommodations during the application process; if you need one, please let your recruiter know.</p><p>Notion is proud to be an equal opportunity employer. We do not discriminate in hiring or any employment decision based on race, color, religion, national origin, age, sex (including pregnancy, childbirth, or related medical conditions), marital status, ancestry, physical or mental disability, genetic information, veteran status, gender identity or expression, sexual orientation, or other applicable legally protected characteristic. Notion considers qualified applicants with criminal histories, consistent with applicable federal, state and local law. Notion is also committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If you need assistance or an accommodation due to a disability, please let your recruiter know.</p><p></p>",
-      "responsibilities": [],
-      "qualifications": [],
-      "skills": [
-        "Ashby",
-        "FMLA/ADA"
-      ],
-      "applyUrl": "https://jobs.ashbyhq.com/notion/e9827815-0e9a-489f-a121-41ae83f54f77/application",
-      "datePosted": "2026-10-02",
-      "postedAt": "2026-10-02T19:36:35.407Z",
-      "validThrough": "2026-12-01",
-      "status": "ACTIVE",
-      "source": "AUTOMATED_SYNC",
-      "atsProvider": "Ashby",
-      "atsVerified": true,
-      "sourceUrl": "https://api.ashbyhq.com/posting-api/job-board/notion",
-      "featured": false,
-      "viewsCount": 0,
-      "closedReportCount": 0,
-      "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:17.707Z"
+      "lastHealthCheckedAt": "2026-12-31T19:51:06.683Z"
     },
     {
       "id": "gusto-compensation-partner-83cf95",
@@ -3802,7 +3756,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:17.830Z",
+      "lastHealthCheckedAt": "2026-12-31T19:51:06.869Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=gusto.com&sz=128"
     },
     {
@@ -3848,7 +3802,7 @@
       "viewsCount": 0,
       "closedReportCount": 0,
       "healthStatus": "HEALTHY",
-      "lastHealthCheckedAt": "2026-12-31T06:22:17.869Z",
+      "lastHealthCheckedAt": "2026-12-31T19:51:07.024Z",
       "companyLogo": "https://www.google.com/s2/favicons?domain=datadoghq.com&sz=128"
     }
   ]
