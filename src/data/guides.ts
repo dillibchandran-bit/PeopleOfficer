@@ -14,128 +14,257 @@ export const EDITORIAL_GUIDES: EditorialGuide[] = [
     title: 'How to Audit Exempt vs. Non-Exempt Roles Before Your Next Pay Cycle',
     seoTitle: 'Exempt vs. Non-Exempt Audit Guide – PeopleOfficer',
     metaDescription:
-      'Step-by-step US HR guide to auditing salaried roles under FLSA duties tests, federal and state salary thresholds, and overtime pay rules.',
+      'Step-by-step US HR guide to auditing salaried roles under FLSA duties tests, state salary thresholds, salary-basis deduction rules, and reclassification.',
     excerpt:
-      'A practical pre-payroll review checklist covering the three-part FLSA exemption test, stricter state salary floors, and common job-title mistakes.',
+      'A pre-payroll classification audit covering the three-part FLSA test, state-specific salary floors, permitted salary-basis deductions, and reclassification execution.',
     category: 'Payroll & Compliance',
     publishedDate: '2026-12-29',
-    updatedDate: '2026-12-29',
-    readTime: '7 min read',
+    updatedDate: '2027-01-01',
+    readTime: '9 min read',
     quickAnswer:
-      'Under the federal Fair Labor Standards Act (FLSA), paying a worker a salary does not automatically make them exempt from overtime. A role qualifies as exempt only if it passes the salary basis test, meets the applicable federal or higher state salary level, and satisfies an actual job-duties test.',
+      'Under the federal Fair Labor Standards Act (FLSA), paying an employee a fixed salary does not make them exempt from overtime. A role qualifies as exempt only if it satisfies all three requirements: salary basis, applicable federal or higher state salary level, and an official primary-duties test based on day-to-day work rather than job title.',
     scopeNotice:
-      'Educational HR reference only—not legal advice. Exemption rules, salary thresholds, and enforcement priorities vary by federal litigation status, state law, industry, and employee work duties. Review borderline classifications with qualified US employment counsel.',
+      'Educational HR reference only—not legal, tax, or accounting advice. Exemption thresholds, federal rulemaking status, state duties tests, and permitted deductions vary by jurisdiction, industry, and employee work location. Review borderline roles with qualified US employment counsel before reclassifying or withholding pay.',
     sections: [
       {
         id: 'three-part-test',
-        heading: 'Apply the Three-Part Test in the Right Order',
+        heading: 'Apply the Three-Part Exemption Test in the Right Order',
         directAnswer:
-          'Review every salaried position against all three criteria before locking payroll: how the employee is paid (salary basis), how much they earn (salary level), and what work they actually perform each week (primary duties). Failing any single part makes the role non-exempt.',
+          'Evaluate every salaried role against salary basis first, salary level second, and actual primary duties third. Failing any single element requires classifying the position as non-exempt, tracking hours worked, and paying statutory overtime.',
         table: {
-          headers: ['Test Component', 'What You Verify', 'Common Audit Mistake'],
+          headers: ['Exemption Component', 'What HR Verifies', 'Governing Standard', 'Frequent Audit Mistake'],
           rows: [
             [
-              'Salary Basis',
-              'Fixed predetermined pay not reduced for quality or quantity of work.',
-              'Docking salaried pay for partial-day absences not permitted under 29 CFR Part 541.',
+              'Salary Basis Test',
+              'Predetermined fixed pay not reduced because of variations in the quality or quantity of work.',
+              '29 CFR Part 541 Subpart G (plus stricter state wage orders)',
+              'Docking salaried pay for partial-day absences or slow-week closures.',
             ],
             [
-              'Salary Level',
-              'Weekly base salary meets the federal threshold or the higher state floor.',
-              'Relying on federal minimums when the worker sits in CA, NY, WA, or CO.',
+              'Salary Level Test',
+              'Weekly base salary meets the active federal floor or higher state threshold without part-time proration.',
+              'US DOL WHD baseline and state annual indexing rules',
+              'Using the federal baseline for workers physically located in CA, NY, WA, or CO.',
             ],
             [
-              'Primary Duties',
-              'Day-to-day tasks match Executive, Administrative, Professional, or Computer criteria.',
-              'Copying a job title such as "Manager" or "Coordinator" without checking actual authority.',
+              'Executive Duties',
+              'Primary duty is managing the enterprise or a recognized department, directing 2+ FTEs, with hiring/firing input.',
+              '29 CFR § 541.100 (state time-spent rules may be stricter)',
+              'Coding a working Shift Lead or "Manager" as exempt when they rarely supervise.',
+            ],
+            [
+              'Administrative Duties',
+              'Office or non-manual work directly tied to management or business operations involving independent judgment.',
+              '29 CFR § 541.200 (matters of significance test)',
+              'Classifying routine coordinators or script-based support roles as exempt.',
+            ],
+            [
+              'Learned / Creative Professional',
+              'Work requiring advanced knowledge customarily acquired by prolonged specialized instruction, or original creative work.',
+              '29 CFR §§ 541.300–541.302',
+              'Treating bachelor’s-degree requirements alone as sufficient for exemption.',
+            ],
+            [
+              'Computer Employee',
+              'Systems analysis, software design, or programming meeting narrow statutory duties definitions.',
+              '29 CFR § 541.400 (salary or statutory hourly threshold)',
+              'Applying the computer exemption to Tier-1 help-desk or hardware repair staff.',
             ],
           ],
         },
+        paragraphs: [
+          'Always verify the active federal salary threshold directly against the US Department of Labor Wage and Hour Division before finalizing Q1 payroll, because federal rulemaking updates can be modified or stayed by federal courts. When a state applies a higher threshold or narrower duties percentage rule, the employer must follow the standard more protective of the employee.',
+          'Note that certain specialized roles—such as outside sales employees, teachers, lawyers, and physicians—follow separate federal regulatory provisions under 29 CFR Part 541. Check the exact exemption category rather than relying on general salaried templates.',
+        ],
+      },
+      {
+        id: 'salary-basis-deductions',
+        heading: 'Salary-Basis Deductions: What Payroll Can and Cannot Reduce',
+        directAnswer:
+          'Making improper deductions from an exempt employee’s predetermined weekly salary can jeopardize the exemption not only for that worker, but potentially for other employees in the same job classification. Confirm whether a deduction is permitted before running off-cycle payroll.',
+        table: {
+          headers: ['Absence or Deduction Event', 'Permitted Under Federal FLSA?', 'Key Condition / Safeguard', 'Risk Note'],
+          rows: [
+            [
+              'Full-day personal absence (other than sickness)',
+              'Yes — unpaid deduction allowed',
+              'Must be for one or more full days voluntarily taken by the employee.',
+              'Do not dock partial-day personal errands from weekly salary.',
+            ],
+            [
+              'Partial-day personal or sick absence',
+              'No salary dock; PTO bank deduction allowed',
+              'Employee must still receive full guaranteed weekly salary if leave bank hits zero.',
+              'Verify state rules before allowing negative PTO balances.',
+            ],
+            [
+              'Full-day sickness or disability absence',
+              'Yes — only under bona fide sick-pay plan',
+              'Employer must maintain a written plan/practice paying compensation for wage loss.',
+              'Coordinate with state paid sick leave, PFML, or SDI wage replacement.',
+            ],
+            [
+              'Employer-initiated furlough or office closure',
+              'No for partial-week closures',
+              'Pay full weekly salary if employee is ready, willing, and able to work any part of the week.',
+              'Full workweek with zero work performed generally requires no salary payment.',
+            ],
+            [
+              'Good-faith disciplinary suspension (workplace conduct)',
+              'Yes — full-day increments only',
+              'Written policy applicable to all employees for major safety or serious conduct rules.',
+              'Routine performance write-ups do not permit unpaid suspensions.',
+            ],
+            [
+              'First or final week of employment',
+              'Yes — proportionate pay allowed',
+              'May pay only for days actually worked in the initial or terminal workweek.',
+              'Confirm immediate/final-paycheck state timing statutes separately.',
+            ],
+            [
+              'Unpaid FMLA leave (intermittent or full)',
+              'Yes — partial-day allowed',
+              'Only for time formally designated as FMLA-protected leave under federal rules.',
+              'Document FMLA designation notices accurately before docking.',
+            ],
+          ],
+        },
+        paragraphs: [
+          'If Payroll discovers an isolated, inadvertent improper deduction, prompt reimbursement plus a clear written safe-harbor policy—communicating prohibition of improper deductions and providing a complaint mechanism—helps protect against broader exemption loss under 29 CFR § 541.603.',
+        ],
       },
       {
         id: 'state-thresholds',
-        heading: 'Check State Salary Floors Above the Federal Baseline',
+        heading: 'Check State Salary Floors and Quantitative Duties Rules',
         directAnswer:
-          'When federal and state exemption rules overlap, the employer must follow the standard that is more protective of the employee. Multi-state employers should check each worker’s physical work location—not company headquarters—before confirming exempt status.',
+          'An employee’s physical work location governs which state wage-and-hour law applies—not the state where your company is incorporated or headquartered. Multi-state employers must review state salary floors and state-specific duties percentages separately.',
         bullets: [
           {
-            lead: 'Work-state location governs:',
-            body: 'A remote employee living in California, New York, or Washington is generally evaluated under that state’s salary threshold and stricter duties percentage rules, even if your office is in Texas or Delaware.',
+            lead: 'Work-state location controls:',
+            body: 'A remote worker sitting in California, New York, Washington, Colorado, or Massachusetts must satisfy that state’s exemption criteria even when reporting to a headquarters office in Texas or Delaware.',
           },
           {
-            lead: 'Part-time exemptions rarely stay prorated:',
-            body: 'Under federal FLSA rules, the weekly salary threshold is not prorated for part-time schedules. A half-time salaried employee must still meet the full weekly minimum to stay exempt.',
+            lead: 'Quantitative vs. qualitative duties tests:',
+            body: 'Federal FLSA evaluates the employee’s "primary duty," while California generally requires exempt employees to spend more than 50% of their work time on exempt tasks. An employee performing mostly production work fails California’s test even if they hold supervisory authority on paper.',
           },
           {
-            lead: 'Verify annual state indexing:',
-            body: 'Several states tie their exempt salary floor to annual state minimum-wage or CPI adjustments taking effect every January 1. Re-run checks before Q1 payroll closes.',
+            lead: 'No part-time salary proration:',
+            body: 'Under federal FLSA rules (and major high-threshold states), the weekly minimum salary cannot be prorated downward for part-time schedules. A 20-hour salaried role must still meet the full weekly floor to stay exempt.',
+          },
+          {
+            lead: 'Annual January 1 resets:',
+            body: 'Several states tie their exempt salary floor to annual state minimum-wage multiples or CPI formulas taking effect January 1. Schedule your audit in October or November so compensation budgets and notices are ready ahead of Q1.',
+          },
+          {
+            lead: 'Bonuses and commissions toward the floor:',
+            body: 'Federal rules allow non-discretionary bonuses and incentive payments (including commissions) paid at least annually to satisfy up to 10% of the standard salary level, with strict catch-up payment rules. Several states disallow counting bonuses toward their state salary minimum at all.',
+          },
+        ],
+      },
+      {
+        id: 'reclassification-execution',
+        heading: 'How to Execute a Reclassification Without Eroding Trust',
+        directAnswer:
+          'When an audit identifies a misclassified role, reclassifying it to non-exempt should be handled transparently through a fixed communication window, clear timekeeping training, and a review of total expected annual earnings including overtime.',
+        bullets: [
+          {
+            lead: 'Set an objective effective date:',
+            body: 'Align the switch with the start of a new pay period and workweek so regular-rate and overtime calculations do not split mid-week.',
+          },
+          {
+            lead: 'Explain pay mechanics plainly:',
+            body: 'Clarify that non-exempt status is governed by law—not a demotion or reduction in importance. Provide the equivalent hourly rate, pay frequency, meal/rest break expectations, and overtime pre-approval policy.',
+          },
+          {
+            lead: 'Train managers on off-the-clock risk:',
+            body: 'Ensure supervisors stop sending late-evening Slack messages or emails expecting immediate replies from newly non-exempt staff unless time is recorded and compensated.',
+          },
+          {
+            lead: 'Include non-discretionary variable pay in overtime:',
+            body: 'Non-discretionary bonuses, shift differentials, and commissions must be factored into the FLSA regular rate of pay when computing overtime premiums for that period.',
           },
         ],
       },
       {
         id: 'audit-checklist',
-        heading: 'Pre-Payroll Exemption Audit Checklist',
+        heading: 'Chronological Pre-Payroll Exemption Audit Checklist',
         directAnswer:
-          'Use this six-step review with Payroll, HRBP, and Legal whenever a role is created, restructured, or relocated to a new state.',
+          'Run this seven-step sequence ahead of annual Q1 resets and whenever a role is created, restructured, promoted, or relocated to a new US state.',
         checklist: [
-          'Pull every active W-2 employee coded as Exempt whose annual base salary sits within 15% of their state threshold.',
-          'Confirm job descriptions reflect actual day-to-day duties performed over the past 90 days—not aspirational tasks.',
-          'Verify Executive roles regularly direct at least two full-time employees (or equivalent) and hold real input into hiring or termination.',
-          'Confirm Administrative roles exercise independent judgment on matters of significance rather than following standardized scripts.',
-          'Check for improper partial-day salary deductions in timekeeping logs that could jeopardize salary-basis protection.',
-          'Document any reclassification plan, effective date, timekeeping onboarding, and written manager talking points before communicating changes.',
-        ],
-      },
-      {
-        id: 'common-mistakes',
-        heading: 'Frequent Misclassification Risks to Catch Early',
-        paragraphs: [
-          'The most expensive payroll audits rarely involve intentional underpayment. They usually happen when fast-growing teams promote a high-performing individual contributor into a "Team Lead" role, keep them on a fixed salary, and skip reviewing whether they spend most of their week executing production work.',
-          'If a role is reclassified from exempt to non-exempt, track all hours worked accurately and include non-discretionary bonuses or commissions in the regular rate of pay when calculating overtime under the FLSA.',
+          'Export every active W-2 employee coded as Exempt along with work state, FTE %, base salary, bonus target, job code, and direct-report count.',
+          'Flag every employee whose base salary sits within 15% of their work state’s current or upcoming annual exempt threshold, plus all part-time exempt roles.',
+          'Validate actual day-to-day duties over the past 90 days through manager interviews or structured questionnaires—never rely solely on recruiting job descriptions.',
+          'Confirm Executive roles direct 2+ FTEs with real personnel input, and verify Administrative roles exercise independent judgment on matters of significance.',
+          'Inspect recent payroll and timekeeping adjustments for unauthorized partial-day salary deductions, furlough proration, or unapproved leave docking.',
+          'Document borderline determinations, state-by-state comparisons, and any attorney-client-privileged review notes cleanly outside general personnel files.',
+          'Prepare reclassification packets ahead of the target pay period: written rate notice (where required by state law), timekeeping onboarding, meal/rest break reminders, and manager talking points.',
         ],
       },
     ],
     scenarios: [
       {
-        title: 'Illustrative Scenario: Remote Operations Specialist Relocating States',
+        title: 'Illustrative Scenario 1: Remote Operations Specialist Relocating States',
         baseline:
-          'A software company employs a full-time Operations Specialist coded as salaried exempt in Dallas, TX. The employee receives approval to relocate permanently to Seattle, WA while continuing the same duties and base pay.',
+          'A software employer has a full-time Operations Specialist coded as salaried exempt in Dallas, TX. The employee requests permanent approval to relocate to Seattle, WA while performing the same vendor-coordination duties at the same base salary.',
         outcome:
-          'During the relocation review, HR confirms that Washington applies a higher exempt salary threshold and requires regular verification against state duties tests. Before the employee’s start date in WA, the company chooses between adjusting base pay (only if duties truly qualify) or reclassifying the role as non-exempt with full timekeeping and overtime eligibility.',
+          'Before approving the move date, HR compares Washington’s exempt salary threshold and duties standard against the employee’s current compensation and day-to-day tasks. Because the base salary falls below Washington’s higher floor for the employer’s headcount tier, the company reclassifies the role as non-exempt effective on the relocation start date, sets up timekeeping and WA meal/rest break reminders, and issues an updated written compensation notice.',
+      },
+      {
+        title: 'Illustrative Scenario 2: Individual Contributor Promoted to "Team Lead"',
+        baseline:
+          'A growing retail logistics company promotes a senior hourly warehouse coordinator to "Operations Team Lead" on a fixed salary. The employee trains new hires occasionally and answers scheduling questions, but spends roughly 80% of each 48-hour week packing orders alongside peers and has zero authority to hire, fire, or discipline.',
+        outcome:
+          'During an annual pre-payroll audit, HR finds the role fails the Executive duties test because it does not primarily manage a department or carry meaningful hiring/termination weight, and fails California’s quantitative 50% time-spent standard if applied in CA. HR reclassifies the role to non-exempt, trains the supervisor on overtime approvals, and coordinates with employment counsel on historical hours review.',
       },
     ],
     faqs: [
       {
-        question: 'Does paying an employee on a salary guarantee they are exempt from overtime?',
+        question: 'Does paying an employee a fixed salary guarantee they are exempt from overtime?',
         answer:
-          'No. Salary is only one part of the test. If a salaried employee does not meet both the applicable salary level and an official duties test, the employer must track hours and pay overtime.',
+          'No. Salary is only one part of a three-part requirement. If a salaried employee does not meet both the applicable salary level and an official duties test, the employer must track hours and pay overtime.',
       },
       {
         question: 'Which state exemption rule applies to fully remote employees?',
         answer:
-          'Generally, the state where the employee physically performs the work governs wage-and-hour protections, including higher exempt salary thresholds and daily overtime rules.',
+          'Generally, the state where the employee physically performs the work governs wage-and-hour protections—including higher exempt salary thresholds, quantitative duties tests, and daily overtime rules.',
       },
       {
-        question: 'Can an employee voluntarily agree to waive overtime pay?',
+        question: 'Can an employee voluntarily sign a waiver to stay salaried and skip overtime?',
         answer:
-          'No. Non-exempt employees cannot waive statutory overtime rights under the FLSA, even if they prefer a fixed salary or sign an agreement requesting exempt status.',
+          'No. Non-exempt workers cannot waive statutory FLSA or state overtime rights, even if they prefer a predictable salary or sign an agreement requesting exempt status.',
       },
       {
-        question: 'What happens to PTO deductions during a partial-day absence for an exempt employee?',
+        question: 'Can Payroll deduct from PTO banks for an exempt employee’s partial-day absence?',
         answer:
-          'Under federal guidance, employers generally may deduct from an accrued leave bank for partial-day absences as long as the employee still receives their full predetermined weekly salary. Confirm state-specific rules before applying deductions.',
+          'Under federal guidance, employers generally may deduct from an accrued vacation or PTO bank for partial-day absences as long as the employee still receives their full predetermined weekly salary. Always verify state-specific leave-deduction rules first.',
+      },
+      {
+        question: 'Are newly reclassified non-exempt employees allowed to stay "salaried non-exempt"?',
+        answer:
+          'Under federal law, a non-exempt employee may be paid on a salary basis (salaried non-exempt) as long as all hours are tracked and overtime is properly calculated—including regular-rate adjustments. Most multi-state employers convert reclassified roles to hourly to simplify timekeeping, meal/rest break tracking, and state paystub compliance.',
+      },
+      {
+        question: 'How should HR handle potential back-pay exposure discovered in a self-audit?',
+        answer:
+          'Pause ad-hoc back-pay offers and involve qualified US employment counsel immediately. Counsel can evaluate the applicable lookback period, liquidated-damages risk, state release rules, and structured remediation options.',
       },
       {
         question: 'How often should HR re-audit exempt classifications?',
         answer:
-          'At minimum once per year ahead of January 1 state threshold resets, plus whenever a role changes duties, receives a title change, shifts to part-time, or moves to a different state.',
+          'At minimum once per year ahead of January 1 state threshold updates, plus whenever a role changes duties, receives a title change, shifts to part-time, or relocates to a different US state.',
       },
     ],
     primarySources: [
       { label: 'US DOL – Fact Sheet #17A: Exemption Overview', url: 'https://www.dol.gov/agencies/whd/fact-sheets/17a-overtime' },
+      { label: 'US DOL – Fact Sheet #17G: Salary Basis Requirement', url: 'https://www.dol.gov/agencies/whd/fact-sheets/17g-salary-basis' },
+      { label: 'US DOL – Fact Sheet #17E: Computer Employees Exemption', url: 'https://www.dol.gov/agencies/whd/fact-sheets/17e-overtime-computer' },
       { label: 'US DOL – Wage and Hour Division (FLSA)', url: 'https://www.dol.gov/agencies/whd/flsa' },
       { label: 'eCFR – 29 CFR Part 541 Exemptions', url: 'https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-541' },
       { label: 'California DIR – Exempt vs. Non-Exempt Guidance', url: 'https://www.dir.ca.gov/dlse/faq_overtimeexemptions.htm' },
+      { label: 'New York DOL – Wages & Hours FAQ', url: 'https://dol.ny.gov/wages-and-hours-frequently-asked-questions' },
+      { label: 'WA L&I – Overtime Exemptions Guidance', url: 'https://www.lni.wa.gov/workers-rights/wages/overtime/changes-to-overtime-rules' },
+      { label: 'Colorado CDLE – COMPS Order & Overtime Rules', url: 'https://cdle.colorado.gov/wage-and-hour-law' },
+      { label: 'IRS – Payroll & Employment Tax Guidance', url: 'https://www.irs.gov/businesses/small-businesses-self-employed/employment-taxes' },
     ],
     secondarySources: [
       { label: 'SHRM – Compliance & Classification Resources', url: 'https://www.shrm.org/' },
@@ -152,122 +281,222 @@ export const EDITORIAL_GUIDES: EditorialGuide[] = [
     title: 'Multi-State Remote Hiring Checklist: First Employee to First Paycheck',
     seoTitle: 'Multi-State Remote Hiring Checklist – PeopleOfficer',
     metaDescription:
-      'Operational checklist for US HR and Payroll teams hiring their first W-2 employee in a new state, from tax accounts to onboarding notices.',
+      'Operational checklist for US HR and Payroll teams hiring their first W-2 employee in a new state—covering tax accounts, workers’ comp, I-9, and onboarding notices.',
     excerpt:
-      'Every registration, tax account, insurance check, and Day-1 notice HR needs to complete before hiring a remote W-2 worker in a new US state.',
+      'Every registration, tax account, insurance check, federal filing timeline, and Day-1 notice HR needs before hiring a remote W-2 worker in a new US state.',
     category: 'Multi-State Ops',
     publishedDate: '2026-12-29',
-    updatedDate: '2026-12-29',
-    readTime: '8 min read',
+    updatedDate: '2027-01-01',
+    readTime: '9 min read',
     quickAnswer:
-      'Hiring a single remote W-2 employee in a new US state typically creates immediate payroll obligations in that state: state income tax withholding (where applicable), state unemployment insurance (SUTA), workers’ compensation coverage, new-hire reporting, and state-specific onboarding notices. Complete these registrations before issuing a final start date.',
+      'Hiring a single remote W-2 employee in a new US state typically creates immediate employer obligations in that state: income tax withholding registration (where applicable), state unemployment insurance (SUTA), workers’ compensation coverage, new-hire reporting, and state-specific onboarding notices. Start registrations immediately after a signed offer—before the employee’s first day.',
     scopeNotice:
-      'Educational operational guide—not tax, legal, or CPA advice. Business nexus, foreign qualification, and local city tax rules vary by entity structure, state revenue department, and employee work address.',
+      'Educational operational guide—not tax, legal, corporate-nexus, or CPA advice. Foreign qualification thresholds, local payroll taxes, and workers’ compensation rules vary by entity structure, state revenue agency, and employee home ZIP code. Confirm multi-state tax nexus with your CPA or employment counsel.',
     sections: [
       {
-        id: 'before-extending-offer',
-        heading: 'Pre-Offer Checks Before Naming a Start Date',
+        id: 'state-registration-matrix',
+        heading: 'Pre-Offer Registrations Required for Your First Hire in a State',
         directAnswer:
-          'Confirm total payroll cost, state-mandated leave programs, and pay-transparency requirements before sending the written offer letter. Discovering a new state tax account or workers’ comp gap three days before onboarding causes preventable start-date delays.',
+          'Complete payroll, leave, insurance, and corporate registration reviews before naming an immovable start date. Discovering a monopolistic workers’ compensation requirement or missing SUTA number three days before onboarding delays payroll and risks statutory penalties.',
         table: {
-          headers: ['Workstream', 'Typical Action Needed', 'Primary Owner'],
+          headers: ['Workstream', 'What Gets Triggered', 'Representative State Examples', 'Primary Owner'],
           rows: [
             [
-              'Tax & Payroll Accounts',
-              'Register for state income tax withholding (if applicable) and SUTA employer account.',
+              'State Income Tax Withholding',
+              'Employer withholding account for wages earned by resident/remote worker.',
+              'CA, NY, NJ, IL, MA, CO (no state income tax in TX, FL, WA)',
               'Payroll / Tax / Finance',
             ],
             [
-              'Paid Leave & Disability',
-              'Enroll in state PFML, SDI, or approved private-plan coverage where required.',
-              'HR / Benefits',
+              'State Unemployment (SUTA)',
+              'Mandatory quarterly wage report and employer contribution account from Hire #1.',
+              'Required in all 50 US states and DC',
+              'Payroll / HR Ops',
+            ],
+            [
+              'Paid Family / Disability Programs',
+              'Enrollment in state PFML, SDI, or approved private-plan equivalent.',
+              'CA SDI, NY DBL/PFL, WA PFML/WA Cares, MA PFML, CO FAMLI, NJ FLI',
+              'HR / Benefits / Payroll',
             ],
             [
               'Workers’ Compensation',
-              'Confirm your policy covers the new state—especially monopolistic states like WA.',
-              'Finance / Broker',
+              'Update policy endorsement or enroll in state monopolistic fund before Day 1.',
+              'Monopolistic funds: WA, OH, ND, WY (private carrier disallowed)',
+              'Finance / Insurance Broker',
             ],
             [
-              'Corporate Registration',
-              'Check whether the state requires Secretary of State foreign qualification.',
+              'Local / City Payroll Taxes',
+              'City or county withholding, gross-receipts, or occupational taxes based on home ZIP.',
+              'NYC, Philadelphia, San Francisco, Portland metro, parts of OH/PA',
+              'Tax / Payroll',
+            ],
+            [
+              'Secretary of State Qualification',
+              'Determine whether a remote W-2 worker triggers "doing business" registration.',
+              'Varies by state corporate code and employee activities (e.g., sales vs. support)',
               'Legal / Finance',
             ],
           ],
         },
-      },
-      {
-        id: 'day-one-onboarding',
-        heading: 'Onboarding Notices, I-9 Verification & Posters',
-        directAnswer:
-          'Remote employees still require timely federal Form I-9 completion, state new-hire reporting, required wage-theft or pay-rate notices, and electronic access to mandatory federal and state labor posters.',
-        checklist: [
-          'Complete Form I-9 Section 1 by Day 1 and Section 2 within 3 business days of start date (or follow DHS-approved remote verification procedures if enrolled in E-Verify in good standing).',
-          'Report the new hire to the state New Hire Reporting directory within the state deadline (generally 20 days federally, shorter in several states).',
-          'Deliver state-specific written pay notices (for example, CA Labor Code 2810.5 or NY WTPA wage notices).',
-          'Provide digital access to federal and state labor posters—verify any city-specific ordinances (e.g., Seattle, San Francisco, NYC).',
-          'Verify whether local payroll or occupational taxes apply at the employee’s home ZIP code.',
+        paragraphs: [
+          'If you use a payroll provider or PEO, confirm in writing which registrations the platform submits on your behalf and which forms still require officer signatures, Power of Attorney (POA) authorization, or direct Secretary of State filings.',
         ],
       },
       {
-        id: 'common-gaps',
-        heading: 'Where Multi-State Teams Commonly Slip Up',
+        id: 'federal-onboarding-timeline',
+        heading: 'Federal Onboarding & First-Paycheck Compliance Timeline',
+        directAnswer:
+          'Even after state accounts are queued, every new remote W-2 hire triggers strict federal deadlines starting before Day 1 through the employee’s first quarter of payroll filings.',
+        table: {
+          headers: ['Compliance Milestone', 'Federal / Standard Deadline', 'Remote Execution Requirement', 'Owner'],
+          rows: [
+            [
+              'Federal Form W-4 & State Equivalent',
+              'Before first payroll run',
+              'Collect electronically in HRIS; default to Single with no adjustments if unsubmitted per IRS rules.',
+              'Employee / Payroll',
+            ],
+            [
+              'Form I-9 — Section 1',
+              'No later than the first day of employment (Day 1)',
+              'Employee completes after accepting offer; never require before offer acceptance.',
+              'Employee / HR',
+            ],
+            [
+              'Form I-9 — Section 2',
+              'Within 3 business days of start date',
+              'In-person inspection, authorized representative, or DHS alternative video procedure (E-Verify in good standing required).',
+              'HR / Onboarding',
+            ],
+            [
+              'New Hire Reporting Directory',
+              'Within 20 calendar days federally (shorter in several states)',
+              'File employee name, address, SSN, start date, and employer FEIN to the state directory.',
+              'Payroll / HRIS',
+            ],
+            [
+              'Labor Law Posters (Federal & State)',
+              'Available on Day 1',
+              'DOL allows electronic posting for exclusively remote staff if readily accessible and employees are notified.',
+              'HR Ops',
+            ],
+            [
+              'Written Wage / Pay-Rate Notice',
+              'At hire / before first work shift (where required)',
+              'Mandatory templates in jurisdictions such as CA (2810.5), NY (WTPA), and certain cities.',
+              'HR Ops',
+            ],
+          ],
+        },
+        paragraphs: [
+          'Always verify I-9 remote inspection eligibility before promising video verification. Only employers enrolled in E-Verify in good standing who meet all DHS alternative-procedure conditions—including live video review and document retention—may inspect Form I-9 identity documents remotely.',
+        ],
+      },
+      {
+        id: 'policy-and-handbook-gaps',
+        heading: 'Adapt Policies & Leave Rules Before the Start Date',
+        directAnswer:
+          'Headquarters handbooks written for a single home state frequently conflict with statutory rules elsewhere. Build modular state addenda instead of maintaining conflicting verbal exceptions.',
         bullets: [
           {
-            lead: 'Ignoring city and county taxes:',
-            body: 'Registering only at the state level misses local income or payroll taxes in cities such as New York City, San Francisco, Philadelphia, and parts of Ohio and Pennsylvania.',
+            lead: 'Paid sick leave vs. unlimited PTO:',
+            body: 'States and cities such as California, New York, Washington, Massachusetts, Colorado, and New Jersey enforce specific paid sick leave accrual, carryover, and documentation-limit laws. Confirm your PTO or unlimited-time-off policy satisfies local notice and tracking requirements.',
           },
           {
-            lead: 'Using headquarters handbook policies nationwide:',
-            body: 'Generic PTO forfeiture rules, waiting periods for sick leave, or broad non-compete language can conflict with state law. Use state-specific addenda.',
+            lead: 'Expense reimbursement mandates:',
+            body: 'States such as California (Labor Code § 2802) and Illinois require employers to reimburse necessary business expenses—which for remote staff can include home internet stipends, phone usage, or required hardware.',
           },
           {
-            lead: 'Forgetting employee relocations:',
-            body: 'An existing employee moving to a new state triggers the exact same registration obligations as a brand-new hire. Require written pre-approval before remote moves.',
+            lead: 'Restrictive covenants & non-competes:',
+            body: 'Blanket non-compete clauses copied into offer letters are void or heavily restricted in states including California, Minnesota, Colorado, and Washington (below income thresholds). Use jurisdiction-specific legal addenda.',
           },
+          {
+            lead: 'Existing employee relocations trigger the same rules:',
+            body: 'When a current worker moves to a new state, every tax, workers’ comp, notice, and handbook requirement activates on the move date—not just for brand-new external hires. Require advance written relocation approval.',
+          },
+        ],
+      },
+      {
+        id: 'chronological-checklist',
+        heading: 'First-Employee-to-First-Paycheck Checklist',
+        directAnswer:
+          'Run this sequence from offer approval through the first completed payroll run to prevent late-filing notices and delayed wages.',
+        checklist: [
+          'Pre-offer: Confirm state pay-transparency posting language, total employer burden (SUTA, PFML, workers’ comp), and whether the role’s salary meets state exempt thresholds.',
+          'Offer acceptance: Verify the employee’s exact physical home work address (not just state) to identify any city or county payroll/occupational taxes.',
+          'Week 1 pre-start: Submit state income tax withholding, SUTA, and paid-leave registrations; notify your workers’ compensation broker or apply directly to monopolistic state funds (WA, OH, ND, WY).',
+          'Week 1 pre-start: Confirm Secretary of State foreign-qualification needs with Finance or Legal, and note internal corporate tax nexus questions for your CPA.',
+          'Onboarding Day 1: Collect Form W-4, state tax withholding form, direct deposit authorization, Form I-9 Section 1, and deliver any state-required written wage notice and digital labor posters.',
+          'By Business Day 3: Complete Form I-9 Section 2 (in-person, authorized representative, or eligible DHS/E-Verify remote video procedure).',
+          'Before first payroll lock: Confirm active state account numbers are loaded in payroll software, run state new-hire reporting within the deadline, and verify local/PFML deduction lines on the employee’s first paystub.',
         ],
       },
     ],
     scenarios: [
       {
-        title: 'Illustrative Scenario: First Remote Hire in Washington State',
+        title: 'Illustrative Scenario 1: Texas Employer’s First Remote Hire in Washington',
         baseline:
-          'An Austin, TX employer with 22 staff extends its first remote offer to a People Operations Manager residing in Tacoma, WA.',
+          'An Austin, TX software firm with 22 staff extends its first remote offer to a People Operations Manager residing in Tacoma, WA. Texas has no state income tax and optional private workers’ comp rules.',
         outcome:
-          'HR checks state requirements before finalizing the start date and discovers four items beyond Texas operations: WA Paid Family & Medical Leave (PFML) setup, WA Cares Fund payroll deductions, mandatory state workers’ compensation coverage through WA L&I (monopolistic fund), and Washington’s paid sick leave accrual rules. All registrations are queued during offer review so the first payroll runs without late notices.',
+          'During pre-start review, HR identifies four Washington obligations absent from Texas payroll: WA Paid Family & Medical Leave (PFML), WA Cares Fund long-term care deductions, mandatory state workers’ compensation coverage through WA L&I (monopolistic fund), and Washington’s statutory paid sick leave accrual and carryover rules. Submitting registrations immediately upon signature allows the first paycheck to run accurately with complete paystub notices.',
+      },
+      {
+        title: 'Illustrative Scenario 2: Unannounced Remote Relocation Into New York',
+        baseline:
+          'A Chicago-based employer discovers during benefits open enrollment that a full-time marketing specialist relocated three months earlier to Brooklyn, NY without informing HR or Payroll.',
+        outcome:
+          'HR immediately coordinates with Finance and Payroll to update the employee’s work address, register for New York State withholding, SUTA, Paid Family Leave / Disability coverage, and New York City resident tax withholding, deliver required NY wage notices, and consult the company’s CPA regarding retroactive quarterly payroll corrections and state addenda.',
       },
     ],
     faqs: [
       {
-        question: 'Does a single remote employee trigger state payroll registration?',
+        question: 'Does a single remote W-2 employee trigger state payroll registration?',
         answer:
-          'Usually yes. Most states require payroll tax withholding (if the state has an income tax), unemployment insurance registration, new-hire reporting, and workers’ compensation coverage starting with the very first W-2 employee physically working in the state.',
+          'Usually yes. Most states require income tax withholding (if the state levies income tax), unemployment insurance (SUTA), new-hire reporting, and workers’ compensation coverage starting with the very first W-2 employee physically working in the state.',
       },
       {
-        question: 'Can we delay state registrations until our second hire in that state?',
+        question: 'Can we wait to register until we hire a second employee in that state?',
         answer:
-          'No. Waiting creates late-filing penalties, missed unemployment wage reports, and potential uninsured workers’ compensation exposure.',
+          'No. Delaying registrations exposes the employer to late-filing penalties, missed quarterly unemployment wage reports, back-tax interest, and potentially uninsured workers’ compensation claims.',
       },
       {
-        question: 'How long do state payroll tax registrations take?',
+        question: 'How long do state payroll tax registrations typically take?',
         answer:
-          'Timelines vary significantly by state—from instant online account numbers in some jurisdictions to several weeks for paper-reviewed accounts. Start registration immediately after a signed offer.',
+          'Timelines vary widely—from same-day online account numbers in some jurisdictions to several weeks for paper-reviewed applications or mail-delivered PINs. Initiate registration immediately after a signed offer letter.',
       },
       {
-        question: 'Are remote employees required to receive federal and state labor law posters?',
+        question: 'Are remote employees covered by federal and state labor law poster rules?',
         answer:
-          'Yes. DOL guidance permits electronic delivery alongside physical notice when employees customarily work remotely and have ready electronic access to the postings.',
+          'Yes. US DOL guidance allows electronic posting for employees who customarily work remotely, provided all workers receive prompt access via an intranet or HRIS portal and are notified where to find the notices.',
       },
       {
-        question: 'Should we register an independent contractor (1099) for state payroll tax?',
+        question: 'Should we hire someone as a 1099 contractor to avoid registering in their state?',
         answer:
-          'No, legitimate independent contractors manage their own tax filings—though you must verify the worker truly passes federal and state classification tests (such as the ABC test in states like California and Massachusetts) before choosing 1099 status.',
+          'No. Worker classification depends on the actual working relationship and statutory tests—such as the DOL economic-reality standard and strict ABC tests in states like California and Massachusetts. Misclassifying a remote employee as 1099 carries severe tax and wage penalties.',
+      },
+      {
+        question: 'What is the difference between a monopolistic workers’ compensation state and other states?',
+        answer:
+          'In monopolistic states (Washington, Ohio, North Dakota, and Wyoming), private insurance carriers generally cannot sell primary workers’ compensation coverage. Employers must purchase coverage directly through the state fund before the employee starts working.',
+      },
+      {
+        question: 'Do remote employees need city-level tax withholding?',
+        answer:
+          'Sometimes. Jurisdictions such as New York City, Philadelphia, San Francisco, and numerous municipalities in Ohio and Pennsylvania levy local wage or employer payroll taxes determined by the employee’s home ZIP code.',
       },
     ],
     primarySources: [
       { label: 'USCIS – I-9 Central & Remote Verification', url: 'https://www.uscis.gov/i-9-central' },
       { label: 'US DOL – Workplace Posters & Electronic Notice', url: 'https://www.dol.gov/agencies/whd/posters' },
+      { label: 'US DOL – Misclassification / Independent Contractors', url: 'https://www.dol.gov/agencies/whd/flsa/misclassification' },
       { label: 'IRS – Employment Taxes for Employers', url: 'https://www.irs.gov/businesses/small-businesses-self-employed/employment-taxes' },
+      { label: 'IRS – About Form W-4', url: 'https://www.irs.gov/forms-pubs/about-form-w-4' },
+      { label: 'HHS / OCSE – State New Hire Reporting Directory', url: 'https://www.acf.hhs.gov/css/employers/employer-responsibilities/new-hire-reporting' },
       { label: 'WA L&I – Workers’ Comp & Out-of-State Employers', url: 'https://www.lni.wa.gov/' },
+      { label: 'California DIR – Labor Commissioner’s Office', url: 'https://www.dir.ca.gov/dlse/' },
+      { label: 'New York DOL – Employer Unemployment & Wage Rules', url: 'https://dol.ny.gov/employers' },
+      { label: 'SBA – Hire and Manage Employees Guide', url: 'https://www.sba.gov/business-guide/manage-your-business/hire-manage-employees' },
     ],
     secondarySources: [
       { label: 'SHRM – Multi-State Compliance Resources', url: 'https://www.shrm.org/' },
@@ -284,106 +513,212 @@ export const EDITORIAL_GUIDES: EditorialGuide[] = [
     title: 'US Pay Transparency Compliance: Auditing Job Postings and Offer Letters',
     seoTitle: 'US Pay Transparency Compliance Audit – PeopleOfficer',
     metaDescription:
-      'Practical guide to US state and city pay-transparency laws covering good-faith salary ranges, benefits descriptions, internal postings, and offer letters.',
+      'Audit guide for US state and city pay-transparency laws covering good-faith salary ranges, benefits summaries, remote postings, internal transfers, and offer letters.',
     excerpt:
-      'How to standardize job postings, internal promotion notices, and written offers so your recruiting team stays aligned across US pay-transparency states.',
+      'A practical recruiting and Total Rewards checklist for standardizing ATS postings, internal promotion notices, geographic tiers, and written offers across US states.',
     category: 'Total Rewards & Recruiting',
     publishedDate: '2026-12-29',
-    updatedDate: '2026-12-29',
-    readTime: '6 min read',
+    updatedDate: '2027-01-01',
+    readTime: '8 min read',
     quickAnswer:
-      'Many US states and cities require employers to publish a good-faith base salary or hourly wage range directly in external job postings and internal promotion notices—and some also require a general description of benefits or equity. Posting overly broad ranges or excluding remote-eligible applicants can violate state rules.',
+      'Numerous US states and cities require employers to publish a good-faith base salary or hourly wage range directly in external job postings and internal promotion notices—and several require a general description of benefits, bonuses, or equity. Publishing artificially wide bands, excluding covered remote candidates, or omitting required benefits summaries creates compliance exposure.',
     scopeNotice:
-      'Educational HR reference only—not legal advice. Coverage thresholds, effective dates, benefits-disclosure wording, and penalty structures vary by state and city statute. Confirm active language for every hiring location with employment counsel.',
+      'Educational HR reference only—not legal advice. Employer headcount triggers, effective dates, exact benefits-disclosure wording, internal-notice rules, and statutory penalty structures differ across state and municipal laws. Verify current obligations for every hiring location with US employment counsel.',
     sections: [
       {
-        id: 'what-counts-as-good-faith',
-        heading: 'What Regulators Mean by a "Good-Faith" Pay Range',
+        id: 'state-transparency-matrix',
+        heading: 'Key State Pay-Transparency Requirements Side by Side',
         directAnswer:
-          'A good-faith range reflects the actual minimum and maximum base compensation the employer genuinely expects to pay for the role at the time of posting—not a placeholder band spanning multiple career levels from associate to vice president.',
+          'When recruiting across multiple states—or hiring fully remote US workers—review the strictest covered jurisdiction where the employee may work, report, or apply. Headcount thresholds are typically calculated across the employer’s total workforce, not solely inside one state.',
         table: {
-          headers: ['Jurisdiction Type', 'Typical Trigger', 'Key Posting Requirement'],
+          headers: ['Jurisdiction', 'General Employer Trigger', 'External Posting Requirement', 'Internal / Benefits Note'],
           rows: [
             [
               'California (SB 1162)',
               '15+ employees (at least 1 in CA)',
-              'Include pay scale (hourly or salary range) in job postings; provide upon request to current employees.',
+              'Hourly or salary pay scale reflecting reasonable expected compensation.',
+              'Must also provide pay scale upon request to current employees for their current position.',
             ],
             [
               'New York State',
               '4+ employees',
-              'Disclose compensation range and job description (if one exists) for jobs physically performed in NY or reporting into NY.',
+              'Compensation range plus job description (if one exists) for roles performed in or reporting to NY.',
+              'Covers advertisements for new hires, promotions, and internal transfers.',
             ],
             [
               'Colorado (Equal Pay Act)',
               '1+ employee in Colorado',
-              'Disclose pay range, general benefits summary, and application deadline on external postings and internal opportunities.',
+              'Pay range, general benefits/compensation summary, and application deadline.',
+              'Requires notice of job/promotion opportunities to Colorado employees.',
             ],
             [
               'Washington (EPOA)',
               '15+ employees',
-              'Include wage scale or salary range plus general description of benefits and other compensation.',
+              'Wage scale or salary range plus general description of benefits and other compensation.',
+              'Internal transfer/promotion disclosures required upon request.',
+            ],
+            [
+              'Illinois (HB 3129)',
+              '15+ employees',
+              'Pay scale and benefits summary for roles performed in IL or reporting to an IL supervisor/office.',
+              'Third-party job boards must receive the disclosure data too.',
+            ],
+            [
+              'Massachusetts',
+              '25+ employees in MA',
+              'Good-faith annual salary or hourly wage range on external and internal postings.',
+              'Additional EEO/pay-data reporting rules apply for 100+ employee employers.',
+            ],
+            [
+              'New Jersey',
+              '10+ employees over 20 calendar weeks',
+              'Hourly/salary range plus general description of benefits and other compensation.',
+              'Reasonable efforts required to announce promotion opportunities internally.',
+            ],
+          ],
+        },
+        paragraphs: [
+          'This table highlights major jurisdictions and is not exhaustive—additional states (such as Maryland, Minnesota, Vermont, Connecticut, Nevada, and Rhode Island) and cities (including Jersey City, Ithaca, and Cincinnati/Toledo on request) impose separate timing or disclosure duties. Always confirm active statutory effective dates before launching a nationwide hiring campaign.',
+        ],
+      },
+      {
+        id: 'audit-matrix',
+        heading: 'Channel-by-Channel Posting & Offer Audit Matrix',
+        directAnswer:
+          'Most compliance gaps occur outside the main career site—such as syndicated job aggregators, internal Slack announcements, agency recruiting emails, or written offer letters that drift above approved requisition bands.',
+        table: {
+          headers: ['Recruiting Channel / Artifact', 'What Regulators Expect', 'Common Failure Mode', 'Remediation Action'],
+          rows: [
+            [
+              'Career Site & ATS Requisitions',
+              'Good-faith base pay range + benefits summary where required + deadline if in CO.',
+              'Copying legacy "Competitive salary" or "$80k–$220k" placeholder bands.',
+              'Add required structured ATS fields locked before approval.',
+            ],
+            [
+              'Third-Party Job Boards & Syndication',
+              'Identical pay range and benefits summary carried onto LinkedIn, Indeed, and partner feeds.',
+              'ATS API feeds stripping custom fields containing benefits text or geo-bands.',
+              'Audit live syndicated postings within 48 hours of launch.',
+            ],
+            [
+              'Staffing Agencies & External Recruiters',
+              'Written copy of approved pay range provided to third-party recruiters posting on your behalf.',
+              'Agency posts blind listings without pay range or invents an unapproved estimate.',
+              'Require range-inclusion language inside agency engagement agreements.',
+            ],
+            [
+              'Internal Transfers & Promotions',
+              'Timely notice of promotional opportunities and pay range before selection decisions close.',
+              'Informal shoulder-tap promotions announced only after hiring.',
+              'Route every promotional req through an internal announcement workflow.',
+            ],
+            [
+              'Written Offer Letters',
+              'Base salary aligns with posted range (or documented business rationale for level shift).',
+              'Candidate negotiates above max without updating job level or checking peer equity.',
+              'Document level change, obtain Total Rewards sign-off, and review internal compa-ratios.',
+            ],
+            [
+              'Application Intake & Screening Forms',
+              'No prohibited prior-salary history questions in covered jurisdictions.',
+              'Legacy "Current compensation" optional text box left inside ATS application flow.',
+              'Delete salary-history fields nationwide; ask only salary expectations where permitted.',
             ],
           ],
         },
       },
       {
-        id: 'posting-workflow',
-        heading: 'Standardizing ATS Templates & Offer Letters',
+        id: 'what-counts-as-good-faith',
+        heading: 'How to Build Defensible "Good-Faith" Ranges',
         directAnswer:
-          'Rather than maintaining separate posting rules for every recruiter, build one structured intake template in your ATS that captures approved base range, bonus/equity eligibility, and benefits summary before any requisition goes live.',
-        checklist: [
-          'Lock the approved compensation band inside your ATS (Greenhouse, Ashby, Lever, Workday) before publishing externally or internally.',
-          'Document geographic tier logic clearly if the role is open remotely across multiple US cost-of-labor zones.',
-          'Confirm every external posting includes a clear, accurate general description of benefits where required (e.g., Colorado, Washington).',
-          'Remove legacy "Salary commensurate with experience" placeholders from career-site templates and recruiter outreach drafts.',
-          'Ensure written offer letters match the posted range or clearly document the reason an offer landed above or below band (such as approved leveling change).',
-          'Check internal employee transfer and promotion alerts so covered jurisdictions receive timely opportunity disclosures.',
+          'A good-faith range reflects what the employer genuinely intends to pay for the advertised scope and level at the moment of posting—grounded in internal leveling, budget approval, and current market data.',
+        bullets: [
+          {
+            lead: 'Split multi-level requisitions instead of stretching one band:',
+            body: 'If you are open to hiring either a Level II specialist or a Principal, open two separate leveled requisitions with realistic bands rather than publishing a single range that spans 100%+ from floor to ceiling.',
+          },
+          {
+            lead: 'Show geographic pay tiers explicitly:',
+            body: 'If a remote US role pays different base ranges depending on cost-of-labor zone, clearly state each tier range (e.g., Zone A vs. Zone B) and explain which metropolitan areas fall inside each tier.',
+          },
+          {
+            lead: 'Separate base pay from variable compensation:',
+            body: 'Avoid blending estimated bonuses, unvested equity, or sales commissions into a single headline number labeled as salary. Disclose base pay clearly and provide a short summary of bonus, commission, equity, and core health/retirement benefits.',
+          },
+          {
+            lead: 'Check internal pay equity before hitting publish:',
+            body: 'Once external bands go live, current staff immediately compare their pay to new-hire ranges. Reviewing existing team compa-ratios ahead of posting prevents avoidable retention loss and surfaces potential Equal Pay issues before recruiting starts.',
+          },
         ],
       },
       {
-        id: 'pay-equity-link',
-        heading: 'Connecting Transparency Postings to Internal Pay Equity',
-        paragraphs: [
-          'Once external salary ranges are public, existing employees immediately compare their current pay to new-hire bands. If market ranges have risen faster than annual merit budgets, publishing a posting without reviewing current team compa-ratios creates retention risk and morale friction.',
-          'Before opening a requisition at a higher band, run a quick pay-compression check across employees in the same job code and level so Finance can budget proactive equity adjustments if warranted.',
+        id: 'posting-checklist',
+        heading: 'Pre-Launch Recruiting & Offer-Letter Audit Checklist',
+        directAnswer:
+          'Use this seven-point gate before publishing any external or internal US requisition or releasing a written offer letter.',
+        checklist: [
+          'Confirm an approved job level and good-faith base salary or hourly range is locked in your ATS before requisition approval.',
+          'Add a plain-language general description of benefits and other compensation (medical/dental/vision, 401(k) match, bonus/equity eligibility, PTO structure) for CO, WA, IL, NJ, and nationwide remote roles.',
+          'Include an expected application window or closing deadline on roles open to Colorado applicants.',
+          'Remove legacy "Salary commensurate with experience," "Competitive pay," and blanket state-exclusion disclaimers from career-site and agency templates.',
+          'Verify syndicated postings on third-party boards display the exact same range and benefits summary as the primary ATS listing.',
+          'Strip prior salary-history prompts from ATS application forms, recruiter phone-screen rubrics, and reference checks.',
+          'Cross-check every final offer letter against the posted range and peer compa-ratios; log written business justification (e.g., approved level upgrade) before sending an out-of-band offer.',
         ],
       },
     ],
     scenarios: [
       {
-        title: 'Illustrative Scenario: Nationwide Remote Req Posted in One Band',
+        title: 'Illustrative Scenario 1: Nationwide Remote Role With an Overly Wide Band',
         baseline:
-          'A 120-person US employer posts a remote Senior HRBP requisition stating a single base range of "$90,000–$210,000" to cover both entry-level and principal expectations.',
+          'A 120-person US employer posts a remote People Partner requisition listing a single base salary range of "$90,000–$210,000" to stay flexible between mid-level and senior candidates.',
         outcome:
-          'During an internal recruiting audit, Total Rewards splits the role into two clearly leveled requisitions (HRBP II and Senior HRBP) with distinct good-faith ranges tied to actual market data, adds a concise benefits summary, and reviews current HRBPs sitting below the new midpoint before reposting.',
+          'During an internal Total Rewards audit, HR concludes that a $120,000 spread covering multiple levels undermines good-faith expectations in states such as California, Colorado, New York, and Washington. The team splits the opening into two clearly leveled postings (People Partner II and Senior People Partner) with narrower market-backed bands, adds a clear benefits summary, and reviews current team compa-ratios before relaunching.',
+      },
+      {
+        title: 'Illustrative Scenario 2: Agency Posting Omits Pay Range and Benefits Text',
+        baseline:
+          'A mid-size manufacturer engages a third-party staffing agency to source a remote Payroll Manager reporting into the Chicago, IL office. The recruiter publishes a LinkedIn post listing "Competitive salary plus great perks" with no dollar range.',
+        outcome:
+          'Because Illinois and other supervisor-reporting jurisdictions apply transparency obligations to third-party recruiters acting on the employer’s behalf, HR pauses the external ad, delivers the approved base range and benefits summary in writing, requires the agency to update the live post immediately, and adds mandatory pay-transparency clauses to future agency contracts.',
       },
     ],
     faqs: [
       {
-        question: 'Does a remote job posting trigger state pay-transparency laws if the role can be done from anywhere in the US?',
+        question: 'Does a remote US job posting trigger pay-transparency laws if the company has no office in CA, CO, or NY?',
         answer:
-          'Generally yes. If the job could be performed by a resident of a covered state such as Colorado, California, New York, or Washington, recruiters should follow the strictest applicable disclosure rules.',
+          'Often yes. If the employer meets the statutory headcount threshold and the remote role could be performed by a resident of a covered state—or reports into a manager or office there—the posting should follow the strictest applicable disclosure rules.',
       },
       {
-        question: 'Can we exclude Colorado or New York candidates just to avoid posting a salary range?',
+        question: 'Can employers exclude Colorado or New York candidates just to avoid publishing salary ranges?',
         answer:
-          'Regulators scrutinize blanket exclusions closely, and several states explicitly prohibit using exclusion disclaimers solely to bypass transparency requirements. Publishing accurate pay ranges nationwide is usually simpler and safer.',
+          'Regulators scrutinize blanket exclusion disclaimers closely, and jurisdictions such as Colorado restrict excluding state applicants solely to dodge pay-posting rules. Publishing accurate ranges nationwide is usually simpler, fairer, and safer.',
       },
       {
-        question: 'Are companies required to include bonus or equity figures inside the base range?',
+        question: 'Do we have to include bonus, commission, or equity numbers inside the base salary range?',
         answer:
-          'Most statutes require the base salary or hourly wage range. Several jurisdictions (such as Colorado and Washington) also require a general description of bonuses, commissions, equity, or other benefits without forcing exact variable payout guarantees.',
+          'Most statutes require disclosing the base salary or hourly wage range. Several states (including Colorado, Washington, Illinois, and New Jersey) also require a general description of bonuses, commissions, equity, and benefits without forcing exact variable payout guarantees.',
       },
       {
-        question: 'What if an exceptional candidate negotiates above the posted maximum?',
+        question: 'What if a finalist negotiates above the posted maximum salary?',
         answer:
-          'Document the objective business reason (such as expanded scope or higher leveling) and update the approved band and posting if the position truly represents a higher level. Review internal peers for pay-equity consistency.',
+          'Pause before sending the offer. Confirm whether the candidate actually qualifies for a higher job level, obtain Total Rewards and Finance approval, document the objective business rationale, check internal peer pay equity, and update the posted band if recruiting remains open.',
       },
       {
-        question: 'Do pay-transparency laws also ban asking candidates for salary history?',
+        question: 'Do pay-transparency laws also ban asking candidates for prior salary history?',
         answer:
-          'Many states and cities separately restrict or prohibit asking applicants for prior compensation. Verify applicable salary-history bans alongside posting-disclosure rules.',
+          'Many states and cities separately restrict or prohibit asking applicants about current or historical compensation. Remove salary-history fields from applications and recruiter scripts nationwide to reduce compliance errors.',
+      },
+      {
+        question: 'Must internal promotion postings include the salary range?',
+        answer:
+          'In several jurisdictions—including Colorado, New York, Massachusetts, and New Jersey—covered promotional and transfer opportunities must disclose pay ranges internally as well as externally.',
+      },
+      {
+        question: 'What happens if an existing employee discovers a new-hire posting pays above their current salary?',
+        answer:
+          'Audit internal compa-ratios before publishing ranges so leadership can prepare either targeted equity adjustments or clear, objective explanations tied to job scope, tenure, and performance. Consistent leveling bands protect morale and Equal Pay compliance.',
       },
     ],
     primarySources: [
@@ -391,9 +726,14 @@ export const EDITORIAL_GUIDES: EditorialGuide[] = [
       { label: 'New York DOL – Pay Transparency Law', url: 'https://dol.ny.gov/pay-transparency' },
       { label: 'Colorado CDLE – Equal Pay for Equal Work Act', url: 'https://cdle.colorado.gov/equalpaytransparency' },
       { label: 'WA L&I – Equal Pay & Opportunities Act', url: 'https://www.lni.wa.gov/workers-rights/wages/equal-pay-opportunities-act/' },
+      { label: 'Illinois DOL – Equal Pay Act Amendments (HB 3129)', url: 'https://labor.illinois.gov/laws-rules/conmed/equal-pay-act.html' },
+      { label: 'Massachusetts AGO – Wage Transparency Act Guidance', url: 'https://www.mass.gov/info-details/pay-transparency-in-massachusetts' },
+      { label: 'New Jersey DOL – Pay Transparency Law Guidance', url: 'https://www.nj.gov/labor/wageandhour/' },
+      { label: 'EEOC – Equal Pay / Compensation Discrimination', url: 'https://www.eeoc.gov/equal-paycompensation-discrimination' },
     ],
     secondarySources: [
       { label: 'WorldatWork – Total Rewards Standards', url: 'https://worldatwork.org/' },
+      { label: 'SHRM – Pay Transparency & Compensation Resources', url: 'https://www.shrm.org/' },
     ],
     relatedLinks: [
       TOOL_LINKS.compa('Check compa-ratio positioning before finalizing posted bands.'),

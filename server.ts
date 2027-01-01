@@ -5,6 +5,7 @@ import fs from 'fs';
 import { fileURLToPath } from 'url';
 import dotenv from 'dotenv';
 import { registerJobPortal } from './server/jobPortalRouter.ts';
+import { createSsrSeoMiddleware } from './server/ssrSeo.ts';
 
 dotenv.config();
 
@@ -153,8 +154,14 @@ async function startServer() {
       },
       appType: 'spa',
     });
+    app.use(
+      createSsrSeoMiddleware(__dirname, false, (url, html) =>
+        vite.transformIndexHtml(url, html)
+      )
+    );
     app.use(vite.middlewares);
   } else {
+    app.use(createSsrSeoMiddleware(__dirname, true));
     app.use(express.static(path.resolve(__dirname, 'dist')));
     app.get('*', (_req, res) => {
       res.sendFile(path.resolve(__dirname, 'dist', 'index.html'));

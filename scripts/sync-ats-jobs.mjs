@@ -10,10 +10,12 @@ const ROOT = path.resolve(__dirname, '..');
 const DATA_DIR = path.join(ROOT, 'data');
 const STORE_PATH = path.join(DATA_DIR, 'portal-store.json');
 const CACHE_PATH = path.join(DATA_DIR, '.sync-cache.json');
+const SNAPSHOT_PATH = path.join(ROOT, 'public', 'data', 'jobs.json');
+const SITEMAP_PATH = path.join(ROOT, 'public', 'sitemap.xml');
 const DRY_RUN = process.argv.includes('--dry-run') || process.env.DRY_RUN === 'true';
 
 const PER_COMPANY_CAP = 8;
-const PER_RUN_CAP = 60;
+const PER_RUN_CAP = 200;
 const MAX_POSTING_AGE_DAYS = 90;
 
 function buildLightweightLogoUrl(websiteUrl, size = 128) {
@@ -53,6 +55,33 @@ const ATS_BOARDS = [
   { provider: 'lever', token: 'plaid', company: 'Plaid', website: 'https://plaid.com' },
   { provider: 'smartrecruiters', token: 'Visa', company: 'Visa', website: 'https://usa.visa.com' },
   { provider: 'smartrecruiters', token: 'Square', company: 'Block', website: 'https://block.xyz' },
+  // Expanded non-tech & cross-industry verified US employers
+  { provider: 'greenhouse', token: 'andurilindustries', company: 'Anduril Industries', website: 'https://www.anduril.com' },
+  { provider: 'greenhouse', token: 'spacex', company: 'SpaceX', website: 'https://www.spacex.com' },
+  { provider: 'greenhouse', token: 'brex', company: 'Brex', website: 'https://www.brex.com' },
+  { provider: 'greenhouse', token: 'toast', company: 'Toast', website: 'https://pos.toasttab.com' },
+  { provider: 'greenhouse', token: 'relativity', company: 'Relativity Space', website: 'https://www.relativityspace.com' },
+  { provider: 'greenhouse', token: 'chime', company: 'Chime', website: 'https://www.chime.com' },
+  { provider: 'greenhouse', token: 'flexport', company: 'Flexport', website: 'https://www.flexport.com' },
+  { provider: 'greenhouse', token: 'oscar', company: 'Oscar Health', website: 'https://www.hioscar.com' },
+  { provider: 'greenhouse', token: 'doordashusa', company: 'DoorDash', website: 'https://www.doordash.com' },
+  { provider: 'greenhouse', token: 'sofi', company: 'SoFi', website: 'https://www.sofi.com' },
+  { provider: 'greenhouse', token: 'affirm', company: 'Affirm', website: 'https://www.affirm.com' },
+  { provider: 'greenhouse', token: 'sweetgreen', company: 'sweetgreen', website: 'https://www.sweetgreen.com' },
+  { provider: 'greenhouse', token: 'redwoodmaterials', company: 'Redwood Materials', website: 'https://www.redwoodmaterials.com' },
+  { provider: 'greenhouse', token: 'duolingo', company: 'Duolingo', website: 'https://www.duolingo.com' },
+  { provider: 'ashby', token: 'watershed', company: 'Watershed', website: 'https://watershed.com' },
+  { provider: 'greenhouse', token: 'carvana', company: 'Carvana', website: 'https://www.carvana.com' },
+  { provider: 'ashby', token: 'mercor', company: 'Mercor', website: 'https://mercor.com' },
+  { provider: 'ashby', token: 'perplexity', company: 'Perplexity', website: 'https://www.perplexity.ai' },
+  { provider: 'greenhouse', token: 'samsara', company: 'Samsara', website: 'https://www.samsara.com' },
+  { provider: 'greenhouse', token: 'zocdoc', company: 'Zocdoc', website: 'https://www.zocdoc.com' },
+  { provider: 'greenhouse', token: 'pinterest', company: 'Pinterest', website: 'https://www.pinterest.com' },
+  { provider: 'greenhouse', token: 'veracyte', company: 'Veracyte', website: 'https://www.veracyte.com' },
+  { provider: 'greenhouse', token: 'lucidmotors', company: 'Lucid Motors', website: 'https://lucidmotors.com' },
+  { provider: 'greenhouse', token: 'waymo', company: 'Waymo', website: 'https://waymo.com' },
+  { provider: 'greenhouse', token: 'flatironhealth', company: 'Flatiron Health', website: 'https://flatiron.com' },
+  { provider: 'greenhouse', token: 'voxmedia', company: 'Vox Media', website: 'https://www.voxmedia.com' },
 ];
 
 const HR_TITLE_INCLUDE = /\b(human resources|hr\b|hrbp|hris|people ops|people operations|people partner|people analytics|people experience|people program|people systems|talent acquisition|recruiter|recruiting|sourcer|talent partner|total rewards|compensation|benefits|payroll|employee relations|labor relations|learning\s*(?:&|and)\s*development|l&d\b|organizational development|org development|dei\b|diversity|inclusion|chief people officer|chro|vp,?\s*people|head of people|workforce planning|immigration specialist|hr compliance|leave of absence)\b/i;
@@ -610,12 +639,90 @@ function loadStore() {
   };
 }
 
+function escapeXml(str) {
+  return String(str || '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&apos;');
+}
+
+function writeSnapshotAndSitemap(store, syncedAt) {
+  const activeJobs = store.jobs.filter((j) => j.status === 'ACTIVE');
+  const uniqueCompanies = new Set(activeJobs.map((j) => String(j.company || '').toLowerCase())).size;
+  const disclosedPayCount = activeJobs.filter((j) => j.salaryDisclosed && j.salary).length;
+  const snapshot = {
+    lastSyncedAt: syncedAt,
+    totalActive: activeJobs.length,
+    disclosedPayCount,
+    uniqueCompanies,
+    jobs: activeJobs,
+  };
+  fs.mkdirSync(path.dirname(SNAPSHOT_PATH), { recursive: true });
+  fs.writeFileSync(SNAPSHOT_PATH, JSON.stringify(snapshot, null, 2));
+
+  const safeOrigin = (process.env.APP_URL || 'https://peopleofficer.com').replace(/\/+$/, '');
+  const today = new Date().toISOString().slice(0, 10);
+  const urls = [
+    { loc: `${safeOrigin}/`, lastmod: today, changefreq: 'daily', priority: '1.0' },
+    { loc: `${safeOrigin}/jobs`, lastmod: today, changefreq: 'hourly', priority: '0.9' },
+    { loc: `${safeOrigin}/guides`, lastmod: today, changefreq: 'weekly', priority: '0.9' },
+    { loc: `${safeOrigin}/guides/exempt-vs-non-exempt-audit-guide`, lastmod: today, changefreq: 'monthly', priority: '0.8' },
+    { loc: `${safeOrigin}/guides/multi-state-remote-hiring-checklist`, lastmod: today, changefreq: 'monthly', priority: '0.8' },
+    { loc: `${safeOrigin}/guides/pay-transparency-offer-letter-audit`, lastmod: today, changefreq: 'monthly', priority: '0.8' },
+    { loc: `${safeOrigin}/guides/us-offboarding-final-pay-checklist`, lastmod: '2026-12-29', changefreq: 'monthly', priority: '0.8' },
+    { loc: `${safeOrigin}/about`, lastmod: today, changefreq: 'monthly', priority: '0.6' },
+    { loc: `${safeOrigin}/editorial-policy`, lastmod: today, changefreq: 'monthly', priority: '0.6' },
+    { loc: `${safeOrigin}/contact`, lastmod: today, changefreq: 'monthly', priority: '0.6' },
+    { loc: `${safeOrigin}/privacy-policy`, lastmod: today, changefreq: 'monthly', priority: '0.5' },
+    { loc: `${safeOrigin}/cookie-policy`, lastmod: today, changefreq: 'monthly', priority: '0.5' },
+    { loc: `${safeOrigin}/terms`, lastmod: today, changefreq: 'monthly', priority: '0.5' },
+    { loc: `${safeOrigin}/disclaimer`, lastmod: today, changefreq: 'monthly', priority: '0.5' },
+    { loc: `${safeOrigin}/accessibility`, lastmod: today, changefreq: 'monthly', priority: '0.4' },
+    ...activeJobs.map((j) => ({
+      loc: `${safeOrigin}/job/${encodeURIComponent(j.id)}`,
+      lastmod: String(j.datePosted || today).slice(0, 10),
+      changefreq: 'daily',
+      priority: '0.8',
+    })),
+  ];
+  const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls
+    .map(
+      (u) =>
+        `  <url>\n    <loc>${escapeXml(u.loc)}</loc>\n    <lastmod>${escapeXml(u.lastmod)}</lastmod>\n    <changefreq>${u.changefreq}</changefreq>\n    <priority>${u.priority}</priority>\n  </url>`
+    )
+    .join('\n')}\n</urlset>\n`;
+  fs.writeFileSync(SITEMAP_PATH, xml);
+  return snapshot;
+}
+
 async function main() {
   fs.mkdirSync(DATA_DIR, { recursive: true });
   const store = loadStore();
   const existingByFp = new Map();
   for (const job of store.jobs) {
+    if (!job.companyLogo && job.companyWebsite) {
+      job.companyLogo = buildLightweightLogoUrl(job.companyWebsite);
+    }
     if (job.fingerprint) existingByFp.set(job.fingerprint, job);
+  }
+  // Preserve any active records already published in public/data/jobs.json
+  if (fs.existsSync(SNAPSHOT_PATH)) {
+    try {
+      const snap = JSON.parse(fs.readFileSync(SNAPSHOT_PATH, 'utf-8'));
+      for (const job of Array.isArray(snap?.jobs) ? snap.jobs : []) {
+        if (job.fingerprint && !existingByFp.has(job.fingerprint)) {
+          if (!job.companyLogo && job.companyWebsite) {
+            job.companyLogo = buildLightweightLogoUrl(job.companyWebsite);
+          }
+          existingByFp.set(job.fingerprint, job);
+          store.jobs.push(job);
+        }
+      }
+    } catch {
+      // ignore invalid snapshot
+    }
   }
 
   let rawJobsCount = 0;
@@ -676,6 +783,10 @@ async function main() {
   if (!DRY_RUN) {
     fs.writeFileSync(STORE_PATH, JSON.stringify(store, null, 2));
     fs.writeFileSync(CACHE_PATH, JSON.stringify({ updatedAt: syncLog.timestamp, totalJobs: store.jobs.length, newIds: collected.map((c) => c.id) }, null, 2));
+    const snapshot = writeSnapshotAndSitemap(store, syncLog.timestamp);
+    syncLog.snapshotTotalActive = snapshot.totalActive;
+    syncLog.snapshotUniqueCompanies = snapshot.uniqueCompanies;
+    syncLog.snapshotDisclosedPay = snapshot.disclosedPayCount;
   }
 
   console.log(JSON.stringify(syncLog, null, 2));
