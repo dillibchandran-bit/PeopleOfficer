@@ -23,6 +23,7 @@ import { JobDetailView } from './components/jobs/JobDetailView';
 import { JobAdminView } from './components/jobs/JobAdminView';
 import { GuidesListView } from './components/guides/GuidesListView';
 import { GuideDetailView } from './components/guides/GuideDetailView';
+import { HrPulseView } from './components/pulse/HrPulseView';
 import { COUNTRY_PACKS } from './data/countries';
 import { EDITORIAL_GUIDES, getGuideBySlug } from './data/guides';
 import { HR_TOOLS } from './data/tools';
@@ -36,6 +37,7 @@ import {
   ToolCategory,
 } from './types/hr';
 import { AdSenseConfig, JobPosting, JobsSnapshot } from './types/jobs';
+import { HrPulseSnapshot } from './types/pulse';
 import { getSavedJobIds, setSavedJobIds as persistSavedJobIds } from './utils/jobHelpers';
 import { applyJobPortalSEO, buildJobsDirectoryGraphJsonLd } from './utils/jobSchema';
 import { updatePageSEO } from './utils/seo';
@@ -45,6 +47,7 @@ const VALID_SECTIONS: NavSection[] = [
   'jobs',
   'job-detail',
   'jobs-admin',
+  'pulse',
   'guides',
   'guide-detail',
   'mis',
@@ -200,6 +203,9 @@ function readInitialRoute(): {
     return { section: 'jobs-admin', toolId: null, templateId: HR_TEMPLATES[0].id, jobId: null, guideSlug: null, country: 'US_FED' };
   }
   const cleanPath = pathname.replace(/\/+$/, '') || '/';
+  if (cleanPath === '/pulse') {
+    return { section: 'pulse', toolId: null, templateId: HR_TEMPLATES[0].id, jobId: null, guideSlug: null, country: 'US_FED' };
+  }
   if (cleanPath === '/guides' || cleanPath === '/blog') {
     return { section: 'guides', toolId: null, templateId: HR_TEMPLATES[0].id, jobId: null, guideSlug: null, country: 'US_FED' };
   }
@@ -261,6 +267,8 @@ export default function App() {
   const [isRefreshingFeed, setIsRefreshingFeed] = useState(false);
   const [jobsSnapshot, setJobsSnapshot] = useState<JobsSnapshot | null>(null);
   const [jobsLoading, setJobsLoading] = useState(true);
+  const [pulseSnapshot, setPulseSnapshot] = useState<HrPulseSnapshot | null>(null);
+  const [pulseLoading, setPulseLoading] = useState(true);
   const [savedJobIds, setSavedJobIdsState] = useState<string[]>(() => getSavedJobIds());
   const [adsenseConfig, setAdsenseConfig] = useState<AdSenseConfig | null>(null);
   const { savedItems, isSaved, toggleSave, removeSaved, clearSaved } = useSavedItems();
@@ -334,16 +342,32 @@ export default function App() {
     }
   }, []);
 
+  const loadPulseSnapshot = useCallback(async () => {
+    setPulseLoading(true);
+    try {
+      const res = await fetch('/data/hr-pulse.json', { cache: 'no-store' });
+      if (res.ok) {
+        const data = (await res.json()) as HrPulseSnapshot;
+        if (data?.headline) setPulseSnapshot(data);
+      }
+    } catch {
+      // Keep null gracefully
+    } finally {
+      setPulseLoading(false);
+    }
+  }, []);
+
   useEffect(() => {
     loadUpdatesFeed();
     loadJobsSnapshot();
+    loadPulseSnapshot();
     fetch('/api/adsense-config')
       .then((r) => (r.ok ? r.json() : null))
       .then((cfg) => {
         if (cfg) setAdsenseConfig(cfg);
       })
       .catch(() => {});
-  }, [loadUpdatesFeed, loadJobsSnapshot]);
+  }, [loadUpdatesFeed, loadJobsSnapshot, loadPulseSnapshot]);
 
   // Handle browser Back/Forward across /jobs, /job/:id, /admin/jobs, and ?tab=
   useEffect(() => {
@@ -411,6 +435,24 @@ export default function App() {
         description: 'Authenticated administration panel for PeopleOfficer US HR Job Portal.',
         canonicalUrl: `${window.location.origin}/admin/jobs`,
         robots: 'noindex, nofollow',
+      });
+      return;
+    }
+    if (activeSection === 'pulse') {
+      if (window.location.pathname !== '/pulse' || window.location.search) {
+        window.history.replaceState(null, '', '/pulse');
+      }
+      const h = pulseSnapshot?.headline;
+      updatePageSEO({
+        title: h?.totalActive
+          ? `US HR Tech & Hiring Pulse (${h.totalActive} Roles, ${h.uniqueCompanies} Employers) – PeopleOfficer`
+          : 'US HR Tech & Hiring Pulse – PeopleOfficer',
+        description: h?.totalActive
+          ? `Weekly market intelligence from ${h.totalActive} active US HR postings across ${h.uniqueCompanies} employers (${h.disclosedPayPct}% disclose pay): HRIS/ATS tool demand, certifications, and remote share.`
+          : 'Weekly US HR market intelligence tracking HRIS/ATS tool demand, certifications, work modes, and disclosed compensation bands.',
+        canonicalUrl: `${window.location.origin}/pulse`,
+        pulse: pulseSnapshot,
+        pulseIndex: true,
       });
       return;
     }
@@ -555,7 +597,7 @@ export default function App() {
         country: activeCountry,
       });
     }
-  }, [activeSection, selectedToolId, selectedTemplateId, selectedJobId, selectedGuideSlug, activeCountry, jobsSnapshot]);
+  }, [activeSection, selectedToolId, selectedTemplateId, selectedJobId, selectedGuideSlug, activeCountry, jobsSnapshot, pulseSnapshot]);
 
   const handleNavigate = (section: NavSection) => {
     setActiveSection(section);
@@ -690,6 +732,15 @@ export default function App() {
             updates={feed.items}
             onOpenTool={handleOpenTool}
             onNavigate={handleNavigate}
+          />
+        )}
+
+        {activeSection === 'pulse' && (
+          <HrPulseView
+            pulse={pulseSnapshot}
+            loading={pulseLoading}
+            onNavigateJobs={() => handleNavigate('jobs')}
+            onNavigateEditorial={() => handleNavigate('editorial')}
           />
         )}
 

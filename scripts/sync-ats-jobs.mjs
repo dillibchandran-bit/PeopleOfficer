@@ -2,6 +2,7 @@
 import fs from 'fs';
 import path from 'path';
 import crypto from 'crypto';
+import { execFileSync } from 'child_process';
 import { fileURLToPath } from 'url';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -667,6 +668,7 @@ function writeSnapshotAndSitemap(store, syncedAt) {
   const urls = [
     { loc: `${safeOrigin}/`, lastmod: today, changefreq: 'daily', priority: '1.0' },
     { loc: `${safeOrigin}/jobs`, lastmod: today, changefreq: 'hourly', priority: '0.9' },
+    { loc: `${safeOrigin}/pulse`, lastmod: today, changefreq: 'weekly', priority: '0.9' },
     { loc: `${safeOrigin}/guides`, lastmod: today, changefreq: 'weekly', priority: '0.9' },
     { loc: `${safeOrigin}/guides/exempt-vs-non-exempt-audit-guide`, lastmod: today, changefreq: 'monthly', priority: '0.8' },
     { loc: `${safeOrigin}/guides/multi-state-remote-hiring-checklist`, lastmod: today, changefreq: 'monthly', priority: '0.8' },
@@ -787,6 +789,13 @@ async function main() {
     syncLog.snapshotTotalActive = snapshot.totalActive;
     syncLog.snapshotUniqueCompanies = snapshot.uniqueCompanies;
     syncLog.snapshotDisclosedPay = snapshot.disclosedPayCount;
+    try {
+      execFileSync(process.execPath, [path.join(__dirname, 'generate-hr-pulse.mjs')], { stdio: 'pipe' });
+      syncLog.pulseUpdated = true;
+    } catch (pulseErr) {
+      syncLog.pulseUpdated = false;
+      console.error('Pulse generation warning:', pulseErr?.message || pulseErr);
+    }
   }
 
   console.log(JSON.stringify(syncLog, null, 2));

@@ -283,6 +283,87 @@ interface SeoPayload {
 function resolveRouteSeo(req: Request, origin: string): SeoPayload | null {
   const cleanPath = (req.path || '/').replace(/\/+$/, '') || '/';
 
+  // 0. Weekly US HR Tech & Hiring Pulse (/pulse)
+  if (cleanPath === '/pulse') {
+    const canonical = `${origin}/pulse`;
+    let pulseData: {
+      weekLabel?: string;
+      weekKey?: string;
+      generatedAt?: string;
+      headline?: {
+        totalActive?: number;
+        uniqueCompanies?: number;
+        disclosedPayCount?: number;
+        disclosedPayPct?: number;
+        medianAnnualSalary?: number | null;
+        remotePct?: number;
+        hybridPct?: number;
+      };
+      techStack?: { all?: Array<{ label: string; count: number; sharePct: number }> };
+      certifications?: Array<{ label: string; count: number; sharePct: number }>;
+    } | null = null;
+    try {
+      const pulsePath = path.resolve(process.cwd(), 'public', 'data', 'hr-pulse.json');
+      if (fs.existsSync(pulsePath)) {
+        pulseData = JSON.parse(fs.readFileSync(pulsePath, 'utf-8'));
+      }
+    } catch {
+      pulseData = null;
+    }
+    const h = pulseData?.headline;
+    const title = h?.totalActive
+      ? `US HR Tech & Hiring Pulse (${h.totalActive} Roles, ${h.uniqueCompanies} Employers) – PeopleOfficer`
+      : 'US HR Tech & Hiring Pulse – PeopleOfficer';
+    const medStr = h?.medianAnnualSalary
+      ? `$${Math.round(h.medianAnnualSalary).toLocaleString('en-US')}`
+      : 'disclosed USD bands';
+    const description = h?.totalActive
+      ? `Weekly market intelligence from ${h.totalActive} active US HR postings across ${h.uniqueCompanies} employers (${h.disclosedPayPct}% disclose pay; median ${medStr}): HRIS/ATS demand, certifications, and remote share.`
+      : 'Weekly US HR market intelligence tracking HRIS/ATS tool demand, certifications, work modes, and disclosed compensation bands from verified employer ATS postings.';
+    const techItems = (pulseData?.techStack?.all || [])
+      .slice(0, 10)
+      .map((t) => `<li>${escapeHtml(t.label)}: ${t.count} mentions (${t.sharePct}%)</li>`)
+      .join('');
+    const certItems = (pulseData?.certifications || [])
+      .slice(0, 6)
+      .map((c) => `<li>${escapeHtml(c.label)}: ${c.count} mentions (${c.sharePct}%)</li>`)
+      .join('');
+    return {
+      title,
+      description,
+      canonical,
+      ogType: 'website',
+      jsonLd: {
+        '@context': 'https://schema.org',
+        '@graph': [
+          {
+            '@type': 'Dataset',
+            name: title,
+            description,
+            url: canonical,
+            dateModified: pulseData?.generatedAt?.slice(0, 10) || '2027-01-01',
+            creator: { '@type': 'Organization', name: 'PeopleOfficer', url: origin },
+            distribution: {
+              '@type': 'DataDownload',
+              encodingFormat: 'application/json',
+              contentUrl: `${origin}/data/hr-pulse.json`,
+            },
+            spatialCoverage: 'United States',
+            license: `${origin}/terms`,
+          },
+          {
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'PeopleOfficer', item: origin },
+              { '@type': 'ListItem', position: 2, name: 'HR Tech & Hiring Pulse', item: canonical },
+            ],
+          },
+        ],
+      },
+      noscriptHtml: `<main><article><h1>US HR Tech &amp; Hiring Pulse</h1><p>${escapeHtml(description)}</p>${techItems ? `<h2>Top HR Tech Mentions</h2><ul>${techItems}</ul>` : ''}${certItems ? `<h2>Certifications Mentioned</h2><ul>${certItems}</ul>` : ''}<p><a href="/jobs">Browse Active US HR Jobs</a></p></article></main>`,
+    };
+  }
+
   // 1. Guides index (/guides and /blog alias)
   if (cleanPath === '/guides' || cleanPath === '/blog') {
     const canonical = `${origin}/guides`;

@@ -10,6 +10,7 @@ interface HeaderProps {
 
 const NAV_ITEMS: { id: NavSection; label: string }[] = [
   { id: 'jobs', label: 'Jobs' },
+  { id: 'pulse', label: 'Pulse' },
   { id: 'tools', label: 'Tools' },
   { id: 'templates', label: 'Templates' },
   { id: 'countries', label: 'States' },

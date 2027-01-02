@@ -158,6 +158,19 @@ export const Footer: React.FC<FooterProps> = ({
             </li>
             <li>
               <a
+                href="/pulse"
+                onClick={(e) => {
+                  if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+                  e.preventDefault();
+                  onNavigate('pulse');
+                }}
+                className="hover:text-blue-900 hover:underline"
+              >
+                HR Tech Pulse
+              </a>
+            </li>
+            <li>
+              <a
                 href="/guides"
                 onClick={(e) => {
                   if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;

@@ -15,6 +15,7 @@ export type NavSection =
   | 'jobs'
   | 'job-detail'
   | 'jobs-admin'
+  | 'pulse'
   | 'guides'
   | 'guide-detail'
   | 'mis'

@@ -1,0 +1,48 @@
+[
+  {
+    "weekKey": "2026-W53",
+    "recordedAt": "2027-01-02T04:29:33.502Z",
+    "totalActive": 190,
+    "uniqueCompanies": 39,
+    "disclosedPayCount": 119,
+    "remotePct": 32.1,
+    "hybridPct": 5.8,
+    "onsitePct": 62.1,
+    "medianAnnualSalary": 157500,
+    "topTech": {
+      "Workday": 38,
+      "ADP": 5,
+      "UKG": 4,
+      "Rippling": 2,
+      "SAP SuccessFactors": 1,
+      "Dayforce": 1,
+      "ServiceNow": 2,
+      "Greenhouse": 35,
+      "Ashby": 13,
+      "LinkedIn Recruiter": 12,
+      "Gem": 8,
+      "Lever": 1,
+      "Excel": 28,
+      "SQL": 9,
+      "Lattice": 8,
+      "Python": 6,
+      "Tableau": 2,
+      "Looker": 1,
+      "Power BI": 1,
+      "Visier": 1
+    },
+    "topFunctions": {
+      "HRBP (HR Business Partner)": 16,
+      "Learning & Development (L&D)": 9,
+      "Total Rewards / Compensation & Benefits": 29,
+      "Talent Acquisition / Recruiting": 32,
+      "Executive HR (VP / CHRO)": 2,
+      "People Operations / Generalist": 73,
+      "Payroll & HR Compliance": 10,
+      "Workplace & Operations": 2,
+      "HRIS / People Analytics": 9,
+      "DEI & Culture": 1,
+      "Employee Relations / Labor Relations": 7
+    }
+  }
+]

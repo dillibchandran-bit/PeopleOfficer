@@ -1,0 +1,1000 @@
+{
+  "generatedAt": "2027-01-02T04:29:33.502Z",
+  "weekKey": "2026-W53",
+  "weekLabel": "Week of Jan 2, 2027",
+  "sourceLastSyncedAt": "2027-01-01T08:05:34.441Z",
+  "hasWeekOverWeek": false,
+  "previousWeekKey": null,
+  "headline": {
+    "totalActive": 190,
+    "uniqueCompanies": 39,
+    "disclosedPayCount": 119,
+    "disclosedPayPct": 62.6,
+    "annualSalarySampleSize": 115,
+    "medianAnnualSalary": 157500,
+    "remoteCount": 61,
+    "remotePct": 32.1,
+    "hybridCount": 11,
+    "hybridPct": 5.8,
+    "onsiteCount": 118,
+    "onsitePct": 62.1
+  },
+  "techStack": {
+    "all": [
+      {
+        "label": "Workday",
+        "count": 38,
+        "sharePct": 20,
+        "group": "HRIS & Payroll",
+        "deltaCount": null,
+        "deltaPctPts": null
+      },
+      {
+        "label": "Greenhouse",
+        "count": 35,
+        "sharePct": 18.4,
+        "group": "ATS & Recruiting",
+        "deltaCount": null,
+        "deltaPctPts": null
+      },
+      {
+        "label": "Excel",
+        "count": 28,
+        "sharePct": 14.7,
+        "group": "Analytics & Performance",
+        "deltaCount": null,
+        "deltaPctPts": null
+      },
+      {
+        "label": "Ashby",
+        "count": 13,
+        "sharePct": 6.8,
+        "group": "ATS & Recruiting",
+        "deltaCount": null,
+        "deltaPctPts": null
+      },
+      {
+        "label": "LinkedIn Recruiter",
+        "count": 12,
+        "sharePct": 6.3,
+        "group": "ATS & Recruiting",
+        "deltaCount": null,
+        "deltaPctPts": null
+      },
+      {
+        "label": "SQL",
+        "count": 9,
+        "sharePct": 4.7,
+        "group": "Analytics & Performance",
+        "deltaCount": null,
+        "deltaPctPts": null
+      },
+      {
+        "label": "Gem",
+        "count": 8,
+        "sharePct": 4.2,
+        "group": "ATS & Recruiting",
+        "deltaCount": null,
+        "deltaPctPts": null
+      },
+      {
+        "label": "Lattice",
+        "count": 8,
+        "sharePct": 4.2,
+        "group": "Analytics & Performance",
+        "deltaCount": null,
+        "deltaPctPts": null
+      },
+      {
+        "label": "Python",
+        "count": 6,
+        "sharePct": 3.2,
+        "group": "Analytics & Performance",
+        "deltaCount": null,
+        "deltaPctPts": null
+      },
+      {
+        "label": "ADP",
+        "count": 5,
+        "sharePct": 2.6,
+        "group": "HRIS & Payroll",
+        "deltaCount": null,
+        "deltaPctPts": null
+      },
+      {
+        "label": "UKG",
+        "count": 4,
+        "sharePct": 2.1,
+        "group": "HRIS & Payroll",
+        "deltaCount": null,
+        "deltaPctPts": null
+      },
+      {
+        "label": "Rippling",
+        "count": 2,
+        "sharePct": 1.1,
+        "group": "HRIS & Payroll",
+        "deltaCount": null,
+        "deltaPctPts": null
+      },
+      {
+        "label": "ServiceNow",
+        "count": 2,
+        "sharePct": 1.1,
+        "group": "HRIS & Payroll",
+        "deltaCount": null,
+        "deltaPctPts": null
+      },
+      {
+        "label": "Tableau",
+        "count": 2,
+        "sharePct": 1.1,
+        "group": "Analytics & Performance",
+        "deltaCount": null,
+        "deltaPctPts": null
+      },
+      {
+        "label": "SAP SuccessFactors",
+        "count": 1,
+        "sharePct": 0.5,
+        "group": "HRIS & Payroll",
+        "deltaCount": null,
+        "deltaPctPts": null
+      },
+      {
+        "label": "Dayforce",
+        "count": 1,
+        "sharePct": 0.5,
+        "group": "HRIS & Payroll",
+        "deltaCount": null,
+        "deltaPctPts": null
+      },
+      {
+        "label": "Lever",
+        "count": 1,
+        "sharePct": 0.5,
+        "group": "ATS & Recruiting",
+        "deltaCount": null,
+        "deltaPctPts": null
+      },
+      {
+        "label": "Looker",
+        "count": 1,
+        "sharePct": 0.5,
+        "group": "Analytics & Performance",
+        "deltaCount": null,
+        "deltaPctPts": null
+      },
+      {
+        "label": "Power BI",
+        "count": 1,
+        "sharePct": 0.5,
+        "group": "Analytics & Performance",
+        "deltaCount": null,
+        "deltaPctPts": null
+      },
+      {
+        "label": "Visier",
+        "count": 1,
+        "sharePct": 0.5,
+        "group": "Analytics & Performance",
+        "deltaCount": null,
+        "deltaPctPts": null
+      }
+    ],
+    "hrisPayroll": [
+      {
+        "label": "Workday",
+        "count": 38,
+        "sharePct": 20,
+        "group": "HRIS & Payroll",
+        "deltaCount": null,
+        "deltaPctPts": null
+      },
+      {
+        "label": "ADP",
+        "count": 5,
+        "sharePct": 2.6,
+        "group": "HRIS & Payroll",
+        "deltaCount": null,
+        "deltaPctPts": null
+      },
+      {
+        "label": "UKG",
+        "count": 4,
+        "sharePct": 2.1,
+        "group": "HRIS & Payroll",
+        "deltaCount": null,
+        "deltaPctPts": null
+      },
+      {
+        "label": "Rippling",
+        "count": 2,
+        "sharePct": 1.1,
+        "group": "HRIS & Payroll",
+        "deltaCount": null,
+        "deltaPctPts": null
+      },
+      {
+        "label": "ServiceNow",
+        "count": 2,
+        "sharePct": 1.1,
+        "group": "HRIS & Payroll",
+        "deltaCount": null,
+        "deltaPctPts": null
+      },
+      {
+        "label": "SAP SuccessFactors",
+        "count": 1,
+        "sharePct": 0.5,
+        "group": "HRIS & Payroll",
+        "deltaCount": null,
+        "deltaPctPts": null
+      },
+      {
+        "label": "Dayforce",
+        "count": 1,
+        "sharePct": 0.5,
+        "group": "HRIS & Payroll",
+        "deltaCount": null,
+        "deltaPctPts": null
+      }
+    ],
+    "atsRecruiting": [
+      {
+        "label": "Greenhouse",
+        "count": 35,
+        "sharePct": 18.4,
+        "group": "ATS & Recruiting",
+        "deltaCount": null,
+        "deltaPctPts": null
+      },
+      {
+        "label": "Ashby",
+        "count": 13,
+        "sharePct": 6.8,
+        "group": "ATS & Recruiting",
+        "deltaCount": null,
+        "deltaPctPts": null
+      },
+      {
+        "label": "LinkedIn Recruiter",
+        "count": 12,
+        "sharePct": 6.3,
+        "group": "ATS & Recruiting",
+        "deltaCount": null,
+        "deltaPctPts": null
+      },
+      {
+        "label": "Gem",
+        "count": 8,
+        "sharePct": 4.2,
+        "group": "ATS & Recruiting",
+        "deltaCount": null,
+        "deltaPctPts": null
+      },
+      {
+        "label": "Lever",
+        "count": 1,
+        "sharePct": 0.5,
+        "group": "ATS & Recruiting",
+        "deltaCount": null,
+        "deltaPctPts": null
+      }
+    ],
+    "analyticsPerformance": [
+      {
+        "label": "Excel",
+        "count": 28,
+        "sharePct": 14.7,
+        "group": "Analytics & Performance",
+        "deltaCount": null,
+        "deltaPctPts": null
+      },
+      {
+        "label": "SQL",
+        "count": 9,
+        "sharePct": 4.7,
+        "group": "Analytics & Performance",
+        "deltaCount": null,
+        "deltaPctPts": null
+      },
+      {
+        "label": "Lattice",
+        "count": 8,
+        "sharePct": 4.2,
+        "group": "Analytics & Performance",
+        "deltaCount": null,
+        "deltaPctPts": null
+      },
+      {
+        "label": "Python",
+        "count": 6,
+        "sharePct": 3.2,
+        "group": "Analytics & Performance",
+        "deltaCount": null,
+        "deltaPctPts": null
+      },
+      {
+        "label": "Tableau",
+        "count": 2,
+        "sharePct": 1.1,
+        "group": "Analytics & Performance",
+        "deltaCount": null,
+        "deltaPctPts": null
+      },
+      {
+        "label": "Looker",
+        "count": 1,
+        "sharePct": 0.5,
+        "group": "Analytics & Performance",
+        "deltaCount": null,
+        "deltaPctPts": null
+      },
+      {
+        "label": "Power BI",
+        "count": 1,
+        "sharePct": 0.5,
+        "group": "Analytics & Performance",
+        "deltaCount": null,
+        "deltaPctPts": null
+      },
+      {
+        "label": "Visier",
+        "count": 1,
+        "sharePct": 0.5,
+        "group": "Analytics & Performance",
+        "deltaCount": null,
+        "deltaPctPts": null
+      }
+    ]
+  },
+  "certifications": [
+    {
+      "label": "PHR",
+      "count": 6,
+      "sharePct": 3.2,
+      "deltaCount": null,
+      "deltaPctPts": null
+    },
+    {
+      "label": "SHRM-CP",
+      "count": 3,
+      "sharePct": 1.6,
+      "deltaCount": null,
+      "deltaPctPts": null
+    },
+    {
+      "label": "SPHR",
+      "count": 2,
+      "sharePct": 1.1,
+      "deltaCount": null,
+      "deltaPctPts": null
+    },
+    {
+      "label": "PMP",
+      "count": 2,
+      "sharePct": 1.1,
+      "deltaCount": null,
+      "deltaPctPts": null
+    },
+    {
+      "label": "SHRM-SCP",
+      "count": 1,
+      "sharePct": 0.5,
+      "deltaCount": null,
+      "deltaPctPts": null
+    },
+    {
+      "label": "CCP",
+      "count": 1,
+      "sharePct": 0.5,
+      "deltaCount": null,
+      "deltaPctPts": null
+    },
+    {
+      "label": "CPP / FPC",
+      "count": 1,
+      "sharePct": 0.5,
+      "deltaCount": null,
+      "deltaPctPts": null
+    }
+  ],
+  "complianceSignals": [
+    {
+      "label": "Employee Relations / Investigations",
+      "count": 25,
+      "sharePct": 13.2,
+      "deltaCount": null,
+      "deltaPctPts": null
+    },
+    {
+      "label": "Pay Transparency",
+      "count": 22,
+      "sharePct": 11.6,
+      "deltaCount": null,
+      "deltaPctPts": null
+    },
+    {
+      "label": "E-Verify",
+      "count": 8,
+      "sharePct": 4.2,
+      "deltaCount": null,
+      "deltaPctPts": null
+    },
+    {
+      "label": "FMLA",
+      "count": 4,
+      "sharePct": 2.1,
+      "deltaCount": null,
+      "deltaPctPts": null
+    },
+    {
+      "label": "Union / Labor Relations",
+      "count": 4,
+      "sharePct": 2.1,
+      "deltaCount": null,
+      "deltaPctPts": null
+    },
+    {
+      "label": "Multi-State Compliance",
+      "count": 3,
+      "sharePct": 1.6,
+      "deltaCount": null,
+      "deltaPctPts": null
+    },
+    {
+      "label": "Form I-9",
+      "count": 1,
+      "sharePct": 0.5,
+      "deltaCount": null,
+      "deltaPctPts": null
+    },
+    {
+      "label": "FLSA",
+      "count": 1,
+      "sharePct": 0.5,
+      "deltaCount": null,
+      "deltaPctPts": null
+    }
+  ],
+  "functions": [
+    {
+      "label": "People Operations / Generalist",
+      "count": 73,
+      "sharePct": 38.4,
+      "deltaCount": null,
+      "deltaPctPts": null
+    },
+    {
+      "label": "Talent Acquisition / Recruiting",
+      "count": 32,
+      "sharePct": 16.8,
+      "deltaCount": null,
+      "deltaPctPts": null
+    },
+    {
+      "label": "Total Rewards / Compensation & Benefits",
+      "count": 29,
+      "sharePct": 15.3,
+      "deltaCount": null,
+      "deltaPctPts": null
+    },
+    {
+      "label": "HRBP (HR Business Partner)",
+      "count": 16,
+      "sharePct": 8.4,
+      "deltaCount": null,
+      "deltaPctPts": null
+    },
+    {
+      "label": "Payroll & HR Compliance",
+      "count": 10,
+      "sharePct": 5.3,
+      "deltaCount": null,
+      "deltaPctPts": null
+    },
+    {
+      "label": "Learning & Development (L&D)",
+      "count": 9,
+      "sharePct": 4.7,
+      "deltaCount": null,
+      "deltaPctPts": null
+    },
+    {
+      "label": "HRIS / People Analytics",
+      "count": 9,
+      "sharePct": 4.7,
+      "deltaCount": null,
+      "deltaPctPts": null
+    },
+    {
+      "label": "Employee Relations / Labor Relations",
+      "count": 7,
+      "sharePct": 3.7,
+      "deltaCount": null,
+      "deltaPctPts": null
+    },
+    {
+      "label": "Executive HR (VP / CHRO)",
+      "count": 2,
+      "sharePct": 1.1,
+      "deltaCount": null,
+      "deltaPctPts": null
+    },
+    {
+      "label": "Workplace & Operations",
+      "count": 2,
+      "sharePct": 1.1,
+      "deltaCount": null,
+      "deltaPctPts": null
+    },
+    {
+      "label": "DEI & Culture",
+      "count": 1,
+      "sharePct": 0.5,
+      "deltaCount": null,
+      "deltaPctPts": null
+    }
+  ],
+  "experienceLevels": [
+    {
+      "label": "Senior",
+      "count": 59,
+      "sharePct": 31.1,
+      "deltaCount": null,
+      "deltaPctPts": null
+    },
+    {
+      "label": "Mid-Level",
+      "count": 48,
+      "sharePct": 25.3,
+      "deltaCount": null,
+      "deltaPctPts": null
+    },
+    {
+      "label": "Manager",
+      "count": 38,
+      "sharePct": 20,
+      "deltaCount": null,
+      "deltaPctPts": null
+    },
+    {
+      "label": "Associate / Specialist",
+      "count": 20,
+      "sharePct": 10.5,
+      "deltaCount": null,
+      "deltaPctPts": null
+    },
+    {
+      "label": "Director / VP",
+      "count": 12,
+      "sharePct": 6.3,
+      "deltaCount": null,
+      "deltaPctPts": null
+    },
+    {
+      "label": "Entry Level / Coordinator",
+      "count": 9,
+      "sharePct": 4.7,
+      "deltaCount": null,
+      "deltaPctPts": null
+    },
+    {
+      "label": "Internship",
+      "count": 3,
+      "sharePct": 1.6,
+      "deltaCount": null,
+      "deltaPctPts": null
+    },
+    {
+      "label": "Executive / CHRO",
+      "count": 1,
+      "sharePct": 0.5,
+      "deltaCount": null,
+      "deltaPctPts": null
+    }
+  ],
+  "workModes": [
+    {
+      "label": "On-site",
+      "count": 118,
+      "sharePct": 62.1,
+      "deltaCount": null,
+      "deltaPctPts": null
+    },
+    {
+      "label": "Remote",
+      "count": 61,
+      "sharePct": 32.1,
+      "deltaCount": null,
+      "deltaPctPts": null
+    },
+    {
+      "label": "Hybrid",
+      "count": 11,
+      "sharePct": 5.8,
+      "deltaCount": null,
+      "deltaPctPts": null
+    }
+  ],
+  "topStates": [
+    {
+      "label": "CA",
+      "count": 56,
+      "sharePct": 29.5,
+      "deltaCount": null,
+      "deltaPctPts": null
+    },
+    {
+      "label": "Remote (US-wide)",
+      "count": 40,
+      "sharePct": 21.1,
+      "deltaCount": null,
+      "deltaPctPts": null
+    },
+    {
+      "label": "NY",
+      "count": 34,
+      "sharePct": 17.9,
+      "deltaCount": null,
+      "deltaPctPts": null
+    },
+    {
+      "label": "Other US",
+      "count": 9,
+      "sharePct": 4.7,
+      "deltaCount": null,
+      "deltaPctPts": null
+    },
+    {
+      "label": "AZ",
+      "count": 8,
+      "sharePct": 4.2,
+      "deltaCount": null,
+      "deltaPctPts": null
+    },
+    {
+      "label": "CO",
+      "count": 8,
+      "sharePct": 4.2,
+      "deltaCount": null,
+      "deltaPctPts": null
+    },
+    {
+      "label": "IL",
+      "count": 8,
+      "sharePct": 4.2,
+      "deltaCount": null,
+      "deltaPctPts": null
+    },
+    {
+      "label": "WA",
+      "count": 6,
+      "sharePct": 3.2,
+      "deltaCount": null,
+      "deltaPctPts": null
+    },
+    {
+      "label": "GA",
+      "count": 5,
+      "sharePct": 2.6,
+      "deltaCount": null,
+      "deltaPctPts": null
+    },
+    {
+      "label": "MA",
+      "count": 4,
+      "sharePct": 2.1,
+      "deltaCount": null,
+      "deltaPctPts": null
+    },
+    {
+      "label": "TN",
+      "count": 3,
+      "sharePct": 1.6,
+      "deltaCount": null,
+      "deltaPctPts": null
+    },
+    {
+      "label": "TX",
+      "count": 2,
+      "sharePct": 1.1,
+      "deltaCount": null,
+      "deltaPctPts": null
+    }
+  ],
+  "salariesByFunction": [
+    {
+      "label": "Executive HR (VP / CHRO)",
+      "sampleSize": 2,
+      "min": 216000,
+      "median": 253000,
+      "max": 290000,
+      "unit": "YEAR"
+    },
+    {
+      "label": "People Operations / Generalist",
+      "sampleSize": 41,
+      "min": 57000,
+      "median": 166500,
+      "max": 252747,
+      "unit": "YEAR"
+    },
+    {
+      "label": "Talent Acquisition / Recruiting",
+      "sampleSize": 23,
+      "min": 96200,
+      "median": 157504,
+      "max": 310871,
+      "unit": "YEAR"
+    },
+    {
+      "label": "HRIS / People Analytics",
+      "sampleSize": 6,
+      "min": 104000,
+      "median": 157370,
+      "max": 204500,
+      "unit": "YEAR"
+    },
+    {
+      "label": "Total Rewards / Compensation & Benefits",
+      "sampleSize": 19,
+      "min": 85000,
+      "median": 155000,
+      "max": 256000,
+      "unit": "YEAR"
+    },
+    {
+      "label": "HRBP (HR Business Partner)",
+      "sampleSize": 10,
+      "min": 99630,
+      "median": 143750,
+      "max": 261000,
+      "unit": "YEAR"
+    },
+    {
+      "label": "Learning & Development (L&D)",
+      "sampleSize": 4,
+      "min": 92400,
+      "median": 130324,
+      "max": 163000,
+      "unit": "YEAR"
+    },
+    {
+      "label": "Payroll & HR Compliance",
+      "sampleSize": 5,
+      "min": 91080,
+      "median": 130000,
+      "max": 166500,
+      "unit": "YEAR"
+    },
+    {
+      "label": "Employee Relations / Labor Relations",
+      "sampleSize": 3,
+      "min": 119500,
+      "median": 125000,
+      "max": 206500,
+      "unit": "YEAR"
+    }
+  ],
+  "salariesByExperience": [
+    {
+      "label": "Director / VP",
+      "sampleSize": 12,
+      "min": 194500,
+      "median": 253000,
+      "max": 290000,
+      "unit": "YEAR"
+    },
+    {
+      "label": "Manager",
+      "sampleSize": 31,
+      "min": 85000,
+      "median": 170040,
+      "max": 310871,
+      "unit": "YEAR"
+    },
+    {
+      "label": "Senior",
+      "sampleSize": 38,
+      "min": 91080,
+      "median": 155000,
+      "max": 252747,
+      "unit": "YEAR"
+    },
+    {
+      "label": "Mid-Level",
+      "sampleSize": 21,
+      "min": 85000,
+      "median": 129000,
+      "max": 250000,
+      "unit": "YEAR"
+    },
+    {
+      "label": "Associate / Specialist",
+      "sampleSize": 9,
+      "min": 95275,
+      "median": 125500,
+      "max": 135500,
+      "unit": "YEAR"
+    },
+    {
+      "label": "Entry Level / Coordinator",
+      "sampleSize": 3,
+      "min": 57000,
+      "median": 96200,
+      "max": 177500,
+      "unit": "YEAR"
+    }
+  ],
+  "topEmployers": [
+    {
+      "company": "Gusto",
+      "activeRoles": 10,
+      "remoteRoles": 0,
+      "disclosedPayRoles": 4,
+      "companyLogo": "https://www.google.com/s2/favicons?domain=gusto.com&sz=128"
+    },
+    {
+      "company": "Datadog",
+      "activeRoles": 10,
+      "remoteRoles": 0,
+      "disclosedPayRoles": 10,
+      "companyLogo": "https://www.google.com/s2/favicons?domain=datadoghq.com&sz=128"
+    },
+    {
+      "company": "Robinhood",
+      "activeRoles": 9,
+      "remoteRoles": 0,
+      "disclosedPayRoles": 9,
+      "companyLogo": "https://www.google.com/s2/favicons?domain=robinhood.com&sz=128"
+    },
+    {
+      "company": "SpaceX",
+      "activeRoles": 8,
+      "remoteRoles": 0,
+      "disclosedPayRoles": 1,
+      "companyLogo": "https://www.google.com/s2/favicons?domain=spacex.com&sz=128"
+    },
+    {
+      "company": "Carvana",
+      "activeRoles": 8,
+      "remoteRoles": 0,
+      "disclosedPayRoles": 0,
+      "companyLogo": "https://www.google.com/s2/favicons?domain=carvana.com&sz=128"
+    },
+    {
+      "company": "Oscar Health",
+      "activeRoles": 8,
+      "remoteRoles": 0,
+      "disclosedPayRoles": 8,
+      "companyLogo": "https://www.google.com/s2/favicons?domain=hioscar.com&sz=128"
+    },
+    {
+      "company": "Notion",
+      "activeRoles": 8,
+      "remoteRoles": 8,
+      "disclosedPayRoles": 8,
+      "companyLogo": "https://www.google.com/s2/favicons?domain=notion.so&sz=128"
+    },
+    {
+      "company": "Anduril Industries",
+      "activeRoles": 8,
+      "remoteRoles": 1,
+      "disclosedPayRoles": 8,
+      "companyLogo": "https://www.google.com/s2/favicons?domain=anduril.com&sz=128"
+    },
+    {
+      "company": "Stripe",
+      "activeRoles": 8,
+      "remoteRoles": 6,
+      "disclosedPayRoles": 0,
+      "companyLogo": "https://www.google.com/s2/favicons?domain=stripe.com&sz=128"
+    },
+    {
+      "company": "Brex",
+      "activeRoles": 8,
+      "remoteRoles": 0,
+      "disclosedPayRoles": 8,
+      "companyLogo": "https://www.google.com/s2/favicons?domain=brex.com&sz=128"
+    },
+    {
+      "company": "Ramp",
+      "activeRoles": 8,
+      "remoteRoles": 7,
+      "disclosedPayRoles": 0,
+      "companyLogo": "https://www.google.com/s2/favicons?domain=ramp.com&sz=128"
+    },
+    {
+      "company": "OpenAI",
+      "activeRoles": 8,
+      "remoteRoles": 8,
+      "disclosedPayRoles": 0,
+      "companyLogo": "https://www.google.com/s2/favicons?domain=openai.com&sz=128"
+    },
+    {
+      "company": "GitLab",
+      "activeRoles": 8,
+      "remoteRoles": 8,
+      "disclosedPayRoles": 8,
+      "companyLogo": "https://www.google.com/s2/favicons?domain=gitlab.com&sz=128"
+    },
+    {
+      "company": "Relativity Space",
+      "activeRoles": 7,
+      "remoteRoles": 0,
+      "disclosedPayRoles": 7,
+      "companyLogo": "https://www.google.com/s2/favicons?domain=relativityspace.com&sz=128"
+    },
+    {
+      "company": "Perplexity",
+      "activeRoles": 7,
+      "remoteRoles": 3,
+      "disclosedPayRoles": 0,
+      "companyLogo": "https://www.google.com/s2/favicons?domain=perplexity.ai&sz=128"
+    }
+  ],
+  "history": [
+    {
+      "weekKey": "2026-W53",
+      "recordedAt": "2027-01-02T04:29:33.502Z",
+      "totalActive": 190,
+      "uniqueCompanies": 39,
+      "disclosedPayCount": 119,
+      "remotePct": 32.1,
+      "hybridPct": 5.8,
+      "onsitePct": 62.1,
+      "medianAnnualSalary": 157500,
+      "topTech": {
+        "Workday": 38,
+        "ADP": 5,
+        "UKG": 4,
+        "Rippling": 2,
+        "SAP SuccessFactors": 1,
+        "Dayforce": 1,
+        "ServiceNow": 2,
+        "Greenhouse": 35,
+        "Ashby": 13,
+        "LinkedIn Recruiter": 12,
+        "Gem": 8,
+        "Lever": 1,
+        "Excel": 28,
+        "SQL": 9,
+        "Lattice": 8,
+        "Python": 6,
+        "Tableau": 2,
+        "Looker": 1,
+        "Power BI": 1,
+        "Visier": 1
+      },
+      "topFunctions": {
+        "HRBP (HR Business Partner)": 16,
+        "Learning & Development (L&D)": 9,
+        "Total Rewards / Compensation & Benefits": 29,
+        "Talent Acquisition / Recruiting": 32,
+        "Executive HR (VP / CHRO)": 2,
+        "People Operations / Generalist": 73,
+        "Payroll & HR Compliance": 10,
+        "Workplace & Operations": 2,
+        "HRIS / People Analytics": 9,
+        "DEI & Culture": 1,
+        "Employee Relations / Labor Relations": 7
+      }
+    }
+  ],
+  "methodology": {
+    "sampleDescription": "Computed directly from 190 active United States HR job postings synced across 39 public employer ATS boards (Greenhouse, Ashby, Lever, SmartRecruiters) on PeopleOfficer.",
+    "filtersApplied": [
+      "Self-mentions excluded: an employer’s own product name (for example, Gusto mentioning Gusto) is excluded from tool-demand counts.",
+      "Generic EEO boilerplate excluded: phrases such as “reasonable accommodations” are not counted as ADA compliance requirements.",
+      "Disclosed compensation only: salary medians use the midpoint of explicit employer-posted annual USD ranges; hourly/monthly roles and undisclosed listings are excluded.",
+      "Function grouping refines title-level HR specialties (such as Technical Recruiter, People Tech Specialist, and Workplace Lead) so category totals reflect actual duties."
+    ],
+    "limitations": [
+      "Current employer panel skews toward high-growth US technology, fintech, aerospace, biotech, healthcare, and modern consumer employers publishing open ATS feeds.",
+      "Posting counts reflect open roles capped per company (8 active roles per board during sync), preventing any single mega-employer from distorting shares.",
+      "Median salary bands represent posted base-pay midpoints—not realized offers, bonuses, or equity—and groups with fewer than 2 annual disclosed roles are omitted."
+    ]
+  }
+}

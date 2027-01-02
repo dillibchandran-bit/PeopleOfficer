@@ -2,6 +2,7 @@ import { CountryCode, HRToolDef } from '../types/hr';
 import { HRTemplateDef } from '../data/templates';
 import { COUNTRY_PACKS } from '../data/countries';
 import { EditorialGuide } from '../types/guides';
+import { HrPulseSnapshot } from '../types/pulse';
 
 export function updatePageSEO(opts: {
   title: string;
@@ -13,6 +14,8 @@ export function updatePageSEO(opts: {
   canonicalUrl?: string;
   guide?: EditorialGuide;
   guidesIndex?: boolean;
+  pulse?: HrPulseSnapshot | null;
+  pulseIndex?: boolean;
   webPage?: {
     name: string;
     breadcrumbLabel: string;
@@ -257,6 +260,40 @@ export function updatePageSEO(opts: {
             itemListElement: [
               { '@type': 'ListItem', position: 1, name: 'PeopleOfficer', item: window.location.origin },
               { '@type': 'ListItem', position: 2, name: 'Guides', item: pageUrl },
+            ],
+          },
+        ],
+      };
+      jsonLdScript.textContent = JSON.stringify(schema);
+    } else if (opts.pulseIndex) {
+      const pageUrl = opts.canonicalUrl || `${window.location.origin}/pulse`;
+      const schema = {
+        '@context': 'https://schema.org',
+        '@graph': [
+          {
+            '@type': 'Dataset',
+            name: opts.title,
+            description: opts.description,
+            url: pageUrl,
+            dateModified: opts.pulse?.generatedAt?.slice(0, 10) || '2027-01-01',
+            creator: {
+              '@type': 'Organization',
+              name: 'PeopleOfficer',
+              url: window.location.origin,
+            },
+            distribution: {
+              '@type': 'DataDownload',
+              encodingFormat: 'application/json',
+              contentUrl: `${window.location.origin}/data/hr-pulse.json`,
+            },
+            spatialCoverage: 'United States',
+            license: `${window.location.origin}/terms`,
+          },
+          {
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'PeopleOfficer', item: window.location.origin },
+              { '@type': 'ListItem', position: 2, name: 'HR Tech & Hiring Pulse', item: pageUrl },
             ],
           },
         ],
