@@ -1,6 +1,6 @@
-# PeopleOfficer Weekly US HR Job Drop (2027-01-01)
+# PeopleOfficer Weekly US HR Job Drop (2027-01-02)
 
-Active US HR Openings: **190** | Unique Employers: **39** | Disclosed Pay: **119**
+Active US HR Openings: **191** | Unique Employers: **39** | Disclosed Pay: **120**
 
 Browse all roles: https://peopleofficer.com/jobs
 
@@ -28,6 +28,6 @@ Browse all roles: https://peopleofficer.com/jobs
 - **People Partner, Foundation** — Notion (San Francisco, California (Remote) · Remote · $230,000–$270,000/yr) — [View Role](https://peopleofficer.com/job/notion-people-partner-foundation-b6ddb4)
 - **HRBP Sr. Lead** — Pinterest (New York, NY, US; Remote, NY, US · Remote · $146,561–$301,744/yr) — [View Role](https://peopleofficer.com/job/pinterest-hrbp-sr-lead-d2b819)
 - **Director of Talent Acquisition, Production Site Operations** — Anduril Industries (Remote · Remote · $190,000–$252,000/yr) — [View Role](https://peopleofficer.com/job/anduril-industries-director-of-talent-acquis-613ce8)
+- **Director of Talent Acquisition, Production Site Operations** — Anduril Industries (Ashville, Ohio, United States · On-site · $190,000–$252,000/yr) — [View Role](https://peopleofficer.com/job/anduril-industries-director-of-talent-acquis-f0aef1)
 - **Director of Talent Acquisition, Production Site Operations** — Anduril Industries (Costa Mesa, California, United States · On-site · $220,000–$292,000/yr) — [View Role](https://peopleofficer.com/job/anduril-industries-director-of-talent-acquis-59c4a5)
 - **People Operations Associate Generalist** — Coinbase (Remote - USA · Remote · $87,550–$103,000/yr) — [View Role](https://peopleofficer.com/job/coinbase-people-operations-associate-general-98110c)
-- **Sr. Technical Recruiter** — Perplexity (New York City · On-site) — [View Role](https://peopleofficer.com/job/perplexity-sr-technical-recruiter-b6f3e1)
